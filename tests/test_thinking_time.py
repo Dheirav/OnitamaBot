@@ -190,6 +190,23 @@ class TheComputerUsesBoth(unittest.TestCase):
         finally:
             c.close()
 
+    def test_it_does_both_with_several_threads(self):
+        c = Computer(positions=10**12, max_ms=200, table_k=0, ponder_ms=5_000, search={"threads": 4})
+        try:
+            game = middle_game()
+            self.assertTrue(c.ponder(game))
+            time.sleep(0.1)
+            game.play(game.legal_moves()[0])
+            began = time.perf_counter()
+            move, info = c.choose(game)
+            # The thinking on the opponent's time has to stop, helpers and all, before the clock of this move starts.
+            self.assertLess(time.perf_counter() - began, 1.0)
+            self.assertIn(move, game.legal_moves())
+            self.assertGreaterEqual(info["pondered_positions"], 1024)
+            self.assertIn("threads: 4", c.weights_reply)
+        finally:
+            c.close()
+
     def test_it_can_be_turned_off(self):
         for kw in ({"keep": False}, {"ponder_ms": 0}, {"tt": False}):
             with self.subTest(kw):

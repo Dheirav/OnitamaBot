@@ -201,3 +201,10 @@ first search short (found on 12 Dec) or, after a first fix, made the first move 
 the table when it is set up, and the first move takes 1.40 s like every other, measured with one engine and
 with eight at once. Part 4 of `docs/conversion-test.md` has the figures.
 
+## Several search threads (15 Dec, 02:30 IST)
+
+The engine can search with several threads and the web computer now uses 6. At the same 1.4 s it beat the one-thread
+computer (ahead on 32 openings, behind on 6, of 150), scored 60.8% against the Java engine where one thread scored
+57.8% on the same openings (that gap alone could be chance), and converted 776 of 795 far endgame wins to 772.
+`docs/threads.md` has the test and what it does not cover. The Java engine is compiled again, in
+`data/java-engine/classes`.

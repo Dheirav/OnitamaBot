@@ -1,0 +1,9 @@
+296 games: computer 167 wins, 121 losses, 8 draws = 57.8%  (chance of a split this lopsided if equal, two-sided, draws left out: 0.0079)
+  computer as red: 85 wins, 60 losses, 3 draws (148 games)
+  computer as blue: 82 wins, 61 losses, 5 draws (148 games)
+  how the games ended: capture or arch 288, repetition 8
+  rule disagreements or errors: 0
+  plies per game: mean 44.5
+  computer: mean 0.77s per move (longest 1.41s), mean depth 12.3
+  java: mean 0.93s per move (longest 2.44s), mean depth 12.9
+  openings played both ways: 148; computer won both 30, lost both 8, split or drawn 110

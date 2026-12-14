@@ -438,7 +438,9 @@ def run(args) -> None:
     out = d / f"results-{name}.jsonl"
     done = {json.loads(line)["id"] for line in out.read_text().splitlines()} if out.exists() else set()
     (d / "started").touch(exist_ok=True)
+    mine = [p for p in mine if p["d"] >= args.from_plies]
     tables_dir = Path(args.tables)
+    search = {k: int(v) for k, v in (kv.split("=") for kv in args.search.split())}
     deals = list(dict.fromkeys(p["deal"] for p in mine))
     (d / "workers").write_text(f"{args.workers}\n")  # the progress reader divides the work left by this
     write, errors = threading.Lock(), []
@@ -456,11 +458,11 @@ def run(args) -> None:
                 if args.player == "computer":
                     # As the web computer searches, but with no endgame table of its own and no thinking on the
                     # opponent's time.
-                    return Computer(table_k=0, ponder_ms=0, max_ms=args.max_ms, pst=args.pst)
+                    return Computer(table_k=0, ponder_ms=0, max_ms=args.max_ms, pst=args.pst, search=search)
                 if args.player == "shipped":
                     # As the web computer plays: with its own table (3 a side, at most 5 in all), from the file the
                     # test built, which is the table it builds for itself when a game starts.
-                    return Computer(table=own, ponder_ms=0, max_ms=args.max_ms, pst=args.pst)
+                    return Computer(table=own, ponder_ms=0, max_ms=args.max_ms, pst=args.pst, search=search)
                 if args.player == "table":
                     return Computer(table=file, ponder_ms=0, max_ms=args.max_ms, pst=args.pst)
                 return RandomPlayer(f"random:{pos['id']}")
@@ -487,6 +489,8 @@ def run(args) -> None:
                         row["player"], row["wall"] = args.player, round(time.perf_counter() - began, 2)
                         if args.pst != DEFAULT_PST:
                             row["pst"] = args.pst  # only when it is not the engine's own, so older rows read the same
+                        if search:
+                            row["search"] = search
                         with write:
                             f.write(json.dumps(row) + "\n")
                             f.flush()
@@ -651,6 +655,8 @@ def main() -> None:
                    help="the evaluation table the computer plays with: a file, or built-in (the default) for the one "
                         "compiled into the engine. For trying a newly fitted table on the same positions")
     r.add_argument("--limit", type=int, default=0, help="only this many positions of the shard, for a trial")
+    r.add_argument("--from-plies", type=int, default=0, help="only positions whose win is at least this many plies away")
+    r.add_argument("--search", default="", help="search settings for the computer, such as 'threads=6'")
     r.set_defaults(func=run)
     p = sub.add_parser("report")
     p.add_argument("--dir", required=True)

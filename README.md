@@ -18,7 +18,8 @@ what has not.
   board. It needs only the standard library.
 - **A Rust engine** (`rust/`) with no dependencies, cross-checked move for move against the Python one.
 - **Search:** alpha-beta with iterative deepening, a position table kept between moves, history move ordering,
-  null-window searches, a capture search at the end of each line, and thinking on the opponent's time.
+  null-window searches, a capture search at the end of each line, thinking on the opponent's time, and several
+  threads that share the position table (6 in the web game).
 - **An endgame table** for the five cards of the current game, up to 3 pieces a side. The web board builds the part
   with at most 5 pieces in all (about 0.2 GB) when a game starts.
 - **A fitted evaluation table**, learned from 200,000 self-play games.
@@ -54,8 +55,13 @@ open one I found, driven through a small bridge in `tools/java/`. None of its co
 engine that was audited scored 30.0%. It is one opponent, so this says it is about level with that engine or a
 little ahead, and nothing about people.
 
+**With 6 search threads**, which is what the web board uses since 15 December 2026, it beat the one-thread version
+at the same clock (ahead on 32 openings and behind on 6, of 150 played with both colours) and scored 60.8% against
+the Java engine where one thread scored 57.8% on the same 296 games. That second gap alone could be chance, and 6
+threads use more of the machine than the Java engine does. `docs/threads.md` has the details.
+
 **Endgames against the exact table:** 3,734 positions where the side to move has a forced win, 3 pieces a side,
-four different deals, against a defender that never makes a mistake. The computer played as it ships.
+four different deals, against a defender that never makes a mistake. Measured with one search thread.
 
 | The win was this far away | Positions won |
 |---|---|

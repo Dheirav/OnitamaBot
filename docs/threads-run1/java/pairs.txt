@@ -1,0 +1,6 @@
+A /home/dheirav/Code/Onitama/docs/threads-run1/java/one: 296 games, 57.8% (167 wins, 121 losses, 8 draws)
+B /home/dheirav/Code/Onitama/docs/threads-run1/java/six: 296 games, 60.8% (177 wins, 113 losses, 6 draws)
+  games both played: 296 (only in A 0, only in B 0), errors or rule disagreements: 0
+  on those games: A 57.8% (167 wins, 121 losses, 8 draws), B 60.8% (177 wins, 113 losses, 6 draws)
+  B better 36, worse 25, the same 235   (chance of a split this lopsided if equal: 0.2)
+

@@ -20,6 +20,10 @@ built for each new deal in a second engine process while the game goes on, and l
 is ready. It never delays a move: a move asked for before it is ready is searched without it, which only matters for
 positions the table could not reach anyway (it covers positions with 2 or fewer pieces a side, and a search from the
 start of a game cannot get there in the 12 million positions it is given). Measured gain: docs/table-size-match.md.
+
+Threads. The web computer searches with several (`playing_threads`), which makes it reach deeper in the same time and
+means the same position can get a different move on another run. `Computer` itself stays on one unless told, so tests
+and measurements repeat. Measured gain: docs/threads.md.
 """
 from __future__ import annotations
 
@@ -43,6 +47,12 @@ DEFAULT_TABLE_MAX_TOTAL = 5  # pieces in all: with k=3 this leaves out the 3v3 s
 # The evaluation: the fitted table compiled into the engine. None plays the hand-made weights, which is what every
 # match before 10 Dec 2026 used.
 DEFAULT_PST = "built-in"
+PLAYING_THREADS = 6  # the count that was tested against one thread (docs/threads.md)
+
+
+def playing_threads() -> int:
+    """Search threads for a game against a person: the tested count, leaving two of the machine's for the browser."""
+    return max(1, min(PLAYING_THREADS, (os.cpu_count() or 1) - 2))
 
 
 def deal_of(game: Game) -> tuple[str, ...]:

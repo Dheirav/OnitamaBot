@@ -24,7 +24,7 @@ use crate::game::{occurrences, REPETITION_LIMIT};
 use crate::rules::{apply, gen_moves, tables, Move, MoveList, State, ARCH, MAX_MOVES};
 use crate::eval::{evaluate, Weights};
 use crate::table::{Table, Value};
-use std::sync::atomic::{AtomicBool, Ordering};
+use std::sync::atomic::{AtomicBool, AtomicU64, Ordering};
 use std::time::Instant;
 
 pub const WIN: i32 = 30_000;
@@ -141,6 +141,39 @@ struct Entry {
     age: u8,
 }
 
+/// One table slot. `data` is an `Entry` packed into a word, and `check` is the position's key exclusive-ored with
+/// that word. Threads read and write the two words without a lock, so a reader can see one writer's `check` beside
+/// another's `data`. The key then comes out wrong and the slot reads as holding some other position, which costs a
+/// little work and never gives a wrong answer.
+struct Slot {
+    check: AtomicU64,
+    data: AtomicU64,
+}
+
+/// Set in every stored word, so that an empty slot (all zero) is never mistaken for an entry.
+const OCCUPIED: u64 = 1 << 63;
+
+fn pack(e: &Entry) -> u64 {
+    let mv = match e.mv {
+        Some(m) => 1 | (m.card as u64) << 1 | (m.from as u64) << 9 | (m.to as u64) << 17,
+        None => 0,
+    };
+    // Scores lie within INF, which fits in 16 bits.
+    OCCUPIED | (e.score as i16 as u16) as u64 | (e.depth as u64) << 16 | (e.bound as u64) << 24 | (e.age as u64) << 26 | mv << 34
+}
+
+fn unpack(key: u64, data: u64) -> Entry {
+    let mv = data >> 34;
+    Entry {
+        key,
+        score: data as u16 as i16 as i32,
+        depth: (data >> 16) as u8,
+        bound: (data >> 24) as u8 & 3,
+        mv: (mv & 1 != 0).then(|| Move { card: (mv >> 1) as u8, from: (mv >> 9) as u8, to: (mv >> 17) as u8 }),
+        age: (data >> 26) as u8,
+    }
+}
+
 /// One slot per position hash, replaced when the new result searched at least as deep. The slot comes from the high
 /// bits of the key. (It used to come from the low bits of a key whose lowest bit was always set, so half the table
 /// could never be used.)
@@ -150,7 +183,7 @@ struct Entry {
 /// Then a deep result about a position the game has left would hold its slot for ever, so every entry remembers
 /// which search last wrote or used it, and one that the last two searches never touched gives way to anything.
 pub struct Tt {
-    slots: Vec<Option<Entry>>,
+    slots: Vec<Slot>,
     mask: usize,
     /// Counts the searches this table has been through. It stays 0 in a table made for one search.
     age: u8,
@@ -158,13 +191,16 @@ pub struct Tt {
 
 impl Tt {
     fn for_budget(budget: u64) -> Tt {
-        let entries = (budget / 2).clamp(1 << 12, 1 << 21).next_power_of_two() as usize;
-        Tt { slots: vec![None; entries], mask: entries - 1, age: 0 }
+        Tt::with_slots((budget / 2).clamp(1 << 12, 1 << 21).next_power_of_two() as usize)
     }
-    /// A table to keep between searches, of 2^`log2_slots` slots of 24 bytes (22 is 96 MB).
+    /// A table to keep between searches, of 2^`log2_slots` slots of 16 bytes (22 is 64 MB).
     pub fn kept(log2_slots: u32) -> Tt {
-        let entries = 1usize << log2_slots;
-        Tt { slots: vec![None; entries], mask: entries - 1, age: 0 }
+        Tt::with_slots(1usize << log2_slots)
+    }
+
+    fn with_slots(entries: usize) -> Tt {
+        let slots = (0..entries).map(|_| Slot { check: AtomicU64::new(0), data: AtomicU64::new(0) }).collect();
+        Tt { slots, mask: entries - 1, age: 0 }
     }
 
     /// How many searches this table has been through: 0 for one that was just made.
@@ -179,28 +215,44 @@ impl Tt {
     /// plies long. A search stops at the first pass that finds a forced win, and that win is the shortest only
     /// because a pass sees no further than its own depth: a long win taken from the table in the first pass would
     /// hide a shorter one, and from move to move the engine could wander between long wins and never get closer.
-    fn get(&mut self, key: u64) -> Option<Entry> {
-        let (i, age) = (self.slot(key), self.age);
-        match &mut self.slots[i] {
-            Some(e) if e.key == key => {
-                if e.age != age && e.score.abs() >= MATE_BOUND {
-                    return Some(Entry { depth: 0, ..*e });
-                }
-                e.age = age; // still in use, so it is not stale
-                Some(*e)
-            }
-            _ => None,
+    fn get(&self, key: u64) -> Option<Entry> {
+        let i = self.slot(key);
+        let e = self.read(i).filter(|e| e.key == key)?;
+        if e.age != self.age && e.score.abs() >= MATE_BOUND {
+            return Some(Entry { depth: 0, ..e });
         }
+        if e.age != self.age {
+            self.write(i, Entry { age: self.age, ..e }); // still in use, so it is not stale
+        }
+        Some(Entry { age: self.age, ..e })
     }
-    fn put(&mut self, key: u64, mut e: Entry) {
-        let (i, age) = (self.slot(key), self.age);
-        e.age = age;
-        let slot = &mut self.slots[i];
+    fn put(&self, key: u64, mut e: Entry) {
+        let i = self.slot(key);
+        e.age = self.age;
         // An entry of the search before this one keeps its slot against a shallower result, as one of this search
         // does. Letting it give way at once measured the same (docs/thinking-time.md), so the simpler reading stays.
-        if slot.map_or(true, |old| old.key == key || e.depth >= old.depth || age.wrapping_sub(old.age) >= 2) {
-            *slot = Some(e);
+        if self.read(i).map_or(true, |old| old.key == key || e.depth >= old.depth || self.age.wrapping_sub(old.age) >= 2) {
+            self.write(i, e);
         }
+    }
+    /// A forced result found by a helper thread, kept only as the move to try first (depth 0 is never taken on
+    /// trust). A helper runs ahead of the main thread, so its win may be a long one that the main thread's pass
+    /// could not yet see, and the main thread stops at the first pass that finds a forced win: taking it over would
+    /// break the rule that this win is the shortest (see `get`). Whatever is already stored for the position stays.
+    fn put_hint(&self, key: u64, e: Entry) {
+        if self.read(self.slot(key)).is_none_or(|old| old.key != key) {
+            self.put(key, Entry { depth: 0, ..e });
+        }
+    }
+    fn read(&self, i: usize) -> Option<Entry> {
+        let slot = &self.slots[i];
+        let data = slot.data.load(Ordering::Relaxed);
+        (data & OCCUPIED != 0).then(|| unpack(slot.check.load(Ordering::Relaxed) ^ data, data))
+    }
+    fn write(&self, i: usize, e: Entry) {
+        let data = pack(&e);
+        self.slots[i].check.store(e.key ^ data, Ordering::Relaxed);
+        self.slots[i].data.store(data, Ordering::Relaxed);
     }
 }
 
@@ -255,9 +307,13 @@ struct Searcher<'a> {
     /// Another thread's way to end the search: see `Limits::stop`.
     stop: Option<&'a AtomicBool>,
     aborted: bool,
+    /// A helper thread of a search that uses several (`Weights::threads`): it only fills the table of positions.
+    helper: bool,
+    /// Set when the main thread has its answer, which ends the helpers.
+    done: Option<&'a AtomicBool>,
     /// The game so far followed by the line being searched, current position last.
     path: Vec<State>,
-    tt: Option<Tt>,
+    tt: Option<&'a Tt>,
     /// Counts positions scored as a repetition draw. A value that passed through one depends on the path that led
     /// there, so it is not stored: see `negamax`.
     taint: u64,
@@ -265,8 +321,11 @@ struct Searcher<'a> {
 }
 
 impl<'a> Searcher<'a> {
-    fn new(table: Option<&'a Table>, weights: &'a Weights, budget: u64, deadline: Option<Instant>, path: Vec<State>, tt: Option<Tt>) -> Self {
-        Searcher { table, weights, nodes: 0, budget, deadline, stop: None, aborted: false, path, tt, taint: 0, history: Box::new([[[0; 25]; 25]; 2]) }
+    fn new(table: Option<&'a Table>, weights: &'a Weights, budget: u64, deadline: Option<Instant>, path: Vec<State>, tt: Option<&'a Tt>) -> Self {
+        Searcher {
+            table, weights, nodes: 0, budget, deadline, stop: None, aborted: false, helper: false, done: None, path, tt,
+            taint: 0, history: Box::new([[[0; 25]; 25]; 2]),
+        }
     }
 
     /// Count one position and say whether the search must stop (out of positions, past the deadline, or told to).
@@ -274,7 +333,9 @@ impl<'a> Searcher<'a> {
         self.nodes += 1;
         if self.nodes > self.budget
             || (self.nodes & 0x3ff == 0
-                && (self.deadline.is_some_and(|d| Instant::now() >= d) || self.stop.is_some_and(|s| s.load(Ordering::Relaxed))))
+                && (self.deadline.is_some_and(|d| Instant::now() >= d)
+                    || self.stop.is_some_and(|s| s.load(Ordering::Relaxed))
+                    || self.done.is_some_and(|s| s.load(Ordering::Relaxed))))
         {
             self.aborted = true;
         }
@@ -410,7 +471,7 @@ impl<'a> Searcher<'a> {
     fn negamax(&mut self, s: &State, depth: u32, mut alpha: i32, beta: i32, ply: i32) -> i32 {
         let alpha0 = alpha;
         let (mut key, mut tt_move) = (0u64, None);
-        if let Some(tt) = &mut self.tt {
+        if let Some(tt) = self.tt {
             key = position_key(s);
             if let Some(e) = tt.get(key) {
                 tt_move = e.mv.filter(|&m| playable(s, m));
@@ -489,9 +550,14 @@ impl<'a> Searcher<'a> {
         // the position alone, so it is left out. (A stored value can still miss a repetition that only this path
         // creates: that is the usual, small, price of sharing results, and the matches show whether it matters.)
         if self.taint == taint_before {
-            if let Some(tt) = &mut self.tt {
+            if let Some(tt) = self.tt {
                 let bound = if best <= alpha0 { UPPER } else if best >= beta { LOWER } else { EXACT };
-                tt.put(key, Entry { key, score: to_tt(best, ply), depth: depth.min(255) as u8, bound, mv: best_move, age: 0 });
+                let e = Entry { key, score: to_tt(best, ply), depth: depth.min(255) as u8, bound, mv: best_move, age: 0 };
+                if self.helper && best.abs() >= MATE_BOUND {
+                    tt.put_hint(key, e);
+                } else {
+                    tt.put(key, e);
+                }
             }
         }
         best
@@ -570,26 +636,65 @@ pub fn search_kept(history: &[State], table: Option<&Table>, weights: &Weights, 
     (result, tt.expect("the table given to the search comes back"))
 }
 
+/// With `weights.threads` above 1, helper threads search the same position and share the table of positions, so the
+/// main thread finds much of its tree already worked out (docs/threads.md). The answer is the main thread's. The
+/// position budget and the depth limit end the search by ending the main thread, and the helpers stop with it, so
+/// the node count in the reply is everything all of them looked at. Which thread gets where first depends on the
+/// machine, so such a search is not repeatable: one thread is the setting for tests and fitting.
 fn search_core(history: &[State], table: Option<&Table>, weights: &Weights, limits: &Limits, tt: Option<Tt>) -> (SearchResult, Option<Tt>) {
-    let (budget, max_depth) = (limits.budget, limits.max_depth);
     let root = *history.last().expect("history ends with the current position");
     let mut list = MoveList::new();
     gen_moves(&root, &mut list);
-    let mut sr = Searcher::new(table, weights, budget, limits.deadline, history.to_vec(), tt);
+    let shared = tt.as_ref();
+    // Without a table of positions the helpers would have no way to pass anything on.
+    let helpers = if shared.is_some() { (weights.threads - 1).max(0) as usize } else { 0 };
+    let done = AtomicBool::new(false);
+    let mut sr = Searcher::new(table, weights, limits.budget, limits.deadline, history.to_vec(), shared);
     sr.stop = limits.stop;
     order(&mut list, &root, &sr.history);
     // A kept table may already know the best move here, from the search of two plies ago or from thinking on the
     // opponent's time. A table made for this search is empty, so nothing changes for it.
-    if let Some(tt) = &mut sr.tt {
+    if let Some(tt) = sr.tt {
         let known = tt.get(position_key(&root)).and_then(|e| e.mv);
         if let Some(i) = known.and_then(|m| list.as_slice().iter().position(|&x| x == m)) {
             list.moves[..=i].rotate_right(1);
         }
     }
-    // If not even depth 1 finishes, the first move in that order is the fallback.
+    let helped = AtomicU64::new(0);
+    let mut result = std::thread::scope(|scope| {
+        for n in 1..=helpers {
+            let mut theirs = MoveList { moves: list.moves, len: list.len };
+            // Each helper starts on a different order of the other moves, and every second one a ply deeper, so
+            // that they spread over the tree instead of all doing the same work.
+            if theirs.len > 2 {
+                theirs.moves[1..theirs.len].rotate_left(n % (theirs.len - 1));
+            }
+            let (done, helped) = (&done, &helped);
+            let spawned = std::thread::Builder::new().stack_size(16 << 20).spawn_scoped(scope, move || {
+                let mut sr = Searcher::new(table, weights, u64::MAX, limits.deadline, history.to_vec(), shared);
+                (sr.stop, sr.done, sr.helper) = (limits.stop, Some(done), true);
+                deepen(&mut sr, &root, theirs, 1 + (n % 2) as u32, limits.max_depth);
+                helped.fetch_add(sr.nodes, Ordering::Relaxed);
+            });
+            if spawned.is_err() {
+                break; // fewer helpers than asked for is still a search
+            }
+        }
+        let result = deepen(&mut sr, &root, list, 1, limits.max_depth);
+        done.store(true, Ordering::Relaxed);
+        result
+    });
+    result.nodes = sr.nodes + helped.load(Ordering::Relaxed);
+    (result, tt)
+}
+
+/// Iterative deepening over the moves at the root, from `first_depth` until the searcher is out of work or a forced
+/// result is found.
+fn deepen(sr: &mut Searcher, root: &State, mut list: MoveList, first_depth: u32, max_depth: u32) -> SearchResult {
+    // If not even the first pass finishes, the first move in that order is the fallback.
     let mut result = SearchResult { best: list.as_slice().first().copied(), score: 0, depth: 0, nodes: 0 };
     let mut before = [0i32; MAX_MOVES]; // every move's score in the last pass that finished
-    for depth in 1..=max_depth.min(MAX_DEPTH) {
+    for depth in first_depth..=max_depth.min(MAX_DEPTH) {
         let mut now = [0i32; MAX_MOVES];
         let (mut alpha, mut best_at) = (-INF, 0);
         let mut done = 0; // moves whose search finished in this pass
@@ -597,10 +702,10 @@ fn search_core(history: &[State], table: Option<&Table>, weights: &Weights, limi
             let m = list.moves[i];
             // As in `negamax`: the first move gets the full window, the rest are only asked whether they beat it.
             let score = if i == 0 {
-                sr.child_score(&root, m, depth, alpha, INF, 0)
+                sr.child_score(root, m, depth, alpha, INF, 0)
             } else {
-                let v = sr.child_score(&root, m, depth, alpha, alpha + 1, 0);
-                if !sr.aborted && v > alpha { sr.child_score(&root, m, depth, alpha, INF, 0) } else { v }
+                let v = sr.child_score(root, m, depth, alpha, alpha + 1, 0);
+                if !sr.aborted && v > alpha { sr.child_score(root, m, depth, alpha, INF, 0) } else { v }
             };
             if sr.aborted {
                 break;
@@ -628,14 +733,13 @@ fn search_core(history: &[State], table: Option<&Table>, weights: &Weights, limi
             break;
         }
     }
-    result.nodes = sr.nodes;
-    (result, sr.tt.take())
+    result
 }
 
 #[cfg(test)]
 mod tests {
     use super::*;
-    use crate::rules::{card_id, format_move, parse_state, RED};
+    use crate::rules::{card_id, format_move, parse_state, PASS, RED};
 
     fn board(pieces: &[(&str, char)]) -> String {
         let mut b = ['.'; 25];
@@ -1063,9 +1167,9 @@ mod tests {
         };
         let key = position_key(&s);
         let with_entry = |bound: u8, score: i32, depth: u8, alpha: i32, beta: i32| {
-            let mut tt = Tt::for_budget(10_000);
+            let tt = Tt::for_budget(10_000);
             tt.put(key, Entry { key, score, depth, bound, mv: None, age: 0 });
-            let mut sr = Searcher::new(None, &Weights::DEFAULT, 1_000_000, None, vec![s], Some(tt));
+            let mut sr = Searcher::new(None, &Weights::DEFAULT, 1_000_000, None, vec![s], Some(&tt));
             sr.negamax(&s, 3, alpha, beta, 0)
         };
         assert!(real.abs() < 5_000, "the real value is an ordinary score: {real}");
@@ -1085,10 +1189,104 @@ mod tests {
         let mut l = MoveList::new();
         gen_moves(&s, &mut l);
         let (n, _) = apply(&s, l.moves[0]);
-        let mut sr = Searcher::new(None, &Weights::DEFAULT, 100_000, None, vec![n, s, n, s], Some(Tt::for_budget(10_000)));
+        let tt = Tt::for_budget(10_000);
+        let mut sr = Searcher::new(None, &Weights::DEFAULT, 100_000, None, vec![n, s, n, s], Some(&tt));
         sr.negamax(&s, 3, -INF, INF, 0);
         assert!(sr.taint > 0, "the search must have met the repeated position");
-        assert!(sr.tt.as_mut().unwrap().get(position_key(&s)).is_none(), "a value that depends on the path must not be shared");
+        assert!(tt.get(position_key(&s)).is_none(), "a value that depends on the path must not be shared");
+    }
+
+    // ---- several threads ----
+
+    #[test]
+    fn a_table_entry_comes_back_as_it_was_stored_and_a_torn_one_not_at_all() {
+        let tt = Tt::kept(4);
+        let cases = [
+            (1u64, -INF, 0u8, EXACT, None),
+            (2 << 32, INF, 255, LOWER, Some(Move { card: 15, from: 24, to: 0 })),
+            (3 << 32, -(WIN - 3), 64, UPPER, Some(Move { card: 0, from: 0, to: 24 })),
+            (u64::MAX, 7, 9, EXACT, Some(Move { card: 7, from: PASS, to: PASS })),
+        ];
+        for (key, score, depth, bound, mv) in cases {
+            tt.put(key, Entry { key, score, depth, bound, mv, age: 0 });
+            let e = tt.get(key).expect("just stored");
+            assert_eq!((e.score, e.depth, e.bound, e.mv), (score, depth, bound, mv));
+        }
+        // The word of one write beside the check of another: the slot must not answer to either key.
+        let (a, b) = (5u64 << 32, (5u64 << 32) | 1);
+        tt.put(a, Entry { key: a, score: 11, depth: 3, bound: EXACT, mv: None, age: 0 });
+        let check = tt.slots[tt.slot(a)].check.load(Ordering::Relaxed);
+        tt.put(b, Entry { key: b, score: 22, depth: 3, bound: EXACT, mv: None, age: 0 });
+        tt.slots[tt.slot(a)].check.store(check, Ordering::Relaxed);
+        assert!(tt.get(a).is_none() && tt.get(b).is_none());
+    }
+
+    #[test]
+    fn a_helpers_forced_result_is_only_a_move_to_try() {
+        let tt = Tt::kept(4);
+        let mv = Some(Move { card: 1, from: 2, to: 3 });
+        let win = Entry { key: 9, score: WIN - 40, depth: 12, bound: EXACT, mv, age: 0 };
+        tt.put_hint(9, win);
+        let e = tt.get(9).unwrap();
+        assert_eq!((e.depth, e.mv), (0, mv), "the move is kept and the result is not taken on trust");
+        // What the main thread has proved for itself is not replaced by a helper's hint.
+        tt.put(9, win);
+        tt.put_hint(9, Entry { score: WIN - 60, ..win });
+        let e = tt.get(9).unwrap();
+        assert_eq!((e.depth, e.score), (12, WIN - 40));
+    }
+
+    fn threaded(threads: i32) -> Weights {
+        Weights { threads, ..Weights::PLAYING }
+    }
+
+    #[test]
+    fn several_threads_find_the_same_forced_results_as_one() {
+        for (seed, history) in varied(30, 91).into_iter().enumerate() {
+            let one = search_full(&history, u64::MAX / 4, 8, None, &threaded(1));
+            let four = search_full(&history, u64::MAX / 4, 8, None, &threaded(4));
+            // A forced win or loss within the depth is exact, so more threads must not change that it is there.
+            assert_eq!(one.score >= MATE_BOUND, four.score >= MATE_BOUND, "seed {seed}: {} and {}", one.score, four.score);
+            assert_eq!(one.score <= -MATE_BOUND, four.score <= -MATE_BOUND, "seed {seed}: {} and {}", one.score, four.score);
+            let mut legal = MoveList::new();
+            gen_moves(history.last().unwrap(), &mut legal);
+            assert!(legal.as_slice().contains(&four.best.unwrap()), "seed {seed}");
+        }
+    }
+
+    #[test]
+    fn a_helper_stores_a_forced_result_it_searched_out_only_as_a_hint() {
+        let mut seen = 0;
+        for history in varied(200, 91) {
+            let s = *history.last().unwrap();
+            // What the search of this position leaves in the table about the position itself.
+            let stored = |helper: bool| {
+                let tt = Tt::for_budget(1 << 20);
+                let mut sr = Searcher::new(None, &Weights::PLAYING, u64::MAX / 4, None, history.clone(), Some(&tt));
+                sr.helper = helper;
+                let score = sr.negamax(&s, 5, -INF, INF, 0);
+                (score, tt.get(position_key(&s)).map(|e| e.depth))
+            };
+            let (score, depth) = stored(false);
+            if score.abs() >= MATE_BOUND && depth == Some(5) {
+                assert_eq!(stored(true), (score, Some(0)), "{s:?}");
+                seen += 1;
+            }
+        }
+        assert!(seen > 0, "no position with a forced result was tried");
+    }
+
+    #[test]
+    fn the_helpers_look_at_positions_and_stop_when_the_main_thread_does() {
+        let history = vec![varied(1, 5)[0][0]];
+        let budget = 2_000_000;
+        let one = search_full(&history, budget, 64, None, &threaded(1));
+        assert!(one.nodes <= budget + 1, "one thread stops at its budget: {}", one.nodes);
+        let started = Instant::now();
+        let four = search_full(&history, budget, 64, None, &threaded(4));
+        // Well past the budget, which is the main thread's alone: the helpers ran and their positions are counted.
+        assert!(four.nodes > budget + budget / 10, "{}", four.nodes);
+        assert!(started.elapsed().as_secs() < 20, "helpers have no budget of their own and must still end");
     }
 
     // ---- a table kept between searches, and a search that can be told to stop ----
@@ -1449,7 +1647,7 @@ mod tests {
         let (a, b) = ((3u64 << 32) | 1, (3u64 << 32) | 2); // two positions that share a slot
         let deep = Entry { key: a, score: 5, depth: 20, bound: EXACT, mv: None, age: 0 };
         let shallow = Entry { key: b, score: 9, depth: 2, bound: EXACT, mv: None, age: 0 };
-        let holder = |tt: &Tt| tt.slots[tt.slot(a)].unwrap().key;
+        let holder = |tt: &Tt| tt.read(tt.slot(a)).unwrap().key;
         let mut tt = Tt::kept(4);
         assert_eq!(tt.slot(a), tt.slot(b));
         tt.put(a, deep);

@@ -38,6 +38,9 @@ pub struct Weights {
     /// may not stand on the evaluation and has to look at all its moves, at most this many times in one line.
     /// 0 is off (see `Searcher::answer` in search.rs). `MAX_EVADE` is the most it may be.
     pub evade: i32,
+    /// Another search setting: how many threads search at once (see `search_core` in search.rs). 1 keeps a search
+    /// a function of its input.
+    pub threads: i32,
     /// When set, this fitted table is the whole evaluation and the five weights above are not used (see pst.rs).
     /// `qs` and `tt` still apply, because they are about the search.
     pub pst: Option<&'static Pst>,
@@ -46,17 +49,19 @@ pub struct Weights {
 /// A run of answers this long cannot bring a position back, because the cards need six plies to return to the hands
 /// they were in. The search relies on that (`Searcher::answer`), and two was already as good as six in matches.
 pub const MAX_EVADE: i32 = 5;
+/// The most threads a search may use.
+pub const MAX_THREADS: i32 = 64;
 
 impl Weights {
     pub const DEFAULT: Weights =
-        Weights { material: 100, race: 6, atk_master: 0, mobility: 0, escapes: 0, qs: 0, tt: 0, evade: 0, pst: None };
+        Weights { material: 100, race: 6, atk_master: 0, mobility: 0, escapes: 0, qs: 0, tt: 0, evade: 0, threads: 1, pst: None };
 
     /// What the computer opponent plays with. The four terms were chosen by matches against the first evaluation
     /// (docs/evaluation-experiments.md) and the weights are first guesses that won, not tuned values.
     /// The end of the lookahead (`qs: 9, evade: 2`: every capture, and a threatened side answers, twice in a line)
     /// is from matches against the Java engine (docs/capture-search.md). Until 11 Dec 2026 it was `qs: 2, evade: 0`.
     pub const PLAYING: Weights =
-        Weights { material: 100, race: 6, atk_master: 40, mobility: 3, escapes: 10, qs: 9, tt: 1, evade: 2, pst: None };
+        Weights { material: 100, race: 6, atk_master: 40, mobility: 3, escapes: 10, qs: 9, tt: 1, evade: 2, threads: 1, pst: None };
 
     pub fn set(&mut self, name: &str, value: i32) -> Result<(), String> {
         if name == "pst" {
@@ -67,6 +72,9 @@ impl Weights {
         if name == "evade" && !(0..=MAX_EVADE).contains(&value) {
             return Err(format!("evade is 0 to {MAX_EVADE}, not {value}"));
         }
+        if name == "threads" && !(1..=MAX_THREADS).contains(&value) {
+            return Err(format!("threads is 1 to {MAX_THREADS}, not {value}"));
+        }
         let slot = match name {
             "material" => &mut self.material,
             "race" => &mut self.race,
@@ -76,6 +84,7 @@ impl Weights {
             "qs" => &mut self.qs,
             "tt" => &mut self.tt,
             "evade" => &mut self.evade,
+            "threads" => &mut self.threads,
             _ => return Err(format!("unknown weight {name:?}")),
         };
         *slot = value;
@@ -209,7 +218,7 @@ mod tests {
     }
 
     fn everything_on() -> Weights {
-        Weights { material: 100, race: 6, atk_master: 200, mobility: 3, escapes: 8, qs: 0, tt: 0, evade: 0, pst: None }
+        Weights { material: 100, race: 6, atk_master: 200, mobility: 3, escapes: 8, qs: 0, tt: 0, evade: 0, threads: 1, pst: None }
     }
 
     fn only(name: &str, value: i32) -> Weights {

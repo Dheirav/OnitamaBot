@@ -1,0 +1,4 @@
+300 games: a 170 wins, 121 losses, 9 draws = 58.2% for a
+openings played both ways: 150; a ahead on 32, behind on 6, level on 112 (chance of that split if equal: 2.43e-05)
+a: mean 0.82s a move, longest 1.63s, over 1.5s 1 of 6277; mean depth on open moves 15.79
+b: mean 0.84s a move, longest 1.57s, over 1.5s 3 of 6252; mean depth on open moves 14.59

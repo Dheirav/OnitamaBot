@@ -9,13 +9,14 @@ from contextlib import redirect_stdout
 from http.server import ThreadingHTTPServer
 from io import StringIO
 from pathlib import Path
+from unittest import mock
 
-from onitama.computer import Computer, available, deal_of
+from onitama.computer import Computer, available, deal_of, playing_threads
 from onitama.engine import Game, Piece, State
 from onitama.games import main as games_main
 from onitama.record import Recorder, list_games, load, replay
 from onitama.rustengine import RustEngine, RustEngineError
-from onitama.server import BadRequest, Session, make_handler
+from onitama.server import BadRequest, Session, make_handler, serve
 
 
 class FirstMoveComputer:
@@ -238,6 +239,24 @@ class OverHttp(unittest.TestCase):
         self.assertEqual((status, "your move" in err["error"]), (400, True))
         status, err = self.post("/api/new", {"mode": 5})
         self.assertEqual(status, 400)
+
+
+class SearchThreads(unittest.TestCase):
+    def test_the_tested_count_leaves_two_of_the_machine_free(self):
+        for cores, threads in ((32, 6), (8, 6), (6, 4), (4, 2), (2, 1), (1, 1), (None, 1)):
+            with mock.patch("onitama.computer.os.cpu_count", return_value=cores):
+                self.assertEqual(playing_threads(), threads, cores)
+
+    @unittest.skipUnless(available(), "the Rust engine is not built")
+    def test_the_web_computer_uses_them_and_a_bare_one_does_not(self):
+        for asked, want in ((None, playing_threads()), (2, 2)):
+            server = serve(port=0, seed=3, threads=asked)
+            try:
+                self.assertEqual(server.computer.search, {"threads": want})
+            finally:
+                server.server_close()
+                server.computer.close()
+        self.assertEqual(Computer(table_k=0).search, {})
 
 
 @unittest.skipUnless(available(), "the Rust engine is not built")

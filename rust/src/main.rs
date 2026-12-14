@@ -25,6 +25,7 @@
 //!   weights default | playing | name=value ...             set the evaluation weights used by `go` (see eval.rs).
 //!                                                           tt=0 searches without a table of positions, tt=1 with one made
 //!                                                           for each search, tt=2 with one kept from search to search.
+//!                                                           threads=N searches with N threads sharing that table.
 //!                                                           A new engine starts on `default`, the original evaluation;
 //!                                                           `playing` is the best hand-made setting, and what the computer
 //!                                                           opponent plays is `playing` and then `pst built-in`
@@ -50,7 +51,7 @@ use std::sync::Arc;
 use std::thread::JoinHandle;
 use std::time::Instant;
 
-/// Slots in the table of positions that `weights tt=2` keeps between searches: 2^22 of 24 bytes, 96 MB.
+/// Slots in the table of positions that `weights tt=2` keeps between searches: 2^22 of 16 bytes, 64 MB.
 const KEPT_LOG2: u32 = 22;
 
 /// A search running on the opponent's time. It owns the table of positions until it is joined.
@@ -115,7 +116,7 @@ fn result_name(g: &Game) -> &'static str {
 
 /// A new, empty table of positions to keep between searches, or None when the settings keep none.
 ///
-/// It is made when the engine is set up and not when it is first asked to move. Making it writes 96 MB, which on
+/// It is made when the engine is set up and not when it is first asked to move. Making it writes 64 MB, which on
 /// a busy machine takes a good part of a second. Inside `go` that time first came out of the move's clock, so a
 /// first move was searched a few plies deep (found on 12 Dec 2026). The first fix started the clock after the
 /// table was made, which gave the search its time back but added the wait to the move: on 14 Dec, 258 of 666

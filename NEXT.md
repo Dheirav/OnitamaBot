@@ -549,6 +549,22 @@ path that no longer exists. Anything a later step needs must not live in the scr
 5. Show on the page that the computer thought ahead, and how deep.
 6. Still not measured: positions with 7 or more pieces, and the conversion test with the second clock fix.
 
+## 15 Dec 2026, 02:30 IST: the web computer searches with 6 threads (NOT committed)
+
+Run 1 passed all four marks fixed before it: `docs/threads.md`. `playing_threads()` in `onitama/computer.py` gives
+6, or two fewer than the machine has, and `onitama/server.py` passes it on (`--threads` overrides). `Computer`
+itself, tests and tools stay on 1 thread so that they repeat, so **a measurement of what really plays needs
+`--search threads=6`**. 104 Rust and 159 Python tests pass.
+
+- Not measured: the deal table's build time on an idle machine while 6 threads ponder, a run against the Java
+  engine with the table and pondering on, and anything against people.
+- Jobs of another project ran from 21:30 to 22:40 IST during run 1, against its own rule. The verdict holds without
+  those games (`docs/threads.md`).
+- New tools: `tools/versus.py` (our engine against itself at the clock), `tools/threads-progress.sh`, and `--search`
+  and `--from-plies` in `tools/convert_test.py`.
+- Next idea, not started: the position cap often ends a move before the 1.4 s clock does. Raising it needs its own
+  match.
+
 ## Git (14 Dec 2026)
 
 Public at github.com/Dheirav/OnitamaBot, branch `main`. CI builds the engine and runs both test suites.

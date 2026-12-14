@@ -1,0 +1,1 @@
+795 positions in both arms (of 795 and 795): 1 thread won 772, 6 threads won 776; only 1 thread 5, only 6 threads 9 (chance if equal: 0.424)

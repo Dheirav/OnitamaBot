@@ -20,7 +20,7 @@ from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 
 from .cards import COLOR_NAMES
-from .computer import DEFAULT_PONDER_MS, DEFAULT_POSITIONS, Computer, available as computer_available
+from .computer import DEFAULT_PONDER_MS, DEFAULT_POSITIONS, Computer, available as computer_available, playing_threads
 from .engine import SIZE, Game, Move, State, on_board, parse_square, piece_at, square_name, target
 from .cli import result_text
 from .record import DEFAULT_DIR, Recorder
@@ -324,8 +324,10 @@ def make_handler(session: Session):
 
 def serve(host: str = "127.0.0.1", port: int = 8765, seed: int | None = None, *, mode: str = "two-player",
           human: str = "red", positions: int = DEFAULT_POSITIONS, table: str | None = None,
-          games_dir: Path | str | None = None, ponder_ms: int = DEFAULT_PONDER_MS) -> ThreadingHTTPServer:
-    computer = Computer(positions, table, ponder_ms=ponder_ms) if computer_available() else None
+          games_dir: Path | str | None = None, ponder_ms: int = DEFAULT_PONDER_MS,
+          threads: int | None = None) -> ThreadingHTTPServer:
+    search = {"threads": playing_threads() if threads is None else threads}
+    computer = Computer(positions, table, ponder_ms=ponder_ms, search=search) if computer_available() else None
     server = ThreadingHTTPServer((host, port), make_handler(Session(
         seed, mode=mode if computer or mode == "two-player" else "two-player", human=human, computer=computer,
         games_dir=games_dir,
@@ -345,15 +347,17 @@ def main(argv: list[str] | None = None) -> int:
                         help=f"positions the computer looks at per move (default {DEFAULT_POSITIONS:,}, about 1.3 seconds)")
     parser.add_argument("--table", help="an endgame table file made by rust/target/release/build_table, for the deal it was built for")
     parser.add_argument("--ponder-seconds", type=float, default=DEFAULT_PONDER_MS / 1000,
-                        help="the longest the computer thinks on your time for one move, which keeps one core busy "
+                        help="the longest the computer thinks on your time for one move, which keeps its search threads busy "
                              f"(default {DEFAULT_PONDER_MS // 1000}; 0 turns it off)")
+    parser.add_argument("--threads", type=int, choices=range(1, 65), metavar="N",
+                        help=f"threads the computer searches with (default {playing_threads()} on this machine)")
     parser.add_argument("--games", default=str(DEFAULT_DIR), help="where games are saved (default: games/ in the project)")
     parser.add_argument("--no-record", action="store_true", help="do not save games")
     args = parser.parse_args(argv)
     try:
         server = serve(port=args.port, seed=args.seed, mode="two-player" if args.two_player else "computer",
                        human=args.human, positions=args.positions, table=args.table,
-                       ponder_ms=round(args.ponder_seconds * 1000),
+                       ponder_ms=round(args.ponder_seconds * 1000), threads=args.threads,
                        games_dir=None if args.no_record else args.games)
     except OSError as e:
         print(f"Could not start on port {args.port}: {e.strerror}. Try --port with another number.")
