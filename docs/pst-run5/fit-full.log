@@ -1,0 +1,26 @@
+1797237149 6351483 positions read; left out: 0 where the search saw a forced result, 0 where the side to move could capture
+1797237149 6351483 positions kept, from 200000 games: the side to move won 50.6%, drew 0.8%
+1797237150 step 1 of 400: loss 0.693147 on 5708745 positions (with the pull toward zero 0.693147), largest slope 5.20e-1
+1797237160 step 25 of 400: loss 0.496373 on 5708745 positions (with the pull toward zero 0.505251), largest slope 2.43e-2
+1797237171 step 50 of 400: loss 0.488820 on 5708745 positions (with the pull toward zero 0.496036), largest slope 2.31e-3
+1797237181 step 75 of 400: loss 0.487245 on 5708745 positions (with the pull toward zero 0.493856), largest slope 1.25e-3
+1797237192 step 100 of 400: loss 0.486692 on 5708745 positions (with the pull toward zero 0.492662), largest slope 5.52e-4
+1797237206 step 125 of 400: loss 0.486318 on 5708745 positions (with the pull toward zero 0.491824), largest slope 6.04e-4
+1797237216 step 150 of 400: loss 0.486054 on 5708745 positions (with the pull toward zero 0.491198), largest slope 4.83e-4
+1797237230 step 175 of 400: loss 0.485854 on 5708745 positions (with the pull toward zero 0.490718), largest slope 4.30e-4
+1797237241 step 200 of 400: loss 0.485700 on 5708745 positions (with the pull toward zero 0.490342), largest slope 3.90e-4
+1797237252 step 225 of 400: loss 0.485578 on 5708745 positions (with the pull toward zero 0.490045), largest slope 3.60e-4
+1797237264 step 250 of 400: loss 0.485480 on 5708745 positions (with the pull toward zero 0.489808), largest slope 3.38e-4
+1797237275 step 275 of 400: loss 0.485402 on 5708745 positions (with the pull toward zero 0.489618), largest slope 3.21e-4
+1797237285 step 300 of 400: loss 0.485340 on 5708745 positions (with the pull toward zero 0.489466), largest slope 3.08e-4
+1797237297 step 325 of 400: loss 0.485291 on 5708745 positions (with the pull toward zero 0.489345), largest slope 2.98e-4
+1797237309 step 350 of 400: loss 0.485252 on 5708745 positions (with the pull toward zero 0.489252), largest slope 2.91e-4
+1797237320 step 375 of 400: loss 0.485224 on 5708745 positions (with the pull toward zero 0.489181), largest slope 2.85e-4
+1797237332 step 400 of 400: loss 0.485204 on 5708745 positions (with the pull toward zero 0.489133), largest slope 2.81e-4
+1797237351 positions fitted 5708745, left out 642738 (every 10th game)
+1797237351 loss on the games left out (lower is better, 0.6931 is a coin toss):
+1797237351   knowing nothing about the position   0.69295
+1797237351   hand-made evaluation, best rate      0.58274   (fitted games 0.58264, 72 points per unit of log-odds)
+1797237351   fitted table                         0.48534   (fitted games 0.48520, largest slope left 2.8e-4)
+1797237351 one unit of log-odds is 135.4 points
+1797237351 wrote /home/dheirav/Code/Onitama/docs/pst-run5/full.part

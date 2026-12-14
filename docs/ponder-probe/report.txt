@@ -1,0 +1,40 @@
+48 replies to a human move where the search was open (of 76 computer moves)
+the human took: median 8.7 s, mean 13.9 s
+arm              moves  mean depth  against cold  deeper  same shallower  other move
+cold                48       11.83         +0.00       0    48         0           0
+keep-protect        48       11.96         +0.12       7    40         1           4
+keep-yield          48       11.94         +0.10       6    41         1           5
+narrow-protect      47       12.64         +0.89      27    19         1          13
+narrow-yield        47       12.68         +0.94      24    23         0          14
+wide-protect        48       12.44         +0.60      26    22         0          15
+wide-yield          48       12.42         +0.58      28    19         1          13
+
+keep-protect, by how long the human took:
+  0 to 8 s      21 moves, depth against cold +0.24
+  8 to 15 s     16 moves, depth against cold +0.06
+  over 15 s     11 moves, depth against cold +0.00
+
+keep-yield, by how long the human took:
+  0 to 8 s      21 moves, depth against cold +0.19
+  8 to 15 s     16 moves, depth against cold +0.12
+  over 15 s     11 moves, depth against cold -0.09
+
+narrow-protect, by how long the human took:
+  0 to 8 s      20 moves, depth against cold +1.10
+  8 to 15 s     16 moves, depth against cold +0.88
+  over 15 s     11 moves, depth against cold +0.55
+
+narrow-yield, by how long the human took:
+  0 to 8 s      20 moves, depth against cold +0.95
+  8 to 15 s     16 moves, depth against cold +1.06
+  over 15 s     11 moves, depth against cold +0.73
+
+wide-protect, by how long the human took:
+  0 to 8 s      21 moves, depth against cold +0.52
+  8 to 15 s     16 moves, depth against cold +0.56
+  over 15 s     11 moves, depth against cold +0.82
+
+wide-yield, by how long the human took:
+  0 to 8 s      21 moves, depth against cold +0.48
+  8 to 15 s     16 moves, depth against cold +0.62
+  over 15 s     11 moves, depth against cold +0.73

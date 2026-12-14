@@ -1,0 +1,278 @@
+3753 of 3753 positions played out
+  all positions                                  3753  won 3484 =  92.8% (95% range 92.0% to 93.6%)  quickest win 2973  moves 42521, slower 1210  NOT WON: no_progress 2, repetition 53, thrown_draw 47, thrown_loss 167
+
+Crab,Boar,Goose,Rooster,Crane
+  game, all                                       464  won  454 =  97.8% (95% range 96.1% to 98.8%)  quickest win  292  moves  7682, slower  346  NOT WON: repetition 5, thrown_loss 5
+  game, win in 3-5 plies                            8  won    8 = 100.0% (95% range 67.6% to 100.0%)  quickest win    8  moves    22, slower    0
+  game, win in 7-11 plies                          39  won   39 = 100.0% (95% range 91.0% to 100.0%)  quickest win   39  moves   204, slower    0
+  game, win in 13-19 plies                        111  won  111 = 100.0% (95% range 96.7% to 100.0%)  quickest win  108  moves   934, slower    3
+  game, win in 21-29 plies                        111  won  111 = 100.0% (95% range 96.7% to 100.0%)  quickest win   83  moves  1511, slower   33
+  game, win in 31-45 plies                        114  won  113 =  99.1% (95% range 95.2% to 99.8%)  quickest win   48  moves  2436, slower  126  NOT WON: repetition 1
+  game, win in 47-69 plies                         72  won   68 =  94.4% (95% range 86.6% to 97.8%)  quickest win    6  moves  2359, slower  170  NOT WON: repetition 2, thrown_loss 2
+  game, win in 71+ plies                            9  won    4 =  44.4% (95% range 18.9% to 73.3%)  quickest win    0  moves   216, slower   14  NOT WON: repetition 2, thrown_loss 3
+  uniform, all                                    700  won  633 =  90.4% (95% range 88.0% to 92.4%)  quickest win  453  moves 10479, slower  521  NOT WON: no_progress 1, repetition 25, thrown_draw 5, thrown_loss 36
+  uniform, win in 3-5 plies                       100  won  100 = 100.0% (95% range 96.3% to 100.0%)  quickest win  100  moves   223, slower    0
+  uniform, win in 7-11 plies                      100  won  100 = 100.0% (95% range 96.3% to 100.0%)  quickest win  100  moves   489, slower    0
+  uniform, win in 13-19 plies                     100  won  100 = 100.0% (95% range 96.3% to 100.0%)  quickest win   96  moves   826, slower    4
+  uniform, win in 21-29 plies                     100  won  100 = 100.0% (95% range 96.3% to 100.0%)  quickest win   90  moves  1249, slower   11
+  uniform, win in 31-45 plies                     100  won  100 = 100.0% (95% range 96.3% to 100.0%)  quickest win   49  moves  2084, slower   81
+  uniform, win in 47-69 plies                     100  won   87 =  87.0% (95% range 79.0% to 92.2%)  quickest win   18  moves  3123, slower  233  NOT WON: no_progress 1, repetition 5, thrown_draw 1, thrown_loss 6
+  uniform, win in 71+ plies                       100  won   46 =  46.0% (95% range 36.6% to 55.7%)  quickest win    0  moves  2485, slower  192  NOT WON: repetition 20, thrown_draw 4, thrown_loss 30
+
+Elephant,Mantis,Dragon,Monkey,Tiger
+  game, all                                       208  won  208 = 100.0% (95% range 98.2% to 100.0%)  quickest win  208  moves  1174, slower    0
+  game, win in 3-5 plies                           55  won   55 = 100.0% (95% range 93.5% to 100.0%)  quickest win   55  moves   138, slower    0
+  game, win in 7-11 plies                          94  won   94 = 100.0% (95% range 96.1% to 100.0%)  quickest win   94  moves   477, slower    0
+  game, win in 13-19 plies                         46  won   46 = 100.0% (95% range 92.3% to 100.0%)  quickest win   46  moves   359, slower    0
+  game, win in 21-29 plies                          9  won    9 = 100.0% (95% range 70.1% to 100.0%)  quickest win    9  moves   114, slower    0
+  game, win in 31-45 plies                          2  won    2 = 100.0% (95% range 34.2% to 100.0%)  quickest win    2  moves    36, slower    0
+  game, win in 47-69 plies                          2  won    2 = 100.0% (95% range 34.2% to 100.0%)  quickest win    2  moves    50, slower    0
+  uniform, all                                    532  won  518 =  97.4% (95% range 95.6% to 98.4%)  quickest win  513  moves  5156, slower   14  NOT WON: repetition 3, thrown_draw 5, thrown_loss 6
+  uniform, win in 3-5 plies                       100  won  100 = 100.0% (95% range 96.3% to 100.0%)  quickest win  100  moves   227, slower    0
+  uniform, win in 7-11 plies                      100  won  100 = 100.0% (95% range 96.3% to 100.0%)  quickest win  100  moves   454, slower    0
+  uniform, win in 13-19 plies                     100  won  100 = 100.0% (95% range 96.3% to 100.0%)  quickest win  100  moves   783, slower    0
+  uniform, win in 21-29 plies                     100  won  100 = 100.0% (95% range 96.3% to 100.0%)  quickest win  100  moves  1224, slower    0
+  uniform, win in 31-45 plies                     100  won   94 =  94.0% (95% range 87.5% to 97.2%)  quickest win   90  moves  1741, slower    6  NOT WON: thrown_draw 3, thrown_loss 3
+  uniform, win in 47-69 plies                      32  won   24 =  75.0% (95% range 57.9% to 86.7%)  quickest win   23  moves   727, slower    8  NOT WON: repetition 3, thrown_draw 2, thrown_loss 3
+
+Horse,Ox,Eel,Cobra,Elephant
+  game, all                                       433  won  405 =  93.5% (95% range 90.8% to 95.5%)  quickest win  340  moves  4762, slower  108  NOT WON: repetition 4, thrown_draw 6, thrown_loss 18
+  game, win in 3-5 plies                            9  won    9 = 100.0% (95% range 70.1% to 100.0%)  quickest win    9  moves    26, slower    0
+  game, win in 7-11 plies                          65  won   65 = 100.0% (95% range 94.4% to 100.0%)  quickest win   65  moves   350, slower    0
+  game, win in 13-19 plies                        149  won  149 = 100.0% (95% range 97.5% to 100.0%)  quickest win  149  moves  1219, slower    0
+  game, win in 21-29 plies                        105  won  105 = 100.0% (95% range 96.5% to 100.0%)  quickest win   78  moves  1382, slower   35
+  game, win in 31-45 plies                         78  won   69 =  88.5% (95% range 79.5% to 93.8%)  quickest win   35  moves  1380, slower   55  NOT WON: thrown_draw 3, thrown_loss 6
+  game, win in 47-69 plies                         14  won    6 =  42.9% (95% range 21.4% to 67.4%)  quickest win    4  moves   237, slower    8  NOT WON: repetition 1, thrown_draw 3, thrown_loss 4
+  game, win in 71+ plies                           13  won    2 =  15.4% (95% range 4.3% to 42.2%)  quickest win    0  moves   168, slower   10  NOT WON: repetition 3, thrown_loss 8
+  uniform, all                                    700  won  551 =  78.7% (95% range 75.5% to 81.6%)  quickest win  461  moves  7584, slower  212  NOT WON: no_progress 1, repetition 16, thrown_draw 31, thrown_loss 101
+  uniform, win in 3-5 plies                       100  won  100 = 100.0% (95% range 96.3% to 100.0%)  quickest win  100  moves   237, slower    0
+  uniform, win in 7-11 plies                      100  won  100 = 100.0% (95% range 96.3% to 100.0%)  quickest win  100  moves   476, slower    0
+  uniform, win in 13-19 plies                     100  won  100 = 100.0% (95% range 96.3% to 100.0%)  quickest win   97  moves   825, slower    3
+  uniform, win in 21-29 plies                     100  won  100 = 100.0% (95% range 96.3% to 100.0%)  quickest win   76  moves  1271, slower   30
+  uniform, win in 31-45 plies                     100  won   90 =  90.0% (95% range 82.6% to 94.5%)  quickest win   58  moves  1852, slower   61  NOT WON: repetition 1, thrown_draw 2, thrown_loss 7
+  uniform, win in 47-69 plies                     100  won   49 =  49.0% (95% range 39.4% to 58.7%)  quickest win   24  moves  1739, slower   79  NOT WON: no_progress 1, repetition 5, thrown_draw 11, thrown_loss 34
+  uniform, win in 71+ plies                       100  won   12 =  12.0% (95% range 7.0% to 19.8%)  quickest win    6  moves  1184, slower   39  NOT WON: repetition 10, thrown_draw 18, thrown_loss 60
+
+Tiger,Ox,Crane,Monkey,Dragon
+  game, all                                       212  won  212 = 100.0% (95% range 98.2% to 100.0%)  quickest win  212  moves  1131, slower    0
+  game, win in 3-5 plies                           51  won   51 = 100.0% (95% range 93.0% to 100.0%)  quickest win   51  moves   131, slower    0
+  game, win in 7-11 plies                         104  won  104 = 100.0% (95% range 96.4% to 100.0%)  quickest win  104  moves   511, slower    0
+  game, win in 13-19 plies                         49  won   49 = 100.0% (95% range 92.7% to 100.0%)  quickest win   49  moves   386, slower    0
+  game, win in 21-29 plies                          7  won    7 = 100.0% (95% range 64.6% to 100.0%)  quickest win    7  moves    86, slower    0
+  game, win in 31-45 plies                          1  won    1 = 100.0% (95% range 20.7% to 100.0%)  quickest win    1  moves    17, slower    0
+  uniform, all                                    504  won  503 =  99.8% (95% range 98.9% to 100.0%)  quickest win  494  moves  4553, slower    9  NOT WON: thrown_loss 1
+  uniform, win in 3-5 plies                       100  won  100 = 100.0% (95% range 96.3% to 100.0%)  quickest win  100  moves   231, slower    0
+  uniform, win in 7-11 plies                      100  won  100 = 100.0% (95% range 96.3% to 100.0%)  quickest win  100  moves   470, slower    0
+  uniform, win in 13-19 plies                     100  won  100 = 100.0% (95% range 96.3% to 100.0%)  quickest win  100  moves   794, slower    0
+  uniform, win in 21-29 plies                     100  won  100 = 100.0% (95% range 96.3% to 100.0%)  quickest win   95  moves  1232, slower    5
+  uniform, win in 31-45 plies                     100  won   99 =  99.0% (95% range 94.6% to 99.8%)  quickest win   95  moves  1728, slower    4  NOT WON: thrown_loss 1
+  uniform, win in 47-69 plies                       4  won    4 = 100.0% (95% range 51.0% to 100.0%)  quickest win    4  moves    98, slower    0
+
+all deals together, by how far the win was at the start
+  win in 3-5 plies                                523  won  523 = 100.0% (95% range 99.3% to 100.0%)  quickest win  523  moves  1235, slower    0
+  win in 7-11 plies                               702  won  702 = 100.0% (95% range 99.5% to 100.0%)  quickest win  702  moves  3431, slower    0
+  win in 13-19 plies                              755  won  755 = 100.0% (95% range 99.5% to 100.0%)  quickest win  745  moves  6126, slower   10
+  win in 21-29 plies                              632  won  632 = 100.0% (95% range 99.4% to 100.0%)  quickest win  538  moves  8069, slower  114
+  win in 31-45 plies                              595  won  568 =  95.5% (95% range 93.5% to 96.9%)  quickest win  378  moves 11274, slower  333  NOT WON: repetition 2, thrown_draw 8, thrown_loss 17
+  win in 47-69 plies                              324  won  240 =  74.1% (95% range 69.0% to 78.5%)  quickest win   81  moves  8333, slower  498  NOT WON: no_progress 2, repetition 16, thrown_draw 17, thrown_loss 49
+  win in 71+ plies                                222  won   64 =  28.8% (95% range 23.3% to 35.1%)  quickest win    6  moves  4053, slower  255  NOT WON: repetition 35, thrown_draw 22, thrown_loss 101
+
+the player's moves, by how far the win was when it moved
+  distance   moves   gave the win away    made it slower    its search had proved the win
+  1           3484       0 =  0.000%       0 =  0.00%     3484 = 100.0%
+  3-5         6634       0 =  0.000%       0 =  0.00%     6634 = 100.0%
+  7-11        8103       0 =  0.000%       1 =  0.01%     8103 = 100.0%
+  13-19       7640       0 =  0.000%      39 =  0.51%     7223 =  94.5%
+  21-29       6399       3 =  0.047%     336 =  5.25%     1664 =  26.0%
+  31-45       5709      24 =  0.420%     500 =  8.76%        1 =   0.0%
+  47-69       3504     114 =  3.253%     289 =  8.25%        0 =   0.0%
+  71+         1048      73 =  6.966%      45 =  4.29%        0 =   0.0%
+  the nearest win that was given away was 29 plies off; half of them were 67 or more
+
+the computer's moves: 42521, mean 0.57 s, longest 1.43 s, mean depth 11.3
+  of them 15412 where its own search did not see a forced result: mean 1.40 s, mean depth 17.9
+moves that gave the win away outright: 214 of 42521 = 0.503%
+
+not won (269), first 60:
+  id 547 uniform win in 43: thrown_loss after 1 plies
+      at  .R........r..b.r........B Dragon,Tiger Crane,Ox Monkey blue   (win in 43)
+      it played Ox e5-e4, the table plays Crane e5-e4; after: win 39
+  id 854 uniform win in 39: thrown_loss after 3 plies
+      at  ..R....r.........b....B.. Dragon,Tiger Elephant,Monkey Mantis red   (win in 37)
+      it played Dragon c2-d1, the table plays Tiger c1-c3; after: win 39
+  id 898 uniform win in 59: repetition after 43 plies
+      at  ..R....r....b.....B...... Elephant,Tiger Dragon,Monkey Mantis blue   (win in 45)
+      it played Monkey c3-b4, the table plays Monkey c3-b4; after: third repetition
+  id 903 uniform win in 55: thrown_loss after 7 plies
+      at  ......r..R........B....b. Mantis,Monkey Dragon,Tiger Elephant red   (win in 49)
+      it played Monkey b2-c3, the table plays Mantis b2-c3; after: win 35
+  id 927 uniform win in 33: thrown_draw after 5 plies
+      at  ..r..R..........b....B... Elephant,Monkey Dragon,Tiger Mantis blue   (win in 29)
+      it played Dragon b4-c5, the table plays Dragon b4-d3; after: draw 0
+  id 928 uniform win in 55: thrown_loss after 3 plies
+      at  .....Rr...........b..B... Dragon,Tiger Elephant,Monkey Mantis red   (win in 53)
+      it played Dragon b2-d3, the table plays Dragon a2-b1; after: win 29
+  id 952 uniform win in 63: thrown_loss after 15 plies
+      at  ......r..R........B....b. Mantis,Monkey Dragon,Tiger Elephant red   (win in 49)
+      it played Monkey b2-c3, the table plays Mantis b2-c3; after: win 35
+  id 1023 uniform win in 47: repetition after 32 plies
+      at  .......r....b.R....B..... Monkey,Tiger Dragon,Mantis Elephant blue   (win in 33)
+      it played Dragon c3-d4, the table plays Dragon c3-d4; after: the defender repeats a third time
+  id 1027 uniform win in 49: repetition after 31 plies
+      at  .......rR.......b.B...... Monkey,Tiger Dragon,Elephant Mantis blue   (win in 43)
+      it played Dragon d4-c5, the table plays Dragon d4-c5; after: third repetition
+  id 1076 uniform win in 35: thrown_loss after 5 plies
+      at  ......r.R........b....B.. Mantis,Monkey Elephant,Tiger Dragon blue   (win in 31)
+      it played Elephant c5-d4, the table plays Elephant c4-b4; after: win 47
+  id 1110 uniform win in 49: thrown_draw after 1 plies
+      at  ..br....R.......B....b... Elephant,Monkey Dragon,Mantis Tiger red   (win in 49)
+      it played Monkey d2-c1, the table plays Elephant d1-c1; after: draw 0
+  id 1236 uniform win in 41: thrown_draw after 17 plies
+      at  ...R....r..........B..b.. Dragon,Tiger Elephant,Monkey Mantis red   (win in 29)
+      it played Dragon d2-c1, the table plays Dragon d2-b3; after: draw 0
+  id 1251 uniform win in 31: thrown_draw after 7 plies
+      at  ...R....r..........B..b.. Dragon,Tiger Elephant,Monkey Mantis red   (win in 29)
+      it played Dragon d2-c1, the table plays Dragon d2-b3; after: draw 0
+  id 1278 uniform win in 61: thrown_draw after 3 plies
+      at  ...R...r...........B...b. Mantis,Monkey Dragon,Elephant Tiger red   (win in 59)
+      it played Mantis c2-c1, the table plays Mantis d1-e2; after: draw 0
+  id 1348 uniform win in 37: thrown_loss after 7 plies
+      at  ......R.r........b....B.. Mantis,Monkey Elephant,Tiger Dragon blue   (win in 31)
+      it played Elephant c5-b4, the table plays Elephant c4-d4; after: win 47
+  id 1468 uniform win in 81: repetition after 36 plies
+      at  ......r..R...b....B...... Goose,Rooster Boar,Crane Crab blue   (win in 63)
+      it played Crane d3-c4, the table plays Crane d3-c4; after: the defender repeats a third time
+  id 1608 uniform win in 75: repetition after 18 plies
+      at  ......R.r.......b.B...... Crane,Goose Boar,Rooster Crab blue   (win in 71)
+      it played Boar b4-c4, the table plays Boar b4-c4; after: the defender repeats a third time
+  id 1610 uniform win in 65: repetition after 34 plies
+      at  ........rR..b......B..... Boar,Goose Crane,Rooster Crab blue   (win in 47)
+      it played Crane c3-d4, the table plays Crane c3-d4; after: the defender repeats a third time
+  id 1614 uniform win in 73: thrown_loss after 1 plies
+      at  .r...b.....R.........B..b Boar,Crab Goose,Rooster Crane red   (win in 73)
+      it played Boar b3-b4, the table plays Crab b3-b4; after: win 51
+  id 1619 uniform win in 63: thrown_loss after 55 plies
+      at  .......r..B...R..b....... Crane,Goose Crab,Rooster Boar red   (win in 67)
+      it played Crane e3-d2, the table plays Crane c2-b1; after: win 59
+  id 1624 uniform win in 75: repetition after 17 plies
+      at  .........R...b.r......B.. Crane,Goose Boar,Crab Rooster blue   (win in 89)
+      it played Boar d3-c3, the table plays Boar d3-c3; after: third repetition
+  id 1631 uniform win in 75: thrown_loss after 3 plies
+      at  ......r.R.......b..B..... Boar,Goose Crane,Rooster Crab blue   (win in 73)
+      it played Crane e4-e3, the table plays Crane b4-c5; after: win 67
+  id 1645 uniform win in 77: thrown_loss after 7 plies
+      at  .......R.....r..B...b.... Crab,Rooster Crane,Goose Boar red   (win in 71)
+      it played Rooster d3-c3, the table plays Rooster c2-d2; after: win 63
+  id 1649 uniform win in 79: thrown_loss after 3 plies
+      at  .........R....r.B...b.... Crane,Rooster Crab,Goose Boar red   (win in 77)
+      it played Crane e3-d2, the table plays Rooster e3-d2; after: win 69
+  id 1696 uniform win in 67: thrown_draw after 5 plies
+      at  ...r..R.........b..B..... Boar,Rooster Crane,Goose Crab red   (win in 63)
+      it played Boar d1-d2, the table plays Boar d1-c1; after: draw 0
+  id 1699 game win in 71: repetition after 23 plies
+      at  .......rR........b.B..... Boar,Goose Crane,Rooster Crab red   (win in 61)
+      it played Boar d2-e2, the table plays Boar d2-e2; after: third repetition
+  id 1704 uniform win in 69: thrown_loss after 7 plies
+      at  .......rR........B....b.. Crane,Rooster Boar,Goose Crab blue   (win in 63)
+      it played Boar c5-b5, the table plays Boar c4-b4; after: win 71
+  id 1708 uniform win in 79: thrown_loss after 11 plies
+      at  ......R....r...b..B...... Boar,Crane Crab,Goose Rooster red   (win in 69)
+      it played Boar b3-c3, the table plays Crane b3-c2; after: win 85
+  id 1728 uniform win in 79: thrown_loss after 7 plies
+      at  .....rR..........b.....B. Goose,Rooster Crab,Crane Boar red   (win in 73)
+      it played Goose b2-c2, the table plays Goose a2-b1; after: win 75
+  id 1735 uniform win in 73: repetition after 46 plies
+      at  .....R......r..Bb........ Crane,Rooster Boar,Goose Crab red   (win in 47)
+      it played Crane c3-b2, the table plays Crane c3-b2; after: the defender repeats a third time
+  id 1762 uniform win in 55: repetition after 40 plies
+      at  .......r..B...R..b....... Crab,Rooster Crane,Goose Boar blue   (win in 67)
+      it played Crane c4-d5, the table plays Crane c4-d5; after: the defender repeats a third time
+  id 1778 uniform win in 77: repetition after 32 plies
+      at  .....R..r..b....B........ Goose,Rooster Boar,Crane Crab blue   (win in 63)
+      it played Crane b3-c4, the table plays Crane b3-c4; after: the defender repeats a third time
+  id 1822 uniform win in 73: thrown_loss after 31 plies
+      at  ........Rr.........b..B.. Crane,Goose Crab,Rooster Boar red   (win in 59)
+      it played Goose d2-c2, the table plays Goose d2-c3; after: win 69
+  id 1825 uniform win in 51: thrown_loss after 3 plies
+      at  R.r.........B....b..r.... Crane,Rooster Boar,Goose Crab blue   (win in 49)
+      it played Goose c4-b4, the table plays Goose c4-d4; after: win 41
+  id 1828 game win in 77: thrown_loss after 11 plies
+      at  .....R..r......B......b.. Crane,Rooster Crab,Goose Boar red   (win in 67)
+      it played Crane d2-d3, the table plays Crane d2-c1; after: win 81
+  id 1862 game win in 97: thrown_loss after 21 plies
+      at  ........R.......r.b.....B Crab,Crane Boar,Rooster Goose blue   (win in 83)
+      it played Rooster d4-c4, the table plays Boar e5-e4; after: win 57
+  id 1876 uniform win in 79: thrown_loss after 3 plies
+      at  ..r....R.B..............b Boar,Crab Crane,Goose Rooster blue   (win in 77)
+      it played Crane e2-d3, the table plays Goose e2-d3; after: win 77
+  id 1878 uniform win in 77: thrown_loss after 7 plies
+      at  ...R....r..........B.b... Boar,Goose Crab,Rooster Crane red   (win in 71)
+      it played Boar d1-c1, the table plays Goose d1-c1; after: win 59
+  id 1881 uniform win in 71: thrown_loss after 5 plies
+      at  .......r..B...R..b....... Crane,Goose Crab,Rooster Boar red   (win in 67)
+      it played Crane e3-d2, the table plays Crane c2-b1; after: win 59
+  id 1883 uniform win in 75: thrown_loss after 13 plies
+      at  ..R...r...B......b....... Goose,Rooster Boar,Crane Crab blue   (win in 63)
+      it played Crane a3-b4, the table plays Boar a3-b3; after: win 79
+  id 1893 game win in 63: repetition after 26 plies
+      at  ......r..R...b....B...... Goose,Rooster Boar,Crane Crab blue   (win in 63)
+      it played Crane d3-c4, the table plays Crane d3-c4; after: the defender repeats a third time
+  id 1929 uniform win in 85: thrown_draw after 35 plies
+      at  .....Rr......b.B......... Boar,Rooster Crab,Crane Goose blue   (win in 63)
+      it played Crab d3-d2, the table plays Crane d3-c4; after: draw 0
+  id 1955 uniform win in 73: repetition after 25 plies
+      at  .....R.r........Bb....... Crane,Rooster Boar,Goose Crab blue   (win in 61)
+      it played Boar b4-a4, the table plays Boar b4-a4; after: third repetition
+  id 1961 uniform win in 89: thrown_loss after 5 plies
+      at  ..r.....R........b.B..... Boar,Goose Crane,Rooster Crab blue   (win in 85)
+      it played Crane c4-b5, the table plays Crane e4-e3; after: win 79
+  id 1976 uniform win in 79: repetition after 21 plies
+      at  ......R.r.......b.B...... Crane,Goose Boar,Rooster Crab blue   (win in 71)
+      it played Boar b4-c4, the table plays Boar b4-c4; after: third repetition
+  id 1979 uniform win in 73: repetition after 16 plies
+      at  ......r.R.......B.b...... Boar,Goose Crane,Rooster Crab red   (win in 71)
+      it played Boar b2-c2, the table plays Boar b2-c2; after: the defender repeats a third time
+  id 1980 game win in 53: repetition after 20 plies
+      at  ........rR..b......B..... Boar,Goose Crane,Rooster Crab blue   (win in 47)
+      it played Crane c3-d4, the table plays Crane c3-d4; after: the defender repeats a third time
+  id 1988 uniform win in 71: thrown_draw after 13 plies
+      at  .....Rr......b.B......... Boar,Rooster Crab,Crane Goose blue   (win in 63)
+      it played Crab d3-d2, the table plays Crane d3-c4; after: draw 0
+  id 2000 uniform win in 75: thrown_loss after 7 plies
+      at  r...R.........B..b..r.... Boar,Goose Crab,Rooster Crane blue   (win in 83)
+      it played Crab c4-c3, the table plays Crab c4-a4; after: win 75
+  id 2004 uniform win in 71: thrown_loss after 1 plies
+      at  ..Rr.............B.b...r. Boar,Crane Crab,Goose Rooster blue   (win in 71)
+      it played Crab c4-c3, the table plays Goose e4-d5; after: win 71
+  id 2013 uniform win in 69: thrown_loss after 27 plies
+      at  .....rR........b......B.. Crane,Rooster Crab,Goose Boar red   (win in 59)
+      it played Rooster b2-c2, the table plays Rooster b2-c3; after: win 69
+  id 2028 uniform win in 73: thrown_loss after 3 plies
+      at  .r.....R........b.....B.. Boar,Crane Crab,Rooster Goose red   (win in 71)
+      it played Boar c2-d2, the table plays Boar b1-b2; after: win 57
+  id 2058 game win in 77: thrown_loss after 7 plies
+      at  ..R......r.........B.b... Boar,Goose Crab,Rooster Crane red   (win in 71)
+      it played Boar e2-d2, the table plays Goose e2-d2; after: win 59
+  id 2067 uniform win in 57: repetition after 19 plies
+      at  ..R.....r........bB...... Boar,Goose Crab,Rooster Crane blue   (win in 69)
+      it played Crab c4-c3, the table plays Crab c4-c3; after: third repetition
+  id 2070 uniform win in 57: no_progress after 76 plies
+      at  .R..........r..Bb........ Crane,Goose Boar,Crab Rooster blue   (win in 51)
+      it played -, the table plays -; after: still won after 76 plies, never nearer than a win in 41
+  id 2081 uniform win in 81: thrown_draw after 3 plies
+      at  ..r.....R.b............B. Boar,Crab Goose,Rooster Crane blue   (win in 79)
+      it played Goose d5-e4, the table plays Rooster d5-c5; after: draw 0
+  id 2083 uniform win in 83: thrown_loss after 9 plies
+      at  ......Rr........b..B..... Boar,Rooster Crane,Goose Crab blue   (win in 75)
+      it played Crane e4-d5, the table plays Crane e4-e3; after: win 67
+  id 2111 uniform win in 63: thrown_loss after 5 plies
+      at  ........R....r..B......b. Crab,Crane Boar,Goose Rooster red   (win in 59)
+      it played Crane d3-c2, the table plays Crab d2-b2; after: win 71
+  id 2118 uniform win in 77: repetition after 29 plies
+      at  .......rR........b.B..... Boar,Goose Crane,Rooster Crab red   (win in 61)
+      it played Boar d2-e2, the table plays Boar d2-e2; after: third repetition
+  id 2149 uniform win in 73: repetition after 15 plies
+      at  ......r.R.......B.b...... Crane,Rooster Boar,Goose Crab blue   (win in 71)
+      it played Boar d4-c4, the table plays Boar d4-c4; after: third repetition
+
+269 positions that were not won written to docs/convert-run1/failures.jsonl

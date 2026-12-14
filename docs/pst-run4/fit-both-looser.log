@@ -1,0 +1,26 @@
+6351483 positions read; left out: 0 where the search saw a forced result, 0 where the side to move could capture
+6351483 positions kept, from 200000 games: the side to move won 50.6%, drew 0.8%
+step 1 of 400: loss 0.693147 on 5708745 positions (with the pull on card numbers 0.693147), largest slope 5.20e-1
+step 25 of 400: loss 0.511239 on 5708745 positions (with the pull on card numbers 0.512067), largest slope 1.39e-2
+step 50 of 400: loss 0.498593 on 5708745 positions (with the pull on card numbers 0.499930), largest slope 1.08e-2
+step 75 of 400: loss 0.494576 on 5708745 positions (with the pull on card numbers 0.496254), largest slope 3.55e-3
+step 100 of 400: loss 0.492984 on 5708745 positions (with the pull on card numbers 0.494856), largest slope 3.12e-3
+step 125 of 400: loss 0.492186 on 5708745 positions (with the pull on card numbers 0.494171), largest slope 2.05e-3
+step 150 of 400: loss 0.491712 on 5708745 positions (with the pull on card numbers 0.493759), largest slope 1.47e-3
+step 175 of 400: loss 0.491397 on 5708745 positions (with the pull on card numbers 0.493476), largest slope 1.17e-3
+step 200 of 400: loss 0.491174 on 5708745 positions (with the pull on card numbers 0.493268), largest slope 9.49e-4
+step 225 of 400: loss 0.491010 on 5708745 positions (with the pull on card numbers 0.493110), largest slope 7.99e-4
+step 250 of 400: loss 0.490887 on 5708745 positions (with the pull on card numbers 0.492987), largest slope 6.90e-4
+step 275 of 400: loss 0.490793 on 5708745 positions (with the pull on card numbers 0.492890), largest slope 6.07e-4
+step 300 of 400: loss 0.490722 on 5708745 positions (with the pull on card numbers 0.492813), largest slope 5.44e-4
+step 325 of 400: loss 0.490668 on 5708745 positions (with the pull on card numbers 0.492753), largest slope 4.95e-4
+step 350 of 400: loss 0.490627 on 5708745 positions (with the pull on card numbers 0.492705), largest slope 4.58e-4
+step 375 of 400: loss 0.490598 on 5708745 positions (with the pull on card numbers 0.492670), largest slope 4.31e-4
+step 400 of 400: loss 0.490578 on 5708745 positions (with the pull on card numbers 0.492646), largest slope 4.13e-4
+positions fitted 5708745, left out 642738 (every 10th game)
+loss on the games left out (lower is better, 0.6931 is a coin toss):
+  knowing nothing about the position   0.69295
+  hand-made evaluation, best rate      0.58274   (fitted games 0.58264, 72 points per unit of log-odds)
+  fitted table                         0.49015   (fitted games 0.49058, largest slope left 4.1e-4)
+one unit of log-odds is 104.8 points
+wrote /home/dheirav/Code/Onitama/docs/pst-run4/both-looser.txt

@@ -1,0 +1,18 @@
+200 positions, go 1000000, evaluation table built-in; 119 open for every arm
+arm             depth   positions    M/s  s/move  forced   against base: identical    result open move  depth   work   time
+base            10.67   1,000,001   6.11   0.164      78                  200/200   200/200   119/119   +0.00   1.00   1.00   race=6 atk_master=40 mobility=3 escapes=10 tt=1 qs=2
+to-the-end      10.82   1,000,001   6.15   0.163      77                   67/200    97/200    91/119   +0.15   1.00   0.99   race=6 atk_master=40 mobility=3 escapes=10 tt=1 qs=9
+answer1         10.50   1,000,001   7.10   0.141      80                   12/200    79/200    95/119   -0.18   1.00   0.86   race=6 atk_master=40 mobility=3 escapes=10 tt=1 qs=2 evade=1
+answer2         10.36   1,000,001   7.37   0.136      79                   13/200    78/200    95/119   -0.31   1.00   0.83   race=6 atk_master=40 mobility=3 escapes=10 tt=1 qs=2 evade=2
+end-answer1     10.50   1,000,001   7.13   0.140      80                   14/200    80/200    86/119   -0.17   1.00   0.86   race=6 atk_master=40 mobility=3 escapes=10 tt=1 qs=9 evade=1
+end-answer2     10.44   1,000,001   7.32   0.137      80                   13/200    78/200    84/119   -0.24   1.00   0.83   race=6 atk_master=40 mobility=3 escapes=10 tt=1 qs=9 evade=2
+
+200 positions, go 4000000000 8, evaluation table built-in; 141 open for every arm
+arm             depth   positions    M/s  s/move  forced   against base: identical    result open move  depth   work   time
+base             8.00     116,263   1.78   0.065      56                  200/200   200/200   141/141   +0.00   1.00   1.00   race=6 atk_master=40 mobility=3 escapes=10 tt=1 qs=2
+to-the-end       8.00      96,915   1.60   0.060      56                   49/200   102/200   113/141   +0.00   0.83   0.92   race=6 atk_master=40 mobility=3 escapes=10 tt=1 qs=9
+answer1          8.00     148,249   2.22   0.067      58                    8/200    85/200   111/141   +0.00   1.28   1.02   race=6 atk_master=40 mobility=3 escapes=10 tt=1 qs=2 evade=1
+answer2          8.00     149,574   2.24   0.067      59                    8/200    89/200   112/141   +0.00   1.29   1.02   race=6 atk_master=40 mobility=3 escapes=10 tt=1 qs=2 evade=2
+end-answer1      8.00     129,085   2.04   0.063      58                    8/200    72/200   107/141   +0.00   1.11   0.97   race=6 atk_master=40 mobility=3 escapes=10 tt=1 qs=9 evade=1
+end-answer2      8.00     135,271   2.13   0.063      59                    8/200    71/200   110/141   +0.00   1.16   0.97   race=6 atk_master=40 mobility=3 escapes=10 tt=1 qs=9 evade=2
+

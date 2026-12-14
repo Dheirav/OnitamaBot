@@ -1,0 +1,17 @@
+Horse,Ox,Eel,Cobra,Elephant: drawing positions
+Horse,Ox,Eel,Cobra,Elephant: playing 40 games to the table
+Horse,Ox,Eel,Cobra,Elephant: 14,565 random positions drawn: draw 0.03%, loss 18.60%, not a position 7.44%, win 1 47.95%, win 13-19 4.15%, win 21-29 2.49%, win 3-5 13.46%, win 31-45 0.81%, win 47-69 0.24%, win 7-11 4.80%, win 71+ 0.04%
+Horse,Ox,Eel,Cobra,Elephant: 40 games: ended before the table 8, entered the table with 5 pieces 2, win 13-19 1, win 21-29 10, win 31-45 12, win 47-69 4, win 71+ 3
+  Horse,Ox,Eel,Cobra,Elephant        game     win in 13-19     1
+  Horse,Ox,Eel,Cobra,Elephant        game     win in 21-29    10
+  Horse,Ox,Eel,Cobra,Elephant        game     win in 31-45    12
+  Horse,Ox,Eel,Cobra,Elephant        game     win in 47-69     4
+  Horse,Ox,Eel,Cobra,Elephant        game     win in 71+       3
+  Horse,Ox,Eel,Cobra,Elephant        uniform  win in 13-19     6
+  Horse,Ox,Eel,Cobra,Elephant        uniform  win in 21-29     6
+  Horse,Ox,Eel,Cobra,Elephant        uniform  win in 3-5       6
+  Horse,Ox,Eel,Cobra,Elephant        uniform  win in 31-45     6
+  Horse,Ox,Eel,Cobra,Elephant        uniform  win in 47-69     6
+  Horse,Ox,Eel,Cobra,Elephant        uniform  win in 7-11      6
+  Horse,Ox,Eel,Cobra,Elephant        uniform  win in 71+       6
+72 positions in /home/dheirav/Code/Onitama/docs/convert-run2/trial/positions.jsonl

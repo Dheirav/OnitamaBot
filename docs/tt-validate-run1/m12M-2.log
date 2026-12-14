@@ -1,0 +1,30 @@
+opening 962000: A as red win, A as blue win   [1/25, 3377s left]
+opening 962001: A as red win, A as blue win   [2/25, 2412s left]
+opening 962003: A as red win, A as blue loss   [3/25, 2090s left]
+opening 962004: A as red win, A as blue loss   [4/25, 1929s left]
+opening 962005: A as red win, A as blue win   [5/25, 2045s left]
+opening 962006: A as red win, A as blue loss   [6/25, 1914s left]
+opening 962007: A as red loss, A as blue loss   [7/25, 2003s left]
+opening 962008: A as red draw, A as blue win   [8/25, 2797s left]
+opening 962009: A as red win, A as blue win   [9/25, 2710s left]
+opening 962010: A as red loss, A as blue win   [10/25, 2288s left]
+opening 962011: A as red win, A as blue win   [11/25, 2140s left]
+opening 962013: A as red loss, A as blue win   [12/25, 2043s left]
+opening 962014: A as red win, A as blue win   [13/25, 1958s left]
+opening 962015: A as red win, A as blue win   [14/25, 1772s left]
+opening 962016: A as red win, A as blue win   [15/25, 1592s left]
+opening 962017: A as red win, A as blue win   [16/25, 1422s left]
+opening 962018: A as red loss, A as blue win   [17/25, 1242s left]
+opening 962019: A as red loss, A as blue win   [18/25, 1056s left]
+opening 962020: A as red win, A as blue loss   [19/25, 874s left]
+opening 962021: A as red win, A as blue loss   [20/25, 707s left]
+opening 962022: A as red win, A as blue loss   [21/25, 580s left]
+opening 962023: A as red win, A as blue loss   [22/25, 432s left]
+opening 962024: A as red win, A as blue loss   [23/25, 278s left]
+opening 962025: A as red loss, A as blue win   [24/25, 135s left]
+opening 962026: A as red win, A as blue loss   [25/25, 0s left]
+
+A (race=6,atk_master=40,mobility=3,escapes=10,qs=2,tt=1) vs B (race=6,atk_master=40,mobility=3,escapes=10,qs=2), A 9500000 and B 12000000 positions a move, 25 openings (2 skipped as decided), 50 games:
+  A: 33 wins, 1 draws, 16 losses, 0 at the 400-ply cap
+  pairs where A won both games: 9, where B won both: 1
+  time spent thinking: A 1759.2s, B 1470.3s

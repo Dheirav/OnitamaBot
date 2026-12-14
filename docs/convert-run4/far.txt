@@ -1,0 +1,6 @@
+positions in both arms: 3734 of 3734 and 3734
+THE JUDGED SET: win 47 plies or more   795 positions: base won 761, rel won 766; only base 8, only rel 13   (chance of that split if equal: 0.383)
+win 31 to 45 plies                   693 positions: base won 692, rel won 691; only base 1, only rel 0   (chance of that split if equal: 1)
+win 29 plies or nearer              2246 positions: base won 2246, rel won 2246; only base 0, only rel 0   (chance of that split if equal: 1)
+all positions                       3734 positions: base won 3699, rel won 3703; only base 9, only rel 13   (chance of that split if equal: 0.523)
+positions that games reached        1195 positions: base won 1194, rel won 1195; only base 0, only rel 1   (chance of that split if equal: 1)

@@ -1,0 +1,13 @@
+# Onitama evaluation table (see src/pst.rs for what the numbers mean).
+# Fitted by `tune fit` from 2249924 positions of self-play games (kept positions come from 82439 games, data/selfplay-1).
+# Loss on the games left out: 0.59511. The hand-made evaluation: 0.63222. Knowing nothing: 0.69315.
+# Options: iters 400 l2 0.001 cards false terms true keep-forced false skip-captures false every 1
+scale 69.88735199034312
+sq base student full 90 101 102 101 90 108 119 124 119 108 113 115 120 115 113 102 55 31 55 102 115 118 125 118 115
+sq base student bare 58 79 88 79 58 88 122 129 122 88 101 140 158 140 101 87 145 117 145 87 42 65 73 65 42
+sq base master full -12 1 10 1 -12 -3 1 4 1 -3 4 5 -17 5 4 40 24 7 24 40 53 141 0 141 53
+sq base master bare -64 -48 -36 -48 -64 -4 24 32 24 -4 65 61 54 61 65 71 84 54 84 71 56 -2 0 -2 56
+term tempo 13 12
+term atk_master 2 22
+term mobility 0 2
+term escapes 1 7

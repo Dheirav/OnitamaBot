@@ -1,0 +1,30 @@
+opening 952000: A as red loss, A as blue win   [1/25, 1376s left]
+opening 952001: A as red win, A as blue win   [2/25, 1449s left]
+opening 952002: A as red win, A as blue loss   [3/25, 1317s left]
+opening 952003: A as red loss, A as blue win   [4/25, 974s left]
+opening 952004: A as red win, A as blue loss   [5/25, 878s left]
+opening 952006: A as red loss, A as blue win   [6/25, 920s left]
+opening 952007: A as red loss, A as blue win   [7/25, 1065s left]
+opening 952008: A as red win, A as blue win   [8/25, 1227s left]
+opening 952009: A as red loss, A as blue win   [9/25, 1347s left]
+opening 952010: A as red loss, A as blue win   [10/25, 1214s left]
+opening 952011: A as red draw, A as blue loss   [11/25, 1314s left]
+opening 952012: A as red win, A as blue loss   [12/25, 1195s left]
+opening 952014: A as red win, A as blue loss   [13/25, 1051s left]
+opening 952015: A as red win, A as blue win   [14/25, 1028s left]
+opening 952017: A as red win, A as blue loss   [15/25, 928s left]
+opening 952019: A as red loss, A as blue loss   [16/25, 882s left]
+opening 952020: A as red win, A as blue loss   [17/25, 796s left]
+opening 952021: A as red win, A as blue loss   [18/25, 682s left]
+opening 952022: A as red loss, A as blue loss   [19/25, 645s left]
+opening 952023: A as red win, A as blue loss   [20/25, 552s left]
+opening 952025: A as red win, A as blue win   [21/25, 448s left]
+opening 952026: A as red loss, A as blue loss   [22/25, 335s left]
+opening 952027: A as red loss, A as blue loss   [23/25, 228s left]
+opening 952029: A as red win, A as blue loss   [24/25, 114s left]
+opening 952030: A as red win, A as blue win   [25/25, 0s left]
+
+A (race=6,atk_master=40,mobility=3,escapes=10,spare_moves=2,qs=2) vs B (race=6,atk_master=40,mobility=3,escapes=10,qs=2), A 11880000 and B 12000000 positions a move, 25 openings (4 skipped as decided), 50 games:
+  A: 25 wins, 1 draws, 24 losses, 0 at the 400-ply cap
+  pairs where A won both games: 5, where B won both: 4
+  time spent thinking: A 1418.6s, B 1400.6s

@@ -1,0 +1,247 @@
+/* Onitama web board.
+   Direction (pinned by the owner): the game's own look. Gold paper behind everything, cream parchment panels,
+   the painted game mat as the board and the printed card face for every card. Layout follows the owner's sketch:
+   opponent's cards, spare and your cards stacked on the left, the board in the middle, the history on the right.
+   The artwork is Arcane Wonders', see img/README.md before sharing this folder. */
+
+:root {
+  --ink: #2b1d12; --muted: #5a4630; --cream: #f3ebd0;
+  --gold: #d99a1e; --jade: #3f8a63;
+  --red: #b8281f; --blue: #2a4d8f;
+  --tint-red: #a8201a; --tint-blue: #2b3a8a; --tint-green: #3f7a3a;
+  --ease: cubic-bezier(0.23, 1, 0.32, 1);
+  --serif: Georgia, "Times New Roman", serif;
+  --sans: "Segoe UI", system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif;
+  /* the mat is a tall painting, 512 x 946. It is cropped top and bottom (object-fit: cover, centred) so the board can be wider than the screen is tall;
+     the grid sits at fixed fractions of the full picture and, being centred, stays centred in the crop */
+  --ribbon-h: 118px;
+  --mat-h: max(420px, min(900px, calc(100vh - 176px)));
+  --mat-w: min(calc(var(--mat-h) * 0.85), 44vw, 640px);
+  /* a card is 207 x 136; three hand panels have to fit the screen height */
+  --card-w: max(140px, min(215px, calc(((100vh - 68px) / 3 - 82px) * 1.522)));
+}
+* { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+html { background: #a9741e; scroll-padding-bottom: 96px; }
+body {
+  margin: 0; min-height: 100vh; color: var(--ink); font: 16px / 1.4 var(--sans);
+  background: #a9741e url("/img/paper.jpg") center / cover fixed;
+}
+h1, h2, p, ol { margin: 0; }
+button, summary { touch-action: manipulation; }
+:focus-visible { outline: 4px solid var(--ink); outline-offset: 2px; box-shadow: 0 0 0 2px var(--cream); }
+.skip { position: absolute; left: 8px; top: -80px; z-index: 10; padding: 12px 16px; background: var(--ink); color: var(--cream); font-weight: 700; }
+.skip:focus { top: 8px; }
+
+/* a parchment panel with the double ink frame of the rulebook's boxes */
+.panel {
+  background: var(--cream) url("/img/parchment.jpg") center / cover;
+  border: 3px solid var(--ink); box-shadow: inset 0 0 0 4px var(--cream), inset 0 0 0 6px var(--ink);
+  padding: 20px 22px;
+}
+h2 { font: 700 13px / 1 var(--sans); letter-spacing: 0.12em; text-transform: uppercase; color: var(--muted); padding-bottom: 12px; }
+
+/* ---------- layout, after the owner's sketch ---------- */
+.table {
+  min-height: 100vh; padding: 20px; display: grid; gap: 20px; align-items: start; justify-content: center;
+  grid-template-columns: minmax(0, 1fr) var(--mat-w) minmax(260px, 320px);
+}
+.hands { display: grid; gap: 14px; align-content: start; container-type: inline-size; }
+.hand { padding: 16px 20px 18px; }
+.hand[data-mover] { outline: 4px solid var(--gold); outline-offset: 3px; }
+.hand h2 { display: flex; align-items: center; gap: 10px; padding-bottom: 10px; }
+.hand h2 i { width: 12px; height: 12px; background: var(--o, var(--muted)); border: 1px solid var(--ink); }
+.hand h2[data-o="red"] { --o: var(--red); }
+.hand h2[data-o="blue"] { --o: var(--blue); }
+.hand h2 b { color: var(--ink); }
+.cardrow { display: flex; gap: 14px; align-items: center; }
+.spare-note { color: var(--muted); font-size: 15px; max-width: 22ch; }
+/* in a narrow column the spare card keeps its size and its note goes underneath */
+@container (max-width: 480px) {
+  #spare-cards { flex-wrap: wrap; }
+  #spare-cards .card { flex: 0 0 calc(50% - 7px); }
+  #spare-cards .spare-note { flex: 1 1 100%; max-width: none; font-size: 14px; }
+}
+.stage { display: flex; flex-direction: column; gap: 10px; width: var(--mat-w); container-type: inline-size; }
+
+/* ---------- the ribbon: whose move it is and what to do ---------- */
+.ribbon { display: flex; align-items: center; gap: 14px; height: var(--ribbon-h); padding: 10px 16px; overflow: hidden; }
+.mover {
+  flex: none; display: grid; place-items: center; width: 52px; height: 52px; border-radius: 50%;
+  background: var(--c, var(--ink)); color: var(--cream); border: 3px solid var(--ink);
+  box-shadow: inset 0 0 0 2px var(--cream); font: 700 22px / 1 var(--serif);
+}
+.mover[data-o="red"] { --c: var(--red); }
+.mover[data-o="blue"] { --c: var(--blue); }
+.mover[hidden] { display: none; }
+.ribbon-text { min-width: 0; }
+h1 { font: 700 26px / 1.1 var(--serif); text-wrap: balance; }
+#sub { margin-top: 4px; font-size: 14px; line-height: 1.3; color: var(--muted); text-wrap: pretty; }
+@container (max-width: 340px) { h1 { font-size: 21px; } #sub { font-size: 12.5px; } .mover { width: 44px; height: 44px; font-size: 19px; } }
+
+/* ---------- the mat: the painted board, with a 5 by 5 grid of buttons laid over its painted squares ---------- */
+.mat { position: relative; width: var(--mat-w); height: var(--mat-h); }
+.mat-img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: center; outline: 2px solid var(--ink); outline-offset: -2px; }
+.mat[data-flipped] .mat-img { transform: rotate(180deg); }
+.board {
+  position: absolute; left: 4.88%; width: 90.23%; aspect-ratio: 231 / 229.5; top: 50%; transform: translateY(-50%);
+  display: grid; grid-template: repeat(5, 1fr) / repeat(5, 1fr);
+}
+/* Without the artwork (it is not in the public copy) the squares and temple gates are drawn here instead. */
+.mat[data-plain] .mat-img { display: none; }
+.mat[data-plain] .board { background: var(--cream); outline: 2px solid var(--ink); }
+.mat[data-plain] .sq { border: 1px solid color-mix(in srgb, var(--ink) 40%, transparent); }
+.mat[data-plain] .sq[data-sq="c1"] { background-image: linear-gradient(color-mix(in srgb, var(--red) 22%, transparent) 0 0); }
+.mat[data-plain] .sq[data-sq="c5"] { background-image: linear-gradient(color-mix(in srgb, var(--blue) 22%, transparent) 0 0); }
+.sq {
+  position: relative; display: grid; place-items: center; padding: 0; border: 0; border-radius: 0;
+  background: transparent; color: inherit; cursor: default; transition: background-color 140ms var(--ease);
+}
+.coord { position: absolute; left: 2px; bottom: 2px; padding: 1px 3px; background: color-mix(in srgb, var(--cream) 88%, transparent); border: 1px solid color-mix(in srgb, var(--ink) 55%, transparent); font: 700 12px / 1 var(--sans); font-style: normal; color: var(--ink); pointer-events: none; }
+.coord:empty { display: none; }
+/* the last move played */
+.sq[data-last]::before { content: ""; position: absolute; left: 6px; top: 6px; width: 10px; height: 10px; background: var(--ink); transform: rotate(45deg); pointer-events: none; }
+/* squares the chosen card reaches (step 2), deeper where more of your pawns reach them; a number says how many */
+.sq[data-reach] { background-color: color-mix(in srgb, var(--jade) calc(18% + var(--n) * 14%), transparent); }
+/* hover or focus preview of any card, in its owner's colour */
+.sq[data-preview] { background-color: color-mix(in srgb, var(--pv) calc(10% + var(--pn) * 14%), transparent); outline: 3px dashed var(--pv); outline-offset: -6px; }
+.sq[data-pv="red"] { --pv: var(--red); }
+.sq[data-pv="blue"] { --pv: var(--blue); }
+.sq .n { position: absolute; top: 3px; right: 6px; font: 700 13px / 1 var(--sans); font-style: normal; font-variant-numeric: tabular-nums; color: var(--ink); }
+/* squares you can act on */
+.sq[data-role] { cursor: pointer; }
+.sq[data-role="movable"] { box-shadow: inset 0 0 0 3px var(--gold); background-color: color-mix(in srgb, var(--gold) 22%, transparent); }
+.sq[data-role="other"] { outline: 2px dashed var(--ink); outline-offset: -5px; }
+.sq[data-role="selected"] { background-color: color-mix(in srgb, var(--gold) 55%, transparent); box-shadow: inset 0 0 0 3px var(--gold); }
+.sq[data-role="dest"] { background-color: color-mix(in srgb, var(--jade) 62%, transparent); }
+.sq[data-role="dest"]:not([data-capture])::after { content: ""; width: 24%; height: 24%; border-radius: 50%; background: var(--ink); }
+.sq[data-role="dest"][data-capture]::after { content: ""; position: absolute; inset: 6%; border: 4px solid var(--red); border-radius: 50%; }
+.sq:focus-visible { outline: 4px solid var(--ink); outline-offset: -4px; z-index: 2; }
+.piece {
+  position: relative; z-index: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 1px;
+  width: 64%; aspect-ratio: 1; border-radius: 50%; background: var(--c); color: var(--cream);
+  border: 3px solid var(--ink); box-shadow: inset 0 0 0 2px var(--cream);
+  font: 700 clamp(13px, 2vw, 22px) / 1 var(--serif); transition: transform 140ms var(--ease);
+}
+.piece[data-o="red"] { --c: var(--red); }
+.piece[data-o="blue"] { --c: var(--blue); }
+.piece[data-master] { outline: 2px solid var(--ink); outline-offset: 2px; }
+.crown { width: 46%; height: auto; }
+.note { font-weight: 700; }
+
+/* ---------- cards: the printed card face, the move pattern drawn into its pale square ---------- */
+.card {
+  position: relative; display: block; flex: 1 1 0; width: auto; min-width: 0; max-width: var(--card-w); aspect-ratio: 207 / 136; padding: 0;
+  border: 2px solid var(--ink); background: url("/img/card.jpg") center / 100% 100%; color: var(--ink);
+  font: inherit; text-align: left; cursor: pointer; container-type: inline-size;
+}
+.card:disabled { cursor: default; }
+.card[data-tint="red"] { --tint: var(--tint-red); }
+.card[data-tint="blue"] { --tint: var(--tint-blue); }
+.card[data-tint="green"] { --tint: var(--tint-green); }
+.pat { position: absolute; left: 52%; top: 20%; width: 32.4%; height: 50%; display: grid; grid-template: repeat(5, 1fr) / repeat(5, 1fr); gap: 1px; padding: 1px; background: var(--ink); }
+.pat i { background: #fffdf4; }
+.pat i.x { background: var(--tint); }
+.pat i.o { background: var(--ink); }
+.bar {
+  position: absolute; left: 0; right: 0; bottom: 0; height: 25%; display: flex; align-items: center; gap: 3cqw; padding: 0 4cqw;
+  background: color-mix(in srgb, var(--tint) 58%, var(--cream)); border-top: 1px solid var(--ink);
+}
+.name { flex: 1; font: 700 7.6cqw / 1 var(--serif); }
+.chg { display: none; border: 1.5px solid var(--ink); padding: 1cqw 2cqw; font: 700 4cqw / 1 var(--sans); letter-spacing: 0.06em; text-transform: uppercase; }
+.card[data-mine][aria-pressed="true"] .chg { display: block; }
+.stamp { width: 7cqw; height: 7cqw; background: var(--st); border: 1px solid var(--ink); }
+.stamp[data-st="red"] { --st: var(--red); }
+.stamp[data-st="blue"] { --st: var(--blue); }
+.key { position: absolute; left: 3cqw; top: 3cqw; padding: 1cqw 2cqw; background: var(--cream); border: 1.5px solid var(--ink); font: 700 4.4cqw / 1 var(--sans); }
+.card[aria-pressed="true"] { outline: 4px solid var(--gold); outline-offset: 3px; }
+.card:focus-visible { outline-offset: 3px; }
+.card[aria-pressed="true"]:focus-visible { outline: 4px solid var(--ink); outline-offset: 3px; box-shadow: 0 0 0 3px var(--gold); }
+
+/* ---------- history, goal, rules and controls ---------- */
+.side { display: flex; flex-direction: column; position: sticky; top: 20px; height: calc(100vh - 40px); min-height: 520px; }
+#record:empty { display: none; }
+#record { flex: 1 1 auto; min-height: 120px; overflow: auto; overscroll-behavior: contain; list-style: none; padding: 0; }
+#record li { display: grid; grid-template-columns: 26px 12px 1fr; gap: 10px; align-items: baseline; padding: 9px 4px; border-bottom: 1px solid color-mix(in srgb, var(--ink) 25%, transparent); font-variant-numeric: tabular-nums; }
+#record li i { width: 12px; height: 12px; background: var(--o); border: 1px solid var(--ink); align-self: center; }
+#record li[data-o="red"] { --o: var(--red); }
+#record li[data-o="blue"] { --o: var(--blue); }
+#record li[aria-current="true"] { font-weight: 700; background: color-mix(in srgb, var(--gold) 28%, transparent); }
+#record small { display: block; color: var(--muted); font-weight: 400; }
+.empty { flex: 1 1 auto; color: var(--muted); max-width: 30ch; }
+.goal { margin-top: 12px; padding-top: 14px; border-top: 2px solid var(--ink); }
+.goal h2 { padding-bottom: 8px; }
+.goal p { font-size: 15px; line-height: 1.45; }
+.setup { margin-top: 10px; padding-top: 10px; }
+.setup-row { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.setup label { display: flex; flex-direction: column; gap: 5px; font: 700 12px / 1 var(--sans); letter-spacing: 0.06em; text-transform: uppercase; color: var(--muted); }
+.setup select { min-height: 44px; padding: 0 8px; border: 2px solid var(--ink); background: var(--cream); color: var(--ink); font: 700 14px / 1 var(--sans); }
+.setup select:disabled { opacity: 0.55; }
+.saved { margin-top: 8px; font-size: 12px; line-height: 1.35; color: var(--muted); overflow-wrap: anywhere; }
+.rules { margin-top: 10px; }
+.rules summary { display: flex; align-items: center; gap: 12px; min-height: 44px; font-weight: 700; cursor: pointer; list-style: none; }
+.rules summary::-webkit-details-marker { display: none; }
+.rules summary::before { content: ""; width: 9px; height: 9px; border-right: 3px solid currentColor; border-bottom: 3px solid currentColor; transform: rotate(-45deg); transition: transform 160ms var(--ease); }
+.rules[open] summary::before { transform: rotate(45deg); }
+.rules-body { max-height: 32vh; overflow: auto; overscroll-behavior: contain; }
+.rules-body p { margin-bottom: 10px; font-size: 14px; line-height: 1.45; }
+.toolbar { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin-top: 12px; padding-top: 14px; border-top: 2px solid var(--ink); }
+.btn {
+  min-height: 46px; padding: 0 4px; border: 2px solid var(--ink); background: var(--cream); color: var(--ink);
+  font: 700 14px / 1 var(--sans); white-space: nowrap; cursor: pointer;
+  transition: transform 140ms var(--ease), background-color 140ms var(--ease), color 140ms var(--ease);
+}
+.btn:active:not(:disabled) { transform: scale(0.97); }
+.btn:disabled { opacity: 0.45; cursor: not-allowed; }
+.btn[aria-pressed="true"], .btn[data-confirm] { background: var(--ink); color: var(--cream); }
+.toast { position: fixed; left: 50%; bottom: calc(24px + env(safe-area-inset-bottom)); transform: translateX(-50%); max-width: calc(100vw - 32px); padding: 14px 20px; background: #7d1a14; color: #fff; font-weight: 700; z-index: 20; border: 2px solid var(--ink); }
+
+@media (hover: hover) and (pointer: fine) {
+  .sq[data-role]:hover .piece { transform: scale(1.06); }
+  .sq[data-role="movable"]:hover, .sq[data-role="other"]:hover { background-color: color-mix(in srgb, var(--gold) 38%, transparent); }
+  .btn:hover:not(:disabled) { background: var(--ink); color: var(--cream); }
+  .card:not(:disabled):hover { outline: 3px solid color-mix(in srgb, var(--ink) 55%, transparent); outline-offset: 2px; }
+  .card[data-mine]:not(:disabled):hover { outline-color: var(--gold); }
+}
+@media (min-width: 1000px) and (max-width: 1179px) {
+  :root { --mat-h: max(420px, min(520px, calc(100vh - 180px))); --mat-w: min(calc(var(--mat-h) * 0.85), 36vw); }
+  .table { grid-template-columns: minmax(0, 1fr) var(--mat-w) minmax(220px, 240px); gap: 16px; padding: 16px; }
+  .toolbar .btn { font-size: 13px; }
+}
+@media (max-height: 800px) and (min-width: 1180px) {
+  :root { --mat-h: max(420px, min(900px, calc(100vh - 180px))); }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { transition-duration: 0.01ms !important; }
+}
+
+/* ---------- narrower screens: board first, then your cards, history last; the controls stay on screen ---------- */
+@media (max-width: 999px) {
+  :root {
+    --bar-h: 70px;
+    --mat-w: min(calc(100vw - 32px), 560px);
+    --mat-h: calc(var(--mat-w) * 1.15);
+    --card-w: 150px;
+  }
+  body { padding-bottom: 240px; }
+  .table { grid-template-columns: minmax(0, 1fr); justify-items: center; }
+  .stage { order: 1; }
+  .hands { order: 2; width: 100%; max-width: 640px; }
+  /* your two cards stay pinned above the controls, so a move never means scrolling between hand and board */
+  #hand-mine { position: fixed; left: 0; right: 0; bottom: var(--bar-h); z-index: 4; padding: 8px 12px 12px; border-width: 3px 0 0; box-shadow: none; outline: 0; }
+  #hand-mine h2 { padding-bottom: 6px; }
+  #hand-mine .cardrow { justify-content: center; gap: 10px; }
+  .side { order: 3; position: static; height: auto; width: 100%; max-width: 640px; }
+  #record { max-height: 40vh; }
+  .toolbar {
+    position: fixed; left: 0; right: 0; bottom: 0; z-index: 5; margin: 0; padding: 10px 14px max(10px, env(safe-area-inset-bottom));
+    background: var(--cream) url("/img/parchment.jpg") center / cover; border-top: 3px solid var(--ink);
+  }
+  .ribbon { height: auto; min-height: 0; }
+  .coord { font-size: 10px; padding: 0 2px; left: 1px; bottom: 1px; }
+}
+@media (max-width: 480px) {
+  .panel { padding: 14px 14px; }
+  .hand { padding: 12px 14px 14px; }
+  h1 { font-size: 22px; }
+  .cardrow { gap: 10px; }
+}

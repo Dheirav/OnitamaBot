@@ -1,0 +1,26 @@
+Elephant,Mantis,Dragon,Monkey,Tiger: drawing positions
+   100,000 random positions drawn, bands hold 100 100 100 100 55 9 1
+   200,000 random positions drawn, bands hold 100 100 100 100 100 29 2
+   300,000 random positions drawn, bands hold 100 100 100 100 100 48 3
+   400,000 random positions drawn, bands hold 100 100 100 100 100 61 3
+   500,000 random positions drawn, bands hold 100 100 100 100 100 77 5
+   600,000 random positions drawn, bands hold 100 100 100 100 100 96 5
+   700,000 random positions drawn, bands hold 100 100 100 100 100 100 6
+   800,000 random positions drawn, bands hold 100 100 100 100 100 100 7
+Elephant,Mantis,Dragon,Monkey,Tiger: playing 600 games to the table
+Elephant,Mantis,Dragon,Monkey,Tiger: 800,000 random positions drawn: draw 0.01%, loss 17.74%, not a position 7.86%, win 1 45.87%, win 13-19 2.19%, win 21-29 0.37%, win 3-5 19.92%, win 31-45 0.06%, win 47-69 0.02%, win 7-11 5.95%, win 71+ 0.00%
+Elephant,Mantis,Dragon,Monkey,Tiger: 600 games: ended before the table 339, entered the table with 4 pieces 7, entered the table with 5 pieces 60, entered with a win in 1 10, same position again 3, the defence captured at entry 8, win 13-19 68, win 21-29 26, win 3-5 20, win 31-45 14, win 47-69 5, win 7-11 40
+  Elephant,Mantis,Dragon,Monkey,Tiger game     win in 13-19    68
+  Elephant,Mantis,Dragon,Monkey,Tiger game     win in 21-29    26
+  Elephant,Mantis,Dragon,Monkey,Tiger game     win in 3-5      20
+  Elephant,Mantis,Dragon,Monkey,Tiger game     win in 31-45    14
+  Elephant,Mantis,Dragon,Monkey,Tiger game     win in 47-69     5
+  Elephant,Mantis,Dragon,Monkey,Tiger game     win in 7-11     40
+  Elephant,Mantis,Dragon,Monkey,Tiger uniform  win in 13-19   100
+  Elephant,Mantis,Dragon,Monkey,Tiger uniform  win in 21-29   100
+  Elephant,Mantis,Dragon,Monkey,Tiger uniform  win in 3-5     100
+  Elephant,Mantis,Dragon,Monkey,Tiger uniform  win in 31-45   100
+  Elephant,Mantis,Dragon,Monkey,Tiger uniform  win in 47-69   100
+  Elephant,Mantis,Dragon,Monkey,Tiger uniform  win in 7-11    100
+  Elephant,Mantis,Dragon,Monkey,Tiger uniform  win in 71+       7
+780 positions in /home/dheirav/Code/Onitama/docs/convert-run2/parts/mixed/positions.jsonl

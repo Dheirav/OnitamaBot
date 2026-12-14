@@ -1,0 +1,30 @@
+opening 960000: A as red loss, A as blue win   [1/25, 14s left]
+opening 960001: A as red loss, A as blue win   [2/25, 713s left]
+opening 960002: A as red loss, A as blue win   [3/25, 1176s left]
+opening 960003: A as red loss, A as blue win   [4/25, 1566s left]
+opening 960004: A as red win, A as blue loss   [5/25, 1296s left]
+opening 960005: A as red draw, A as blue loss   [6/25, 1654s left]
+opening 960007: A as red loss, A as blue win   [7/25, 1345s left]
+opening 960008: A as red win, A as blue win   [8/25, 1342s left]
+opening 960009: A as red win, A as blue win   [9/25, 1359s left]
+opening 960010: A as red win, A as blue loss   [10/25, 1180s left]
+opening 960012: A as red win, A as blue loss   [11/25, 1201s left]
+opening 960013: A as red win, A as blue win   [12/25, 1168s left]
+opening 960014: A as red loss, A as blue win   [13/25, 1135s left]
+opening 960015: A as red win, A as blue win   [14/25, 1125s left]
+opening 960016: A as red win, A as blue win   [15/25, 1160s left]
+opening 960017: A as red loss, A as blue win   [16/25, 1055s left]
+opening 960018: A as red loss, A as blue win   [17/25, 995s left]
+opening 960021: A as red loss, A as blue win   [18/25, 909s left]
+opening 960023: A as red win, A as blue loss   [19/25, 788s left]
+opening 960024: A as red win, A as blue win   [20/25, 673s left]
+opening 960025: A as red win, A as blue win   [21/25, 540s left]
+opening 960026: A as red loss, A as blue loss   [22/25, 402s left]
+opening 960027: A as red loss, A as blue win   [23/25, 263s left]
+opening 960028: A as red win, A as blue loss   [24/25, 129s left]
+opening 960029: A as red loss, A as blue win   [25/25, 0s left]
+
+A (race=6,atk_master=40,mobility=3,escapes=10,qs=2,tt=1) vs B (race=6,atk_master=40,mobility=3,escapes=10,qs=2), A 9500000 and B 12000000 positions a move, 25 openings (5 skipped as decided), 50 games:
+  A: 30 wins, 1 draws, 19 losses, 0 at the 400-ply cap
+  pairs where A won both games: 7, where B won both: 1
+  time spent thinking: A 1682.5s, B 1469.3s

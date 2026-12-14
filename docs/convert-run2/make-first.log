@@ -1,0 +1,24 @@
+Tiger,Ox,Crane,Monkey,Dragon: drawing positions
+   100,000 random positions drawn, bands hold 100 100 100 100 80 4 0
+   200,000 random positions drawn, bands hold 100 100 100 100 100 7 0
+   300,000 random positions drawn, bands hold 100 100 100 100 100 12 0
+   400,000 random positions drawn, bands hold 100 100 100 100 100 16 0
+   500,000 random positions drawn, bands hold 100 100 100 100 100 23 0
+   600,000 random positions drawn, bands hold 100 100 100 100 100 26 0
+   700,000 random positions drawn, bands hold 100 100 100 100 100 29 0
+   800,000 random positions drawn, bands hold 100 100 100 100 100 32 0
+Tiger,Ox,Crane,Monkey,Dragon: playing 600 games to the table
+Tiger,Ox,Crane,Monkey,Dragon: 800,000 random positions drawn: draw 0.00%, loss 18.00%, not a position 7.79%, win 1 43.53%, win 13-19 3.29%, win 21-29 0.59%, win 3-5 19.23%, win 31-45 0.08%, win 47-69 0.00%, win 7-11 7.47%
+Tiger,Ox,Crane,Monkey,Dragon: 600 games: ended before the table 317, entered the table with 4 pieces 9, entered the table with 5 pieces 68, entered with a win in 1 17, same position again 2, the defence captured at entry 4, win 13-19 72, win 21-29 34, win 3-5 13, win 31-45 8, win 7-11 56
+  Tiger,Ox,Crane,Monkey,Dragon       game     win in 13-19    72
+  Tiger,Ox,Crane,Monkey,Dragon       game     win in 21-29    34
+  Tiger,Ox,Crane,Monkey,Dragon       game     win in 3-5      13
+  Tiger,Ox,Crane,Monkey,Dragon       game     win in 31-45     8
+  Tiger,Ox,Crane,Monkey,Dragon       game     win in 7-11     56
+  Tiger,Ox,Crane,Monkey,Dragon       uniform  win in 13-19   100
+  Tiger,Ox,Crane,Monkey,Dragon       uniform  win in 21-29   100
+  Tiger,Ox,Crane,Monkey,Dragon       uniform  win in 3-5     100
+  Tiger,Ox,Crane,Monkey,Dragon       uniform  win in 31-45   100
+  Tiger,Ox,Crane,Monkey,Dragon       uniform  win in 47-69    32
+  Tiger,Ox,Crane,Monkey,Dragon       uniform  win in 7-11    100
+715 positions in /home/dheirav/Code/Onitama/docs/convert-run2/parts/first/positions.jsonl

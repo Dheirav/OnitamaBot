@@ -1,0 +1,56 @@
+3734 positions: {'converted': 3699, 'thrown_loss': 24, 'thrown_draw': 11}
+60172 moves by the computer, 9982 with 6 pieces on the board, 50190 with 5 or fewer
+with 5 or fewer pieces (its own table): gave the win away 0, made it slower 0, longest move 0.07 s
+
+moves with 6 pieces where its search saw no forced result
+  first move of a play-out (engine just started)     666  depth mean 15.1, 5th percentile 12, median 14  seconds mean 1.61, over 1.6 s 258  gave the win away 10 = 1.50%
+  later moves (engine running)                      1204  depth mean 16.8, 5th percentile 13, median 16  seconds mean 1.40, over 1.6 s 0  gave the win away 25 = 2.08%
+  the first moves, by the depth reached
+    depth  7 to 10     1  mean 1.78 s  gave the win away 0 = 0.0%
+    depth 11 to 14   350  mean 1.67 s  gave the win away 6 = 1.7%
+    depth 15 to 99   315  mean 1.54 s  gave the win away 4 = 1.3%
+
+play-outs whose first move was cut short (open result, depth 6 or less): 0 of 3734
+moves that gave a win away: 35, all with 6 pieces on the board: True, its own verdict {'open': 35}
+  on a first move that was cut short: 0, the win was [] plies off
+  on a first move searched deeper:    10, nearest 37 plies off
+  on a later move:                    25, nearest 45 plies off
+
+later moves only, by how far the win was when it moved
+  distance    moves   gave the win away   its search had proved the win
+  1            294     0 =  0.00%        100.0%
+  3-5          200     0 =  0.00%        100.0%
+  7-11         312     0 =  0.00%        100.0%
+  13-19        871     0 =  0.00%        100.0%
+  21-29       1260     0 =  0.00%         97.2%
+  31-45       1396     1 =  0.07%         74.1%
+  47-69       1324     6 =  0.45%         63.4%
+  71+          591    18 =  3.05%         45.3%
+  all         6248    25 =  0.40%
+  29 plies or nearer: 0 of 2937 (95% range of the rate: 0 to 0.13%)
+
+positions by how far the win was at the start: all, and without the 0 whose first move was cut short
+  3-5    all 433 of 433 = 100.0%   without 433 of 433 = 100.0% (95% range 99.1 to 100.0)
+  7-11   all 519 of 519 = 100.0%   without 519 of 519 = 100.0% (95% range 99.3 to 100.0)
+  13-19  all 645 of 645 = 100.0%   without 645 of 645 = 100.0% (95% range 99.4 to 100.0)
+  21-29  all 649 of 649 = 100.0%   without 649 of 649 = 100.0% (95% range 99.4 to 100.0)
+  31-45  all 692 of 693 =  99.9%   without 692 of 693 =  99.9% (95% range 99.2 to 100.0)
+  47-69  all 528 of 535 =  98.7%   without 528 of 535 =  98.7% (95% range 97.3 to 99.4)
+  71+    all 233 of 260 =  89.6%   without 233 of 260 =  89.6% (95% range 85.3 to 92.8)
+
+the play-outs the 30-move rule stopped
+
+positions that games reached, by deal
+  Crab,Boar,Goose,Rooster,Crane      435 of 436  [(1919, 'thrown_loss', 'win in 75', '')]
+  Elephant,Mantis,Dragon,Monkey,Tiger 173 of 173  
+  Horse,Ox,Eel,Cobra,Elephant        403 of 403  
+  Tiger,Ox,Crane,Monkey,Dragon       183 of 183  
+
+moves with 6 pieces that kept the win but made it slower: 1159 of 9982, by its own verdict {'win': 1022, 'open': 137}; 10.0 plies slower on average, 74 at most
+won positions: 3699, 2705 in the table's own number of plies, 3.12 plies more on average, 74 at most
+
+open moves with 6 pieces on a running engine, by deal
+  Crab,Boar,Goose,Rooster,Crane       279  mean depth 14.1  mean 1.40 s
+  Elephant,Mantis,Dragon,Monkey,Tiger  377  mean depth 19.0  mean 1.40 s
+  Horse,Ox,Eel,Cobra,Elephant         389  mean depth 15.2  mean 1.40 s
+  Tiger,Ox,Crane,Monkey,Dragon        159  mean depth 20.2  mean 1.40 s

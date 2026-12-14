@@ -1,0 +1,69 @@
+3734 positions: {'converted': 3708, 'thrown_loss': 16, 'thrown_draw': 10}
+60535 moves by the computer, 10002 with 6 pieces on the board, 50533 with 5 or fewer
+with 5 or fewer pieces (its own table): gave the win away 0, made it slower 0, longest move 0.02 s
+
+moves with 6 pieces where its search saw no forced result
+  first move of a play-out (engine just started)     583  depth mean 16.3, 5th percentile 13, median 16  seconds mean 1.45, over 1.6 s 5  gave the win away 9 = 1.54%
+  later moves (engine running)                      1024  depth mean 18.0, 5th percentile 14, median 18  seconds mean 1.40, over 1.6 s 0  gave the win away 17 = 1.66%
+  the first moves, by the depth reached
+    depth 11 to 14   168  mean 1.46 s  gave the win away 4 = 2.4%
+    depth 15 to 99   415  mean 1.45 s  gave the win away 5 = 1.2%
+
+play-outs whose first move was cut short (open result, depth 6 or less): 0 of 3734
+moves that gave a win away: 26, all with 6 pieces on the board: True, its own verdict {'open': 26}
+  on a first move that was cut short: 0, the win was [] plies off
+  on a first move searched deeper:    9, nearest 35 plies off
+  on a later move:                    17, nearest 53 plies off
+
+later moves only, by how far the win was when it moved
+  distance    moves   gave the win away   its search had proved the win
+  1            294     0 =  0.00%        100.0%
+  3-5          200     0 =  0.00%        100.0%
+  7-11         311     0 =  0.00%        100.0%
+  13-19        866     0 =  0.00%        100.0%
+  21-29       1258     0 =  0.00%         98.5%
+  31-45       1408     0 =  0.00%         79.2%
+  47-69       1348     4 =  0.30%         68.6%
+  71+          583    13 =  2.23%         50.4%
+  all         6268    17 =  0.27%
+  29 plies or nearer: 0 of 2929 (95% range of the rate: 0 to 0.13%)
+
+positions by how far the win was at the start: all, and without the 0 whose first move was cut short
+  3-5    all 433 of 433 = 100.0%   without 433 of 433 = 100.0% (95% range 99.1 to 100.0)
+  7-11   all 519 of 519 = 100.0%   without 519 of 519 = 100.0% (95% range 99.3 to 100.0)
+  13-19  all 645 of 645 = 100.0%   without 645 of 645 = 100.0% (95% range 99.4 to 100.0)
+  21-29  all 649 of 649 = 100.0%   without 649 of 649 = 100.0% (95% range 99.4 to 100.0)
+  31-45  all 691 of 693 =  99.7%   without 691 of 693 =  99.7% (95% range 99.0 to 99.9)
+  47-69  all 529 of 535 =  98.9%   without 529 of 535 =  98.9% (95% range 97.6 to 99.5)
+  71+    all 242 of 260 =  93.1%   without 242 of 260 =  93.1% (95% range 89.3 to 95.6)
+
+the play-outs the 30-move rule stopped
+
+positions that games reached, by deal
+  Crab,Boar,Goose,Rooster,Crane      434 of 436  [(1919, 'thrown_loss', 'win in 75', ''), (2597, 'thrown_loss', 'win in 81', '')]
+  Elephant,Mantis,Dragon,Monkey,Tiger 173 of 173  
+  Horse,Ox,Eel,Cobra,Elephant        403 of 403  
+  Tiger,Ox,Crane,Monkey,Dragon       183 of 183  
+
+moves with 6 pieces that kept the win but made it slower: 1158 of 10002, by its own verdict {'win': 1058, 'open': 100}; 10.0 plies slower on average, 74 at most
+won positions: 3708, 2710 in the table's own number of plies, 3.12 plies more on average, 74 at most
+
+open moves with 6 pieces on a running engine, by deal
+  Crab,Boar,Goose,Rooster,Crane       235  mean depth 15.6  mean 1.40 s
+  Elephant,Mantis,Dragon,Monkey,Tiger  308  mean depth 20.7  mean 1.39 s
+  Horse,Ox,Eel,Cobra,Elephant         340  mean depth 16.2  mean 1.40 s
+  Tiger,Ox,Crane,Monkey,Dragon        141  mean depth 20.8  mean 1.40 s
+
+against docs/convert-run2: 3734 positions in both runs, the same positions: True
+  first move cut short (open result, depth 6 or less): there 66, here 0
+  all positions                                    3734: won in both 3649, only there 7, only here 59, in neither 19   (chance of that split if nothing changed: 0.000)
+  positions whose first move was cut short there     66: won in both 45, only there 0, only here 21, in neither 0   (chance of that split if nothing changed: 0.000)
+  the other positions                              3668: won in both 3604, only there 7, only here 38, in neither 19   (chance of that split if nothing changed: 0.000)
+  won there and here, by how far the win was at the start
+    3-5    there 433 of 433 = 100.0%   here 433 of 433 = 100.0%
+    7-11   there 518 of 519 =  99.8%   here 519 of 519 = 100.0%
+    13-19  there 641 of 645 =  99.4%   here 645 of 645 = 100.0%
+    21-29  there 646 of 649 =  99.5%   here 649 of 649 = 100.0%
+    31-45  there 687 of 693 =  99.1%   here 691 of 693 =  99.7%
+    47-69  there 511 of 535 =  95.5%   here 529 of 535 =  98.9%
+    71+    there 220 of 260 =  84.6%   here 242 of 260 =  93.1%

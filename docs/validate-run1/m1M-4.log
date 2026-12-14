@@ -1,0 +1,30 @@
+opening 904000: A as red win, A as blue win   [1/25, 404s left]
+opening 904001: A as red win, A as blue loss   [2/25, 275s left]
+opening 904002: A as red win, A as blue win   [3/25, 238s left]
+opening 904004: A as red win, A as blue win   [4/25, 251s left]
+opening 904006: A as red win, A as blue win   [5/25, 232s left]
+opening 904008: A as red loss, A as blue win   [6/25, 231s left]
+opening 904010: A as red win, A as blue loss   [7/25, 202s left]
+opening 904011: A as red loss, A as blue win   [8/25, 185s left]
+opening 904013: A as red loss, A as blue loss   [9/25, 171s left]
+opening 904014: A as red loss, A as blue loss   [10/25, 165s left]
+opening 904015: A as red loss, A as blue win   [11/25, 150s left]
+opening 904016: A as red win, A as blue loss   [12/25, 142s left]
+opening 904017: A as red win, A as blue loss   [13/25, 132s left]
+opening 904018: A as red win, A as blue loss   [14/25, 128s left]
+opening 904020: A as red loss, A as blue loss   [15/25, 117s left]
+opening 904021: A as red loss, A as blue loss   [16/25, 104s left]
+opening 904022: A as red win, A as blue loss   [17/25, 88s left]
+opening 904023: A as red win, A as blue loss   [18/25, 74s left]
+opening 904024: A as red loss, A as blue win   [19/25, 63s left]
+opening 904026: A as red win, A as blue loss   [20/25, 51s left]
+opening 904027: A as red loss, A as blue win   [21/25, 41s left]
+opening 904028: A as red win, A as blue win   [22/25, 31s left]
+opening 904029: A as red win, A as blue loss   [23/25, 21s left]
+opening 904030: A as red win, A as blue loss   [24/25, 10s left]
+opening 904031: A as red loss, A as blue win   [25/25, 0s left]
+
+A (race=6,atk_master=40,mobility=3,escapes=10,spare_moves=2,qs=2) vs B (race=6,atk_master=40,mobility=3,escapes=10,qs=2), A 990000 and B 1000000 positions a move, 25 openings (6 skipped as decided), 50 games:
+  A: 26 wins, 0 draws, 24 losses, 0 at the 400-ply cap
+  pairs where A won both games: 5, where B won both: 4
+  time spent thinking: A 125.0s, B 123.3s

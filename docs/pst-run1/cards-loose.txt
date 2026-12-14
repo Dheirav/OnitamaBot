@@ -1,0 +1,77 @@
+# Onitama evaluation table (see src/pst.rs for what the numbers mean).
+# Fitted by `tune fit` from 2249924 positions of self-play games (kept positions come from 82439 games, data/selfplay-1).
+# Loss on the games left out: 0.58984. The hand-made evaluation: 0.63222. Knowing nothing: 0.69315.
+# Options: iters 400 l2 0.0001 cards true terms true keep-forced false skip-captures false every 1
+scale 76.66456717007364
+sq base student full 64 81 95 81 64 109 117 118 117 109 117 92 97 92 117 112 62 41 62 112 126 130 139 130 126
+sq base student bare 63 85 99 85 63 94 136 141 136 94 108 121 124 121 108 92 149 125 149 92 44 69 78 69 44
+sq base master full -12 1 10 1 -12 -3 0 2 0 -3 5 4 -18 4 5 45 29 11 29 45 61 158 0 158 61
+sq base master bare -74 -48 -35 -48 -74 -4 23 32 23 -4 74 65 56 65 74 79 91 57 91 79 65 -1 0 -1 65
+sq Boar student full 16 12 5 12 16 0 3 6 3 0 5 17 12 17 5 -4 -4 -5 -4 -4 -1 -1 0 -1 -1
+sq Boar student bare -1 2 3 2 -1 -2 2 9 2 -2 -2 16 34 16 -2 -3 0 -9 0 -3 -1 -2 0 -2 -1
+sq Boar master full 6 3 2 3 6 2 -1 1 -1 2 -2 2 1 2 -2 0 0 0 0 0 0 0 0 0 0
+sq Boar master bare -3 -1 -1 -1 -3 11 10 14 10 11 1 7 7 7 1 1 -1 0 -1 1 0 0 0 0 0
+sq Cobra student full 24 15 3 6 5 9 8 6 2 -3 3 12 13 18 0 -8 -1 -7 0 1 2 -3 0 3 0
+sq Cobra student bare 13 6 2 -7 -7 7 9 -2 -8 -5 0 18 26 16 5 -2 0 -7 4 0 1 1 2 4 0
+sq Cobra master full -1 1 2 1 1 1 1 3 1 -1 1 -1 0 7 -1 0 0 2 0 1 -1 0 0 0 0
+sq Cobra master bare 8 1 0 -13 -8 1 1 1 3 -3 1 -2 -3 -1 4 -1 0 1 -2 1 -1 0 0 0 0
+sq Crab student full 16 13 7 13 16 5 1 6 1 5 5 16 8 16 5 3 -11 -7 -11 3 -2 -1 -2 -1 -2
+sq Crab student bare 4 7 -1 7 4 8 5 9 5 8 12 27 22 27 12 6 -2 -9 -2 6 -1 -6 -3 -6 -1
+sq Crab master full 0 1 -2 1 0 -4 -4 -2 -4 -4 5 2 4 2 5 2 0 0 0 2 0 0 0 0 0
+sq Crab master bare -3 -4 -11 -4 -3 8 16 6 16 8 14 6 2 6 14 -2 0 0 0 -2 0 0 0 0 0
+sq Crane student full 12 12 4 12 12 -2 3 10 3 -2 1 18 17 18 1 5 1 8 1 5 3 1 -2 1 3
+sq Crane student bare -5 1 1 1 -5 -7 -2 5 -2 -7 -9 12 27 12 -9 7 11 8 11 7 5 4 0 4 5
+sq Crane master full -1 -4 -1 -4 -1 -3 4 6 4 -3 -3 4 4 4 -3 1 -2 0 -2 1 0 0 0 0 0
+sq Crane master bare -3 10 8 10 -3 -8 -7 -8 -7 -8 -5 4 4 4 -5 3 -2 0 -2 3 -1 0 0 0 -1
+sq Dragon student full 15 11 7 11 15 8 6 5 6 8 7 17 21 17 7 3 -5 -3 -5 3 0 -2 1 -2 0
+sq Dragon student bare 18 5 -10 5 18 25 5 -9 5 25 20 23 11 23 20 4 -2 4 -2 4 -1 1 1 1 -1
+sq Dragon master full 4 6 0 6 4 9 0 -3 0 9 -1 -4 0 -4 -1 0 0 0 0 0 0 0 0 0 0
+sq Dragon master bare -2 -9 -22 -9 -2 5 -3 -10 -3 5 6 4 -1 4 6 0 -1 1 -1 0 0 0 0 0 0
+sq Eel student full 5 6 3 15 24 -3 2 6 8 9 0 18 13 12 3 1 0 -7 -1 -8 0 3 0 -3 2
+sq Eel student bare -7 -7 2 6 13 -5 -8 -2 9 7 5 16 26 18 0 0 4 -7 0 -2 0 4 2 1 1
+sq Eel master full 1 1 2 1 -1 -1 1 3 1 1 -1 7 0 -1 1 1 0 2 0 0 0 0 0 0 -1
+sq Eel master bare -8 -13 0 1 8 -3 3 1 1 1 4 -1 -3 -2 1 1 -2 1 0 -1 0 0 0 0 -1
+sq Elephant student full 17 15 10 15 17 5 5 10 5 5 3 17 12 17 3 -6 0 -6 0 -6 -2 -3 0 -3 -2
+sq Elephant student bare 5 7 4 7 5 5 3 2 3 5 3 16 24 16 3 -4 -1 0 -1 -4 -4 -2 -1 -2 -4
+sq Elephant master full 7 2 -3 2 7 1 -7 -4 -7 1 3 -4 -11 -4 3 4 0 0 0 4 1 0 0 0 1
+sq Elephant master bare 6 -4 -3 -4 6 11 11 8 11 11 3 -4 -7 -4 3 4 0 0 0 4 0 0 0 0 0
+sq Frog student full -1 3 3 19 33 -11 -2 4 14 19 -5 18 14 10 8 4 13 -2 -11 -7 1 1 -2 -3 -2
+sq Frog student bare -13 -9 6 8 20 -17 -17 3 17 26 -5 10 16 24 29 2 11 -4 -6 11 3 3 -4 -2 0
+sq Frog master full -10 -2 -2 -1 11 -4 2 -4 -2 0 -4 8 -2 -3 11 5 1 1 0 0 1 0 0 0 0
+sq Frog master bare -17 -12 -8 4 16 -33 -10 -4 16 29 -14 9 1 10 29 6 1 1 0 0 1 0 0 1 0
+sq Goose student full 7 7 7 19 25 -3 1 6 8 10 3 17 13 13 3 10 3 0 -11 1 4 3 2 -7 -3
+sq Goose student bare -8 -9 -4 5 11 -8 -11 2 9 8 2 18 27 24 5 2 11 -4 -3 3 2 1 2 -8 -1
+sq Goose master full 1 2 1 5 11 2 0 -3 1 9 1 5 0 -1 5 0 0 -1 0 6 2 0 0 0 1
+sq Goose master bare -11 -15 -4 -2 14 -13 -10 2 5 21 -8 1 6 1 8 2 1 0 0 5 1 0 0 0 1
+sq Horse student full 10 12 8 13 17 -3 2 9 3 3 0 18 13 16 6 -2 7 5 -2 5 3 1 1 4 -4
+sq Horse student bare -8 2 -2 4 0 -8 0 6 2 1 -23 8 37 24 -2 -8 -1 11 5 -4 0 1 0 4 -3
+sq Horse master full 5 2 1 -1 -3 -5 3 5 5 3 -1 1 7 -2 -4 -7 0 0 2 -5 0 -1 0 0 -1
+sq Horse master bare 0 -3 4 4 1 -1 -5 6 3 -3 -11 -10 9 9 -1 -4 3 0 2 -6 0 -1 0 0 0
+sq Mantis student full 18 12 4 12 18 5 9 5 9 5 3 17 15 17 3 -2 1 -3 1 -2 -2 1 0 1 -2
+sq Mantis student bare 4 13 10 13 4 -2 2 7 2 -2 -3 14 21 14 -3 -2 0 5 0 -2 1 1 1 1 1
+sq Mantis master full -4 -3 -4 -3 -4 1 -1 -1 -1 1 3 2 1 2 3 0 0 0 0 0 0 0 0 0 0
+sq Mantis master bare 6 -3 5 -3 6 -8 8 6 8 -8 -7 -11 -7 -11 -7 -3 0 -1 0 -3 1 0 0 0 1
+sq Monkey student full 16 11 6 11 16 4 6 8 6 4 2 17 17 17 2 1 1 -1 1 1 1 -2 1 -2 1
+sq Monkey student bare 8 6 4 6 8 0 2 2 2 0 -1 10 16 10 -1 -2 -1 5 -1 -2 -1 -2 2 -2 -1
+sq Monkey master full -1 2 1 2 -1 2 1 -3 1 2 1 -7 -3 -7 1 0 0 0 0 0 1 0 0 0 1
+sq Monkey master bare 4 7 13 7 4 -7 -2 5 -2 -7 -4 -6 -9 -6 -4 0 0 0 0 0 1 0 0 0 1
+sq Ox student full 17 13 8 12 10 3 3 9 2 -3 6 16 13 18 0 5 -2 5 7 -2 -4 4 1 1 3
+sq Ox student bare 0 4 -2 2 -8 1 2 6 0 -8 -2 24 37 8 -23 -4 5 11 -1 -8 -3 4 0 1 0
+sq Ox master full -3 -1 1 2 5 3 5 5 3 -5 -4 -2 7 1 -1 -5 2 0 0 -7 -1 0 0 -1 0
+sq Ox master bare 1 4 4 -3 0 -3 3 6 -5 -1 -1 9 9 -10 -11 -6 2 0 3 -4 0 0 0 -1 0
+sq Rabbit student full 33 19 3 3 -1 19 14 4 -2 -11 8 10 14 18 -5 -7 -11 -2 13 4 -2 -3 -2 1 1
+sq Rabbit student bare 20 8 6 -9 -13 26 17 3 -17 -17 29 24 16 10 -5 11 -6 -4 11 2 0 -2 -4 3 3
+sq Rabbit master full 11 -1 -2 -2 -10 0 -2 -4 2 -4 11 -3 -2 8 -4 0 0 1 1 5 0 0 0 0 1
+sq Rabbit master bare 16 4 -8 -12 -17 29 16 -4 -10 -33 29 10 1 9 -14 0 0 1 1 6 0 1 0 0 1
+sq Rooster student full 25 19 7 7 7 10 8 6 1 -3 3 13 13 17 3 1 -11 0 3 10 -3 -7 2 3 4
+sq Rooster student bare 11 5 -4 -9 -8 8 9 2 -11 -8 5 24 27 18 2 3 -3 -4 11 2 -1 -8 2 1 2
+sq Rooster master full 11 5 1 2 1 9 1 -3 0 2 5 -1 0 5 1 6 0 -1 0 0 1 0 0 0 2
+sq Rooster master bare 14 -2 -4 -15 -11 21 5 2 -10 -13 8 1 6 1 -8 5 0 0 1 2 1 0 0 0 1
+sq Tiger student full 11 17 7 17 11 -2 18 18 18 -2 -3 28 56 28 -3 -4 19 20 19 -4 3 8 0 8 3
+sq Tiger student bare 5 18 18 18 5 -5 -1 9 -1 -5 -13 -5 3 -5 -13 -3 5 13 5 -3 0 5 1 5 0
+sq Tiger master full -25 -12 7 -12 -25 -15 -5 5 -5 -15 -16 -10 0 -10 -16 -7 -2 0 -2 -7 -3 0 0 0 -3
+sq Tiger master bare -15 -4 1 -4 -15 -10 -10 -8 -10 -10 -15 -10 0 -10 -15 -7 -3 0 -3 -7 -3 -1 0 -1 -3
+term tempo 14 14
+term atk_master -2 26
+term mobility -1 2
+term escapes 1 10

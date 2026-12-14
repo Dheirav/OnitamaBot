@@ -1,0 +1,15 @@
+candidate               wins losses   score        p  A positions  time A/B
+spare_moves_6            158    141   52.8%   0.1632       95,714      0.98
+refit_all_positions      167    129   56.3%   0.0141       90,805      1.01
+spare_moves_2            166    132   55.7%   0.0248      100,000      1.01
+spare_moves_3            162    135   54.5%   0.0595       95,876      0.97
+spare_moves_4            154    144   51.7%   0.2819       97,531      1.00
+spare_moves_1            153    146   51.2%   0.3431      100,000      1.02
+
+(B is Weights::PLAYING at 100,000 positions; A gets fewer positions so that both spend the same time.)
+  spare_moves_6: race=6,atk_master=40,mobility=3,escapes=10,spare_moves=6,qs=2
+  refit_all_positions: race=12,atk_master=8,mobility=2,escapes=1,hanging=44,spare_moves=4,advance=15,guard=11,qs=2
+  spare_moves_2: race=6,atk_master=40,mobility=3,escapes=10,spare_moves=2,qs=2
+  spare_moves_3: race=6,atk_master=40,mobility=3,escapes=10,spare_moves=3,qs=2
+  spare_moves_4: race=6,atk_master=40,mobility=3,escapes=10,spare_moves=4,qs=2
+  spare_moves_1: race=6,atk_master=40,mobility=3,escapes=10,spare_moves=1,qs=2

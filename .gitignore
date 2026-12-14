@@ -1,0 +1,23 @@
+# Built or generated, and too big for history.
+rust/target/
+__pycache__/
+*.pyc
+/data/
+docs/**/bin/
+
+# Raw output of match and conversion runs (about 180 MB). The reports, scripts and fitted tables are kept;
+# these stay on disk only.
+docs/**/games-*.jsonl
+docs/**/results-*.jsonl
+
+# The game's artwork belongs to Arcane Wonders and must not be published, so it never enters history.
+# onitama/web/img/README.md says what the files are.
+onitama/web/img/*.jpg
+
+# Design working files and screenshots, which show the artwork.
+.impeccable/
+
+# Working notes and saved games for a private local copy.
+/DESIGN.md
+/PRODUCT.md
+/games/

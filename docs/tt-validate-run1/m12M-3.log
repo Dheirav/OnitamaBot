@@ -1,0 +1,30 @@
+opening 963000: A as red win, A as blue win   [1/25, 3444s left]
+opening 963003: A as red win, A as blue loss   [2/25, 5626s left]
+opening 963006: A as red loss, A as blue win   [3/25, 3895s left]
+opening 963007: A as red win, A as blue loss   [4/25, 3404s left]
+opening 963008: A as red loss, A as blue win   [5/25, 3902s left]
+opening 963009: A as red win, A as blue loss   [6/25, 3851s left]
+opening 963010: A as red win, A as blue win   [7/25, 4053s left]
+opening 963011: A as red loss, A as blue win   [8/25, 3778s left]
+opening 963012: A as red win, A as blue loss   [9/25, 3316s left]
+opening 963013: A as red win, A as blue loss   [10/25, 3042s left]
+opening 963014: A as red win, A as blue loss   [11/25, 2626s left]
+opening 963015: A as red loss, A as blue win   [12/25, 2305s left]
+opening 963016: A as red loss, A as blue win   [13/25, 1987s left]
+opening 963017: A as red win, A as blue win   [14/25, 1852s left]
+opening 963018: A as red win, A as blue win   [15/25, 1635s left]
+opening 963019: A as red loss, A as blue win   [16/25, 1405s left]
+opening 963020: A as red win, A as blue win   [17/25, 1222s left]
+opening 963021: A as red win, A as blue loss   [18/25, 1033s left]
+opening 963023: A as red win, A as blue win   [19/25, 885s left]
+opening 963024: A as red loss, A as blue win   [20/25, 730s left]
+opening 963025: A as red loss, A as blue win   [21/25, 570s left]
+opening 963027: A as red loss, A as blue win   [22/25, 415s left]
+opening 963028: A as red loss, A as blue win   [23/25, 278s left]
+opening 963029: A as red loss, A as blue loss   [24/25, 138s left]
+opening 963030: A as red loss, A as blue win   [25/25, 0s left]
+
+A (race=6,atk_master=40,mobility=3,escapes=10,qs=2,tt=1) vs B (race=6,atk_master=40,mobility=3,escapes=10,qs=2), A 9500000 and B 12000000 positions a move, 25 openings (6 skipped as decided), 50 games:
+  A: 30 wins, 0 draws, 20 losses, 0 at the 400-ply cap
+  pairs where A won both games: 6, where B won both: 1
+  time spent thinking: A 1817.2s, B 1541.5s

@@ -1,0 +1,30 @@
+opening 962000: A as red win, A as blue win   [1/25, 2496s left]
+opening 962001: A as red win, A as blue win   [2/25, 1785s left]
+opening 962003: A as red win, A as blue loss   [3/25, 1613s left]
+opening 962004: A as red win, A as blue loss   [4/25, 1482s left]
+opening 962005: A as red loss, A as blue win   [5/25, 1622s left]
+opening 962006: A as red win, A as blue loss   [6/25, 1515s left]
+opening 962007: A as red win, A as blue loss   [7/25, 1505s left]
+opening 962008: A as red win, A as blue win   [8/25, 1457s left]
+opening 962009: A as red win, A as blue win   [9/25, 1419s left]
+opening 962010: A as red loss, A as blue win   [10/25, 1198s left]
+opening 962011: A as red win, A as blue win   [11/25, 1127s left]
+opening 962013: A as red win, A as blue win   [12/25, 1075s left]
+opening 962014: A as red loss, A as blue win   [13/25, 1039s left]
+opening 962015: A as red win, A as blue win   [14/25, 947s left]
+opening 962016: A as red win, A as blue win   [15/25, 859s left]
+opening 962017: A as red win, A as blue win   [16/25, 804s left]
+opening 962018: A as red loss, A as blue loss   [17/25, 737s left]
+opening 962019: A as red loss, A as blue win   [18/25, 640s left]
+opening 962020: A as red win, A as blue loss   [19/25, 537s left]
+opening 962021: A as red win, A as blue loss   [20/25, 436s left]
+opening 962022: A as red win, A as blue loss   [21/25, 364s left]
+opening 962023: A as red win, A as blue loss   [22/25, 277s left]
+opening 962024: A as red win, A as blue loss   [23/25, 178s left]
+opening 962025: A as red loss, A as blue win   [24/25, 87s left]
+opening 962026: A as red win, A as blue loss   [25/25, 0s left]
+
+A (race=6,atk_master=40,mobility=3,escapes=10,qs=2,tt=1) vs B (race=6,atk_master=40,mobility=3,escapes=10,qs=2), A 8050000 and B 12000000 positions a move, 25 openings (2 skipped as decided), 50 games:
+  A: 33 wins, 0 draws, 17 losses, 0 at the 400-ply cap
+  pairs where A won both games: 9, where B won both: 1
+  time spent thinking: A 1016.2s, B 1072.2s

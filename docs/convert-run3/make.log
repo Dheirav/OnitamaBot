@@ -1,0 +1,45 @@
+PROGRESS: 0 of 4 tables built
+building the table for Horse, Ox, Eel, Cobra, Elephant, at most 5 pieces in all (about a minute, 0.21 GB) ...
+   RESULT build: setup 2.2s, backward levels 22.4s (131 plies, longest forced result 131 plies)
+   slice   live positions      wins    losses     draws
+   RESULT verify: 193854150 positions checked in 15.8s, 0 mismatches []
+/home/dheirav/Code/Onitama/data/tables/k3-max5-Cobra-Eel-Elephant-Horse-Ox.bin
+building the table for Horse, Ox, Eel, Cobra, Elephant, at most 6 pieces in all (about 6 minutes, 1.17 GB) ...
+   RESULT build: setup 14.7s, backward levels 162.9s (141 plies, longest forced result 141 plies)
+   slice   live positions      wins    losses     draws
+   RESULT verify: 1075280850 positions checked in 82.8s, 0 mismatches []
+/home/dheirav/Code/Onitama/data/tables/k3-max6-Cobra-Eel-Elephant-Horse-Ox.bin
+PROGRESS: 1 of 4 tables built
+building the table for Tiger, Ox, Crane, Monkey, Dragon, at most 5 pieces in all (about a minute, 0.21 GB) ...
+   RESULT build: setup 2.6s, backward levels 26.8s (56 plies, longest forced result 56 plies)
+   slice   live positions      wins    losses     draws
+   RESULT verify: 193854150 positions checked in 13.5s, 0 mismatches []
+/home/dheirav/Code/Onitama/data/tables/k3-max5-Crane-Dragon-Monkey-Ox-Tiger.bin
+building the table for Tiger, Ox, Crane, Monkey, Dragon, at most 6 pieces in all (about 6 minutes, 1.17 GB) ...
+   RESULT build: setup 14.0s, backward levels 214.8s (78 plies, longest forced result 78 plies)
+   slice   live positions      wins    losses     draws
+   RESULT verify: 1075280850 positions checked in 87.2s, 0 mismatches []
+/home/dheirav/Code/Onitama/data/tables/k3-max6-Crane-Dragon-Monkey-Ox-Tiger.bin
+PROGRESS: 2 of 4 tables built
+building the table for Crab, Boar, Goose, Rooster, Crane, at most 5 pieces in all (about a minute, 0.21 GB) ...
+   RESULT build: setup 4.8s, backward levels 40.8s (118 plies, longest forced result 118 plies)
+   slice   live positions      wins    losses     draws
+   RESULT verify: 193854150 positions checked in 22.5s, 0 mismatches []
+/home/dheirav/Code/Onitama/data/tables/k3-max5-Boar-Crab-Crane-Goose-Rooster.bin
+building the table for Crab, Boar, Goose, Rooster, Crane, at most 6 pieces in all (about 6 minutes, 1.17 GB) ...
+   RESULT build: setup 22.9s, backward levels 250.5s (124 plies, longest forced result 124 plies)
+   slice   live positions      wins    losses     draws
+   RESULT verify: 1075280850 positions checked in 116.1s, 0 mismatches []
+/home/dheirav/Code/Onitama/data/tables/k3-max6-Boar-Crab-Crane-Goose-Rooster.bin
+PROGRESS: 3 of 4 tables built
+building the table for Elephant, Mantis, Dragon, Monkey, Tiger, at most 5 pieces in all (about a minute, 0.21 GB) ...
+   RESULT build: setup 4.2s, backward levels 33.4s (73 plies, longest forced result 73 plies)
+   slice   live positions      wins    losses     draws
+   RESULT verify: 193854150 positions checked in 18.1s, 0 mismatches []
+/home/dheirav/Code/Onitama/data/tables/k3-max5-Dragon-Elephant-Mantis-Monkey-Tiger.bin
+building the table for Elephant, Mantis, Dragon, Monkey, Tiger, at most 6 pieces in all (about 6 minutes, 1.17 GB) ...
+   RESULT build: setup 21.4s, backward levels 269.4s (110 plies, longest forced result 110 plies)
+   slice   live positions      wins    losses     draws
+   RESULT verify: 1075280850 positions checked in 95.0s, 0 mismatches []
+/home/dheirav/Code/Onitama/data/tables/k3-max6-Dragon-Elephant-Mantis-Monkey-Tiger.bin
+PROGRESS: 4 of 4 tables built

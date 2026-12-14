@@ -1,0 +1,92 @@
+1245 of 3734 positions played out, player: table
+  all positions                                  1245  won 1245 = 100.0% (95% range 99.7% to 100.0%)  quickest win 1245  moves 17994, slower    0
+
+Crab,Boar,Goose,Rooster,Crane
+  game, all                                       151  won  151 = 100.0% (95% range 97.5% to 100.0%)  quickest win  151  moves  3337, slower    0
+  game, win in 7-11 plies                           1  won    1 = 100.0% (95% range 20.7% to 100.0%)  quickest win    1  moves     6, slower    0
+  game, win in 13-19 plies                         14  won   14 = 100.0% (95% range 78.5% to 100.0%)  quickest win   14  moves   119, slower    0
+  game, win in 21-29 plies                         20  won   20 = 100.0% (95% range 83.9% to 100.0%)  quickest win   20  moves   242, slower    0
+  game, win in 31-45 plies                         56  won   56 = 100.0% (95% range 93.6% to 100.0%)  quickest win   56  moves  1113, slower    0
+  game, win in 47-69 plies                         48  won   48 = 100.0% (95% range 92.6% to 100.0%)  quickest win   48  moves  1383, slower    0
+  game, win in 71+ plies                           12  won   12 = 100.0% (95% range 75.7% to 100.0%)  quickest win   12  moves   474, slower    0
+  uniform, all                                    228  won  228 = 100.0% (95% range 98.3% to 100.0%)  quickest win  228  moves  3671, slower    0
+  uniform, win in 3-5 plies                        28  won   28 = 100.0% (95% range 87.9% to 100.0%)  quickest win   28  moves    61, slower    0
+  uniform, win in 7-11 plies                       35  won   35 = 100.0% (95% range 90.1% to 100.0%)  quickest win   35  moves   172, slower    0
+  uniform, win in 13-19 plies                      33  won   33 = 100.0% (95% range 89.6% to 100.0%)  quickest win   33  moves   275, slower    0
+  uniform, win in 21-29 plies                      35  won   35 = 100.0% (95% range 90.1% to 100.0%)  quickest win   35  moves   430, slower    0
+  uniform, win in 31-45 plies                      32  won   32 = 100.0% (95% range 89.3% to 100.0%)  quickest win   32  moves   601, slower    0
+  uniform, win in 47-69 plies                      37  won   37 = 100.0% (95% range 90.6% to 100.0%)  quickest win   37  moves  1044, slower    0
+  uniform, win in 71+ plies                        28  won   28 = 100.0% (95% range 87.9% to 100.0%)  quickest win   28  moves  1088, slower    0
+
+Elephant,Mantis,Dragon,Monkey,Tiger
+  game, all                                        65  won   65 = 100.0% (95% range 94.4% to 100.0%)  quickest win   65  moves   569, slower    0
+  game, win in 3-5 plies                            8  won    8 = 100.0% (95% range 67.6% to 100.0%)  quickest win    8  moves    22, slower    0
+  game, win in 7-11 plies                          14  won   14 = 100.0% (95% range 78.5% to 100.0%)  quickest win   14  moves    67, slower    0
+  game, win in 13-19 plies                         27  won   27 = 100.0% (95% range 87.5% to 100.0%)  quickest win   27  moves   226, slower    0
+  game, win in 21-29 plies                         10  won   10 = 100.0% (95% range 72.2% to 100.0%)  quickest win   10  moves   124, slower    0
+  game, win in 31-45 plies                          4  won    4 = 100.0% (95% range 51.0% to 100.0%)  quickest win    4  moves    74, slower    0
+  game, win in 47-69 plies                          2  won    2 = 100.0% (95% range 34.2% to 100.0%)  quickest win    2  moves    56, slower    0
+  uniform, all                                    195  won  195 = 100.0% (95% range 98.1% to 100.0%)  quickest win  195  moves  2310, slower    0
+  uniform, win in 3-5 plies                        34  won   34 = 100.0% (95% range 89.8% to 100.0%)  quickest win   34  moves    77, slower    0
+  uniform, win in 7-11 plies                       33  won   33 = 100.0% (95% range 89.6% to 100.0%)  quickest win   33  moves   151, slower    0
+  uniform, win in 13-19 plies                      31  won   31 = 100.0% (95% range 89.0% to 100.0%)  quickest win   31  moves   238, slower    0
+  uniform, win in 21-29 plies                      34  won   34 = 100.0% (95% range 89.8% to 100.0%)  quickest win   34  moves   406, slower    0
+  uniform, win in 31-45 plies                      37  won   37 = 100.0% (95% range 90.6% to 100.0%)  quickest win   37  moves   671, slower    0
+  uniform, win in 47-69 plies                      25  won   25 = 100.0% (95% range 86.7% to 100.0%)  quickest win   25  moves   722, slower    0
+  uniform, win in 71+ plies                         1  won    1 = 100.0% (95% range 20.7% to 100.0%)  quickest win    1  moves    45, slower    0
+
+Horse,Ox,Eel,Cobra,Elephant
+  game, all                                       142  won  142 = 100.0% (95% range 97.4% to 100.0%)  quickest win  142  moves  2439, slower    0
+  game, win in 7-11 plies                           4  won    4 = 100.0% (95% range 51.0% to 100.0%)  quickest win    4  moves    22, slower    0
+  game, win in 13-19 plies                         22  won   22 = 100.0% (95% range 85.1% to 100.0%)  quickest win   22  moves   182, slower    0
+  game, win in 21-29 plies                         45  won   45 = 100.0% (95% range 92.1% to 100.0%)  quickest win   45  moves   594, slower    0
+  game, win in 31-45 plies                         47  won   47 = 100.0% (95% range 92.4% to 100.0%)  quickest win   47  moves   870, slower    0
+  game, win in 47-69 plies                         16  won   16 = 100.0% (95% range 80.6% to 100.0%)  quickest win   16  moves   447, slower    0
+  game, win in 71+ plies                            8  won    8 = 100.0% (95% range 67.6% to 100.0%)  quickest win    8  moves   324, slower    0
+  uniform, all                                    226  won  226 = 100.0% (95% range 98.3% to 100.0%)  quickest win  226  moves  3481, slower    0
+  uniform, win in 3-5 plies                        37  won   37 = 100.0% (95% range 90.6% to 100.0%)  quickest win   37  moves    88, slower    0
+  uniform, win in 7-11 plies                       31  won   31 = 100.0% (95% range 89.0% to 100.0%)  quickest win   31  moves   154, slower    0
+  uniform, win in 13-19 plies                      36  won   36 = 100.0% (95% range 90.4% to 100.0%)  quickest win   36  moves   299, slower    0
+  uniform, win in 21-29 plies                      37  won   37 = 100.0% (95% range 90.6% to 100.0%)  quickest win   37  moves   459, slower    0
+  uniform, win in 31-45 plies                      29  won   29 = 100.0% (95% range 88.3% to 100.0%)  quickest win   29  moves   533, slower    0
+  uniform, win in 47-69 plies                      33  won   33 = 100.0% (95% range 89.6% to 100.0%)  quickest win   33  moves   907, slower    0
+  uniform, win in 71+ plies                        23  won   23 = 100.0% (95% range 85.7% to 100.0%)  quickest win   23  moves  1041, slower    0
+
+Tiger,Ox,Crane,Monkey,Dragon
+  game, all                                        59  won   59 = 100.0% (95% range 93.9% to 100.0%)  quickest win   59  moves   494, slower    0
+  game, win in 3-5 plies                            2  won    2 = 100.0% (95% range 34.2% to 100.0%)  quickest win    2  moves     5, slower    0
+  game, win in 7-11 plies                          20  won   20 = 100.0% (95% range 83.9% to 100.0%)  quickest win   20  moves   104, slower    0
+  game, win in 13-19 plies                         23  won   23 = 100.0% (95% range 85.7% to 100.0%)  quickest win   23  moves   192, slower    0
+  game, win in 21-29 plies                         12  won   12 = 100.0% (95% range 75.7% to 100.0%)  quickest win   12  moves   160, slower    0
+  game, win in 31-45 plies                          2  won    2 = 100.0% (95% range 34.2% to 100.0%)  quickest win    2  moves    33, slower    0
+  uniform, all                                    179  won  179 = 100.0% (95% range 97.9% to 100.0%)  quickest win  179  moves  1693, slower    0
+  uniform, win in 3-5 plies                        33  won   33 = 100.0% (95% range 89.6% to 100.0%)  quickest win   33  moves    74, slower    0
+  uniform, win in 7-11 plies                       33  won   33 = 100.0% (95% range 89.6% to 100.0%)  quickest win   33  moves   154, slower    0
+  uniform, win in 13-19 plies                      37  won   37 = 100.0% (95% range 90.6% to 100.0%)  quickest win   37  moves   295, slower    0
+  uniform, win in 21-29 plies                      41  won   41 = 100.0% (95% range 91.4% to 100.0%)  quickest win   41  moves   495, slower    0
+  uniform, win in 31-45 plies                      26  won   26 = 100.0% (95% range 87.1% to 100.0%)  quickest win   26  moves   448, slower    0
+  uniform, win in 47-69 plies                       9  won    9 = 100.0% (95% range 70.1% to 100.0%)  quickest win    9  moves   227, slower    0
+
+all deals together, by how far the win was at the start
+  win in 3-5 plies                                142  won  142 = 100.0% (95% range 97.4% to 100.0%)  quickest win  142  moves   327, slower    0
+  win in 7-11 plies                               171  won  171 = 100.0% (95% range 97.8% to 100.0%)  quickest win  171  moves   830, slower    0
+  win in 13-19 plies                              223  won  223 = 100.0% (95% range 98.3% to 100.0%)  quickest win  223  moves  1826, slower    0
+  win in 21-29 plies                              234  won  234 = 100.0% (95% range 98.4% to 100.0%)  quickest win  234  moves  2910, slower    0
+  win in 31-45 plies                              233  won  233 = 100.0% (95% range 98.4% to 100.0%)  quickest win  233  moves  4343, slower    0
+  win in 47-69 plies                              170  won  170 = 100.0% (95% range 97.8% to 100.0%)  quickest win  170  moves  4786, slower    0
+  win in 71+ plies                                 72  won   72 = 100.0% (95% range 94.9% to 100.0%)  quickest win   72  moves  2972, slower    0
+
+the player's moves, by how far the win was when it moved
+  distance   moves   gave the win away    made it slower    its search had proved the win
+  1           1245       0 =  0.000%       0 =  0.00%     1245 = 100.0%
+  3-5         2391       0 =  0.000%       0 =  0.00%     2391 = 100.0%
+  7-11        3113       0 =  0.000%       0 =  0.00%     3113 = 100.0%
+  13-19       3324       0 =  0.000%       0 =  0.00%     3324 = 100.0%
+  21-29       2945       0 =  0.000%       0 =  0.00%     2945 = 100.0%
+  31-45       2784       0 =  0.000%       0 =  0.00%     2784 = 100.0%
+  47-69       1740       0 =  0.000%       0 =  0.00%     1740 = 100.0%
+  71+          452       0 =  0.000%       0 =  0.00%      452 = 100.0%
+
+the computer's moves: 17994, mean 0.00 s, longest 8.47 s, mean depth 1.0
+  of them 0 where its own search did not see a forced result
+moves that gave the win away outright: 0 of 17994 = 0.000%

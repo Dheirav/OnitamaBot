@@ -1,0 +1,2 @@
+Tiger,Ox,Crane,Monkey,Dragon: 800,000 random positions drawn: draw 0.00%, loss 21.98%, not a position 7.88%, win 1 38.54%, win 13-19 1.43%, win 21-29 0.18%, win 3-5 22.73%, win 31-45 0.02%, win 47-69 0.00%, win 7-11 7.24%
+Tiger,Ox,Crane,Monkey,Dragon: 600 games: ended before the table 344, entered with a win in 1 42, same position again 2, win 13-19 49, win 21-29 7, win 3-5 51, win 31-45 1, win 7-11 104

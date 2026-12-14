@@ -1,0 +1,30 @@
+opening 965000: A as red loss, A as blue win   [1/25, 5588s left]
+opening 965001: A as red win, A as blue win   [2/25, 4344s left]
+opening 965002: A as red win, A as blue win   [3/25, 4298s left]
+opening 965003: A as red loss, A as blue win   [4/25, 3109s left]
+opening 965004: A as red win, A as blue win   [5/25, 2930s left]
+opening 965005: A as red win, A as blue win   [6/25, 2662s left]
+opening 965006: A as red loss, A as blue win   [7/25, 2552s left]
+opening 965008: A as red win, A as blue win   [8/25, 2751s left]
+opening 965009: A as red win, A as blue win   [9/25, 2563s left]
+opening 965010: A as red win, A as blue win   [10/25, 2994s left]
+opening 965012: A as red win, A as blue loss   [11/25, 2891s left]
+opening 965013: A as red win, A as blue loss   [12/25, 2559s left]
+opening 965014: A as red loss, A as blue win   [13/25, 2181s left]
+opening 965016: A as red win, A as blue win   [14/25, 1962s left]
+opening 965018: A as red win, A as blue loss   [15/25, 1768s left]
+opening 965019: A as red win, A as blue win   [16/25, 1527s left]
+opening 965020: A as red win, A as blue win   [17/25, 1338s left]
+opening 965021: A as red loss, A as blue win   [18/25, 1185s left]
+opening 965024: A as red win, A as blue loss   [19/25, 989s left]
+opening 965025: A as red win, A as blue win   [20/25, 812s left]
+opening 965026: A as red win, A as blue win   [21/25, 632s left]
+opening 965027: A as red win, A as blue loss   [22/25, 465s left]
+opening 965028: A as red win, A as blue win   [23/25, 303s left]
+opening 965029: A as red win, A as blue loss   [24/25, 147s left]
+opening 965034: A as red loss, A as blue win   [25/25, 0s left]
+
+A (race=6,atk_master=40,mobility=3,escapes=10,qs=2,tt=1) vs B (race=6,atk_master=40,mobility=3,escapes=10,qs=2), A 9500000 and B 12000000 positions a move, 25 openings (9 skipped as decided), 50 games:
+  A: 38 wins, 0 draws, 12 losses, 0 at the 400-ply cap
+  pairs where A won both games: 13, where B won both: 0
+  time spent thinking: A 1933.7s, B 1629.3s

@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#a9741e">
+<title>Onitama</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="/style.css">
+<script src="/app.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#board">Skip to the board</a>
+<main class="table">
+
+  <section class="hands" aria-label="Cards">
+    <section class="panel hand" aria-labelledby="opp-h">
+      <h2 id="opp-h">Opponent's cards</h2>
+      <div class="cardrow" id="opp-cards" translate="no"></div>
+    </section>
+    <section class="panel hand" aria-labelledby="spare-h">
+      <h2 id="spare-h">Spare card</h2>
+      <div class="cardrow" id="spare-cards" translate="no"></div>
+    </section>
+    <section class="panel hand" id="hand-mine" aria-labelledby="mine-h">
+      <h2 id="mine-h">Your cards</h2>
+      <div class="cardrow" id="mine-cards" translate="no"></div>
+    </section>
+  </section>
+
+  <section class="stage" aria-label="Board">
+    <header class="panel ribbon" aria-live="polite">
+      <span class="mover" id="mover" aria-hidden="true">R</span>
+      <div class="ribbon-text">
+        <h1 id="instruction">Loading the game…</h1>
+        <p id="sub"></p>
+      </div>
+    </header>
+    <div class="mat" id="mat" translate="no">
+      <img class="mat-img" src="/img/mat.jpg" alt="" width="512" height="946">
+      <div class="board" id="board" role="group" aria-label="Board, 5 by 5"></div>
+    </div>
+    <p class="note" id="repeat-note" hidden></p>
+  </section>
+
+  <aside class="panel side" aria-label="History and controls">
+    <h2 id="rec-h">History</h2>
+    <ol id="record" aria-labelledby="rec-h"></ol>
+    <p id="record-empty" class="empty" hidden></p>
+    <section class="goal" aria-labelledby="goal-h">
+      <h2 id="goal-h">Goal</h2>
+      <p>Capture the other Master (the pawn with a crown), or walk yours onto the other side's temple gate on their back row.</p>
+    </section>
+    <details class="rules" id="rules">
+      <summary>Rules</summary>
+      <div class="rules-body">
+        <p><b>Each turn</b> pick one of your two cards and move one pawn to a square it shows. The card you used goes to the other side and becomes the spare, and you take the spare that was waiting.</p>
+        <p><b>Win</b> by capturing the other Master with any pawn, or by moving your own Master onto the other side's temple gate (the middle square of their back row). A Student on that square does not win.</p>
+        <p><b>Moving</b> Pawns jump over anything. You cannot land on your own pawn or leave the board. There is no check, so you may move next to danger.</p>
+        <p><b>No legal move</b> You pass, but still swap one of your cards.</p>
+        <p><b>Card colours</b> The coloured bar and squares are just the printed card. The small square in a card's corner is its start stamp: when the card is turned over at the start of a game, that colour moves first.</p>
+        <p><b>Draw</b> House rule: the same position (pawns, all cards, whose turn) three times is a draw.</p>
+      </div>
+    </details>
+    <section class="goal setup" aria-labelledby="setup-h">
+      <h2 id="setup-h">Next game</h2>
+      <div class="setup-row">
+        <label>Opponent
+          <select id="opp-mode"><option value="computer">Computer</option><option value="two-player">Another person</option></select>
+        </label>
+        <label>You play
+          <select id="human-side"><option value="red">Red</option><option value="blue">Blue</option><option value="random">Either</option></select>
+        </label>
+      </div>
+      <p class="saved" id="saved" hidden></p>
+    </section>
+    <div class="toolbar" id="toolbar">
+      <button type="button" id="undo" class="btn" title="Take back the last move (U)" aria-keyshortcuts="U">Undo</button>
+      <button type="button" id="new" class="btn">New game</button>
+      <button type="button" id="flip" class="btn" aria-pressed="true" title="Turn the board to face the player to move">Flip board</button>
+    </div>
+  </aside>
+
+</main>
+<div id="toast" class="toast" role="alert" hidden></div>
+</body>
+</html>

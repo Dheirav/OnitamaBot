@@ -1,0 +1,1 @@
+the first rel-plain run left out only the owner's card extras, because --no-rel-cards swallowed --no-rel-opp as its value (the flags were not registered as flags). Its number, 0.48609, is that of rel + relopp + guard. The two failed logs are here too.

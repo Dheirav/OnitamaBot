@@ -1,0 +1,18 @@
+Crab,Boar,Goose,Rooster,Crane: drawing positions
+Crab,Boar,Goose,Rooster,Crane: playing 600 games to the table
+Crab,Boar,Goose,Rooster,Crane: 73,631 random positions drawn: draw 0.03%, loss 18.81%, not a position 7.78%, win 1 48.34%, win 13-19 4.37%, win 21-29 2.21%, win 3-5 12.71%, win 31-45 0.96%, win 47-69 0.62%, win 7-11 4.05%, win 71+ 0.14%
+Crab,Boar,Goose,Rooster,Crane: 600 games: ended before the table 65, entered drawn 13, entered the table with 4 pieces 3, entered the table with 5 pieces 27, entered with a win in 1 1, same position again 46, the defence captured at entry 9, win 13-19 40, win 21-29 56, win 31-45 150, win 47-69 153, win 7-11 10, win 71+ 27
+  Crab,Boar,Goose,Rooster,Crane      game     win in 13-19    40
+  Crab,Boar,Goose,Rooster,Crane      game     win in 21-29    56
+  Crab,Boar,Goose,Rooster,Crane      game     win in 31-45   150
+  Crab,Boar,Goose,Rooster,Crane      game     win in 47-69   153
+  Crab,Boar,Goose,Rooster,Crane      game     win in 7-11     10
+  Crab,Boar,Goose,Rooster,Crane      game     win in 71+      27
+  Crab,Boar,Goose,Rooster,Crane      uniform  win in 13-19   100
+  Crab,Boar,Goose,Rooster,Crane      uniform  win in 21-29   100
+  Crab,Boar,Goose,Rooster,Crane      uniform  win in 3-5     100
+  Crab,Boar,Goose,Rooster,Crane      uniform  win in 31-45   100
+  Crab,Boar,Goose,Rooster,Crane      uniform  win in 47-69   100
+  Crab,Boar,Goose,Rooster,Crane      uniform  win in 7-11    100
+  Crab,Boar,Goose,Rooster,Crane      uniform  win in 71+     100
+1136 positions in /home/dheirav/Code/Onitama/docs/convert-run2/parts/slow118/positions.jsonl

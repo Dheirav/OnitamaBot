@@ -1,0 +1,68 @@
+265 of 265 positions analysed. Quick = 12,000,000 positions, deep = 120,000,000.
+
+== all: 265 positions
+   quick and deep chose a different move: 75 (28%)
+     threw away a forced win: 1
+     kept the win: 1
+     open: 73
+   among the 73 open disagreements, the quick move is worth less than the deep move by (pawns): median +0.05, 75th percentile +0.12, 90th +0.25, largest +0.64
+   open disagreements costing a pawn or more: 0 of 265 positions
+   positions where the deep search sees a forced win for the mover: 33; of those the quick search already had a forced win in view: 26
+
+== real computer moves: 35 positions
+   quick and deep chose a different move: 10 (29%)
+     open: 10
+   among the 10 open disagreements, the quick move is worth less than the deep move by (pawns): median +0.09, 75th percentile +0.15, 90th +0.34, largest +0.34
+   open disagreements costing a pawn or more: 0 of 35 positions
+   positions where the deep search sees a forced win for the mover: 12; of those the quick search already had a forced win in view: 12
+
+== self-play: 230 positions
+   quick and deep chose a different move: 65 (28%)
+     threw away a forced win: 1
+     kept the win: 1
+     open: 63
+   among the 63 open disagreements, the quick move is worth less than the deep move by (pawns): median +0.05, 75th percentile +0.12, 90th +0.24, largest +0.64
+   open disagreements costing a pawn or more: 0 of 230 positions
+   positions where the deep search sees a forced win for the mover: 21; of those the quick search already had a forced win in view: 14
+
+== the computer's real moves in games/ (the move it actually played, judged by the deep search)
+   game 20261209-235732-vs-computer   ply  0  played Monkey b5-c4         deep prefers Monkey a5-b4                +0.18 vs        +0.29  
+   game 20261209-235732-vs-computer   ply  2  played Crane c4-c3          deep prefers Crane d5-d4                 +0.26 vs        +0.29  
+   game 20261209-235732-vs-computer   ply  4  played Goose c3-d3          deep prefers Goose c3-d3                 +0.30 vs        +0.30  
+   game 20261209-235732-vs-computer   ply  6  played Tiger d5-d3          deep prefers Tiger d5-d3                 +0.35 vs        +0.35  
+   game 20261209-235732-vs-computer   ply  8  played Rooster c5-b4        deep prefers Rooster c5-b4            win in 5 vs     win in 5  kept the win
+   game 20261209-235732-vs-computer   ply 10  played Monkey b4-c3         deep prefers Monkey b4-c3             win in 3 vs     win in 3  kept the win
+   game 20261209-235732-vs-computer   ply 12  played Tiger c3-c1          deep prefers Tiger c3-c1              win in 1 vs     win in 1  kept the win
+   game 20261210-000216-vs-computer   ply  1  played Ox b5-b4             deep prefers Ox b5-b4                    +0.17 vs        +0.17  
+   game 20261210-000216-vs-computer   ply  3  played Cobra d5-c4          deep prefers Cobra a5-b5                 +0.30 vs        +0.13  
+   game 20261210-000216-vs-computer   ply  5  played Rabbit e5-d4         deep prefers Rabbit e5-d4                +0.21 vs        +0.21  
+   game 20261210-000216-vs-computer   ply  7  played Ox b4-b3             deep prefers Ox a5-a4                    +0.03 vs        +0.12  
+   game 20261210-000216-vs-computer   ply  9  played Cobra c4-b3          deep prefers Cobra c4-b3                 +0.06 vs        +0.06  
+   game 20261210-000216-vs-computer   ply 11  played Boar c5-c4           deep prefers Boar b3-c3                  +0.10 vs        +0.00  
+   game 20261210-000216-vs-computer   ply 13  played Rabbit d4-c3         deep prefers Rabbit d4-c3                +0.31 vs        +0.31  
+   game 20261210-000216-vs-computer   ply 15  played Ox c3-b3             deep prefers Ox c3-b3                    +0.12 vs        +0.12  
+   game 20261210-000216-vs-computer   ply 17  played Boar b3-b2           deep prefers Boar b3-b2               win in 9 vs     win in 9  kept the win
+   game 20261210-000216-vs-computer   ply 19  played Cobra b2-c2          deep prefers Cobra b2-c2              win in 7 vs     win in 7  kept the win
+   game 20261210-000216-vs-computer   ply 21  played Rabbit c4-b3         deep prefers Rabbit c4-b3             win in 5 vs     win in 5  kept the win
+   game 20261210-000216-vs-computer   ply 23  played Boar b3-b2           deep prefers Boar b3-b2               win in 3 vs     win in 3  kept the win
+   game 20261210-000216-vs-computer   ply 25  played Elephant b2-c1       deep prefers Elephant b2-c1           win in 1 vs     win in 1  kept the win
+   game 20261210-000631-vs-computer   ply  1  played Rabbit d5-c4         deep prefers Rabbit d5-c4                -0.23 vs        -0.23  
+   game 20261210-000631-vs-computer   ply  3  played Mantis e5-d4         deep prefers Mantis e5-d4                +0.20 vs        +0.20  
+   game 20261210-000631-vs-computer   ply  5  played Horse a5-a4          deep prefers Horse b5-b4                 +0.12 vs        +0.16  
+   game 20261210-000631-vs-computer   ply  7  played Elephant a4-b4       deep prefers Crab b5-b4                  -0.17 vs        +0.17  
+   game 20261210-000631-vs-computer   ply  9  played Rabbit b5-a4         deep prefers Rabbit b5-a4                -0.15 vs        -0.15  
+   game 20261210-000631-vs-computer   ply 11  played Horse c5-d5          deep prefers Crab a4-a3                  -0.22 vs        +0.09  
+   game 20261210-000631-vs-computer   ply 13  played Crab d5-d4           deep prefers Crab b4-d4                  -0.18 vs        -0.03  
+   game 20261210-000631-vs-computer   ply 15  played Mantis d4-d5         deep prefers Mantis d4-d5                -0.18 vs        -0.18  
+   game 20261210-000631-vs-computer   ply 17  played Horse a4-a3          deep prefers Horse a4-a3                 +0.09 vs        +0.09  
+   game 20261210-000631-vs-computer   ply 19  played Crab a3-a2           deep prefers Crab a3-a2                  +1.38 vs        +1.38  
+   game 20261210-000631-vs-computer   ply 21  played Elephant c4-d3       deep prefers Rabbit a2-b3            win in 14 vs        +1.73  
+   game 20261210-000631-vs-computer   ply 23  played Rabbit a2-b3         deep prefers Rabbit a2-b3            win in 13 vs    win in 13  kept the win
+   game 20261210-000631-vs-computer   ply 25  played Mantis b4-c3         deep prefers Mantis b4-c3             win in 9 vs     win in 9  kept the win
+   game 20261210-000631-vs-computer   ply 27  played Crab b3-d3           deep prefers Crab b3-d3               win in 3 vs     win in 3  kept the win
+   game 20261210-000631-vs-computer   ply 29  played Horse d3-d4          deep prefers Horse d3-d4              win in 1 vs     win in 1  kept the win
+
+== the clear errors of the quick search, by position id (deal and moves are in positions.json)
+   id 261 self-play 5038           ply 28 red: quick Horse c2-c3          ->        +0.45; deep Horse c2-b2          ->    win in 12   (threw away a forced win)
+
+analysis time per position: median 15s, longest 61s

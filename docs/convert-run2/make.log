@@ -1,0 +1,34 @@
+PROGRESS: 0 of 4 tables built
+/tmp/claude-1000/s/560724012794/scratchpad/convert-tables/k3-max5-Cobra-Eel-Elephant-Horse-Ox.bin
+building the table for Horse, Ox, Eel, Cobra, Elephant, at most 6 pieces in all (about 6 minutes, 1.17 GB) ...
+   RESULT build: setup 16.2s, backward levels 193.8s (141 plies, longest forced result 141 plies)
+   slice   live positions      wins    losses     draws
+   RESULT verify: 1075280850 positions checked in 89.3s, 0 mismatches []
+/tmp/claude-1000/s/560724012794/scratchpad/convert-tables/k3-max6-Cobra-Eel-Elephant-Horse-Ox.bin
+PROGRESS: 1 of 4 tables built
+a trial of the whole test on a few positions of the first deal
+the trial is done, building the other tables
+/tmp/claude-1000/s/560724012794/scratchpad/convert-tables/k3-max5-Crane-Dragon-Monkey-Ox-Tiger.bin
+building the table for Tiger, Ox, Crane, Monkey, Dragon, at most 6 pieces in all (about 6 minutes, 1.17 GB) ...
+   RESULT build: setup 17.8s, backward levels 179.8s (78 plies, longest forced result 78 plies)
+   slice   live positions      wins    losses     draws
+   RESULT verify: 1075280850 positions checked in 87.6s, 0 mismatches []
+/tmp/claude-1000/s/560724012794/scratchpad/convert-tables/k3-max6-Crane-Dragon-Monkey-Ox-Tiger.bin
+PROGRESS: 2 of 4 tables built
+/tmp/claude-1000/s/560724012794/scratchpad/convert-tables/k3-max5-Boar-Crab-Crane-Goose-Rooster.bin
+building the table for Crab, Boar, Goose, Rooster, Crane, at most 6 pieces in all (about 6 minutes, 1.17 GB) ...
+   RESULT build: setup 16.9s, backward levels 186.3s (124 plies, longest forced result 124 plies)
+   slice   live positions      wins    losses     draws
+   RESULT verify: 1075280850 positions checked in 266.8s, 0 mismatches []
+/tmp/claude-1000/s/560724012794/scratchpad/convert-tables/k3-max6-Boar-Crab-Crane-Goose-Rooster.bin
+PROGRESS: 3 of 4 tables built
+/tmp/claude-1000/s/560724012794/scratchpad/convert-tables/k3-max5-Dragon-Elephant-Mantis-Monkey-Tiger.bin
+building the table for Elephant, Mantis, Dragon, Monkey, Tiger, at most 6 pieces in all (about 6 minutes, 1.17 GB) ...
+   RESULT build: setup 60.8s, backward levels 705.8s (110 plies, longest forced result 110 plies)
+   slice   live positions      wins    losses     draws
+   RESULT verify: 1075280850 positions checked in 313.4s, 0 mismatches []
+/tmp/claude-1000/s/560724012794/scratchpad/convert-tables/k3-max6-Dragon-Elephant-Mantis-Monkey-Tiger.bin
+PROGRESS: 4 of 4 tables built
+drawing the positions, two deals at a time (logs: make-NAME.log)
+drawing the positions, two deals at a time (logs: make-NAME.log)
+3734 positions in /home/dheirav/Code/Onitama/docs/convert-run2/positions.jsonl

@@ -1,0 +1,2 @@
+Horse,Ox,Eel,Cobra,Elephant: 241,583 random positions drawn: draw 0.03%, loss 22.93%, not a position 7.83%, win 1 41.87%, win 13-19 3.29%, win 21-29 0.85%, win 3-5 16.85%, win 31-45 0.25%, win 47-69 0.08%, win 7-11 5.97%, win 71+ 0.04%
+Horse,Ox,Eel,Cobra,Elephant: 600 games: ended before the table 89, entered drawn 16, entered with a win in 1 6, same position again 56, win 13-19 149, win 21-29 105, win 3-5 9, win 31-45 78, win 47-69 14, win 7-11 65, win 71+ 13

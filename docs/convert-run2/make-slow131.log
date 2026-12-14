@@ -1,0 +1,19 @@
+Horse,Ox,Eel,Cobra,Elephant: drawing positions
+   100,000 random positions drawn, bands hold 100 100 100 100 100 100 75
+Horse,Ox,Eel,Cobra,Elephant: playing 600 games to the table
+Horse,Ox,Eel,Cobra,Elephant: 145,806 random positions drawn: draw 0.05%, loss 18.50%, not a position 7.70%, win 1 47.18%, win 13-19 4.32%, win 21-29 2.25%, win 3-5 14.09%, win 31-45 0.73%, win 47-69 0.20%, win 7-11 4.91%, win 71+ 0.07%
+Horse,Ox,Eel,Cobra,Elephant: 600 games: ended before the table 89, entered drawn 8, entered the table with 4 pieces 2, entered the table with 5 pieces 37, same position again 46, the defence captured at entry 15, win 13-19 65, win 21-29 133, win 31-45 121, win 47-69 45, win 7-11 13, win 71+ 26
+  Horse,Ox,Eel,Cobra,Elephant        game     win in 13-19    65
+  Horse,Ox,Eel,Cobra,Elephant        game     win in 21-29   133
+  Horse,Ox,Eel,Cobra,Elephant        game     win in 31-45   121
+  Horse,Ox,Eel,Cobra,Elephant        game     win in 47-69    45
+  Horse,Ox,Eel,Cobra,Elephant        game     win in 7-11     13
+  Horse,Ox,Eel,Cobra,Elephant        game     win in 71+      26
+  Horse,Ox,Eel,Cobra,Elephant        uniform  win in 13-19   100
+  Horse,Ox,Eel,Cobra,Elephant        uniform  win in 21-29   100
+  Horse,Ox,Eel,Cobra,Elephant        uniform  win in 3-5     100
+  Horse,Ox,Eel,Cobra,Elephant        uniform  win in 31-45   100
+  Horse,Ox,Eel,Cobra,Elephant        uniform  win in 47-69   100
+  Horse,Ox,Eel,Cobra,Elephant        uniform  win in 7-11    100
+  Horse,Ox,Eel,Cobra,Elephant        uniform  win in 71+     100
+1103 positions in /home/dheirav/Code/Onitama/docs/convert-run2/parts/slow131/positions.jsonl

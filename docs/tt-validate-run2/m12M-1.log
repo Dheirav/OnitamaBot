@@ -1,0 +1,30 @@
+opening 961000: A as red loss, A as blue win   [1/25, 2555s left]
+opening 961001: A as red loss, A as blue win   [2/25, 1667s left]
+opening 961002: A as red win, A as blue win   [3/25, 1805s left]
+opening 961003: A as red win, A as blue loss   [4/25, 1873s left]
+opening 961004: A as red win, A as blue win   [5/25, 1663s left]
+opening 961005: A as red loss, A as blue win   [6/25, 1796s left]
+opening 961006: A as red loss, A as blue win   [7/25, 1580s left]
+opening 961007: A as red loss, A as blue win   [8/25, 1318s left]
+opening 961008: A as red win, A as blue loss   [9/25, 1403s left]
+opening 961009: A as red loss, A as blue win   [10/25, 1283s left]
+opening 961010: A as red win, A as blue win   [11/25, 1254s left]
+opening 961011: A as red loss, A as blue win   [12/25, 1158s left]
+opening 961012: A as red loss, A as blue win   [13/25, 1027s left]
+opening 961013: A as red win, A as blue loss   [14/25, 985s left]
+opening 961015: A as red win, A as blue win   [15/25, 904s left]
+opening 961016: A as red win, A as blue win   [16/25, 809s left]
+opening 961017: A as red loss, A as blue win   [17/25, 699s left]
+opening 961018: A as red win, A as blue win   [18/25, 631s left]
+opening 961019: A as red win, A as blue win   [19/25, 556s left]
+opening 961020: A as red win, A as blue win   [20/25, 463s left]
+opening 961021: A as red win, A as blue win   [21/25, 374s left]
+opening 961022: A as red loss, A as blue win   [22/25, 281s left]
+opening 961023: A as red loss, A as blue win   [23/25, 187s left]
+opening 961024: A as red loss, A as blue win   [24/25, 93s left]
+opening 961025: A as red win, A as blue loss   [25/25, 0s left]
+
+A (race=6,atk_master=40,mobility=3,escapes=10,qs=2,tt=1) vs B (race=6,atk_master=40,mobility=3,escapes=10,qs=2), A 8050000 and B 12000000 positions a move, 25 openings (1 skipped as decided), 50 games:
+  A: 34 wins, 0 draws, 16 losses, 0 at the 400-ply cap
+  pairs where A won both games: 9, where B won both: 0
+  time spent thinking: A 1117.9s, B 1181.8s

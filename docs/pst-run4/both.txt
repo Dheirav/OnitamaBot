@@ -1,0 +1,77 @@
+# Onitama evaluation table (see src/pst.rs for what the numbers mean).
+# Fitted by `tune fit` from 5708745 positions of self-play games (kept positions come from 200000 games, data/selfplay-1,data/selfplay-2).
+# Loss on the games left out: 0.49700. The hand-made evaluation: 0.58274. Knowing nothing: 0.69295.
+# Options: iters 400 l2 0.001 cards true terms true keep-forced true skip-captures false every 1
+scale 68.22406878276014
+sq base student full 75 85 85 85 75 95 110 116 110 95 103 110 115 110 103 95 58 39 58 95 93 95 154 95 93
+sq base student bare 53 74 81 74 53 79 122 133 122 79 102 137 149 137 102 99 153 158 153 99 85 128 71 128 85
+sq base master full -9 4 13 4 -9 -4 5 6 5 -4 -24 -13 12 -13 -24 -39 16 22 16 -39 -90 95 0 95 -90
+sq base master bare -147 -127 -107 -127 -147 -80 -50 -39 -50 -80 29 42 43 42 29 133 181 168 181 133 164 230 0 230 164
+sq Boar student full 0 0 0 0 0 -2 -1 0 -1 -2 0 2 1 2 0 -1 0 0 0 -1 0 0 0 0 0
+sq Boar student bare -1 1 1 1 -1 -1 3 4 3 -1 -1 3 6 3 -1 -1 1 1 1 -1 0 0 0 0 0
+sq Boar master full 0 1 0 1 0 1 -1 2 -1 1 1 0 -1 0 1 0 -1 0 -1 0 0 1 0 1 0
+sq Boar master bare -1 0 -1 0 -1 2 4 6 4 2 2 5 3 5 2 1 0 2 0 1 0 4 0 4 0
+sq Cobra student full 7 3 -1 -5 -8 5 3 -2 -3 -5 0 -4 -1 1 -2 -1 0 -2 -1 0 0 0 0 0 0
+sq Cobra student bare 3 2 0 -3 -2 1 4 -2 -5 -2 1 2 2 1 0 0 1 0 1 0 0 0 0 0 0
+sq Cobra master full 0 1 0 -1 0 1 1 0 -1 -1 -1 -1 -2 0 -1 0 2 0 -1 0 0 0 0 1 0
+sq Cobra master bare 1 1 1 -3 -2 0 -3 0 0 -2 -1 -2 -1 -2 -2 0 6 -1 -3 -1 0 0 0 5 -1
+sq Crab student full 0 -1 0 -1 0 1 -2 1 -2 1 4 2 -2 2 4 1 -2 -1 -2 1 0 0 0 0 0
+sq Crab student bare 2 2 1 2 2 2 3 3 3 2 3 6 2 6 3 1 1 -1 1 1 0 0 0 0 0
+sq Crab master full 1 1 -2 1 1 0 1 0 1 0 2 0 -1 0 2 1 0 0 0 1 2 0 0 0 2
+sq Crab master bare -2 -2 -7 -2 -2 1 6 0 6 1 5 5 -1 5 5 2 1 3 1 2 6 0 0 0 6
+sq Crane student full -2 0 0 0 -2 -4 -1 3 -1 -4 -3 1 0 1 -3 1 0 0 0 1 0 0 0 0 0
+sq Crane student bare -2 0 0 0 -2 -3 -2 1 -2 -3 -2 -1 2 -1 -2 1 1 1 1 1 0 0 0 0 0
+sq Crane master full 0 -1 0 -1 0 0 0 1 0 0 -1 0 -1 0 -1 -1 -1 1 -1 -1 -1 -1 0 -1 -1
+sq Crane master bare -1 3 4 3 -1 -2 -5 -3 -5 -2 -3 -2 -3 -2 -3 -4 -3 3 -3 -4 -1 -1 0 -1 -1
+sq Dragon student full 2 0 -1 0 2 9 1 -2 1 9 5 1 1 1 5 1 0 0 0 1 0 0 0 0 0
+sq Dragon student bare 3 -1 -2 -1 3 11 1 -5 1 11 5 3 -2 3 5 0 1 1 1 0 1 0 0 0 1
+sq Dragon master full 1 2 -3 2 1 4 -1 -3 -1 4 3 1 -1 1 3 5 -1 0 -1 5 0 -1 0 -1 0
+sq Dragon master bare -1 -2 -10 -2 -1 4 -2 -7 -2 4 6 3 -4 3 6 13 -3 -1 -3 13 0 -1 0 -1 0
+sq Eel student full -8 -5 -1 3 7 -5 -3 -2 3 5 -2 1 -1 -4 0 0 -1 -2 0 -1 0 0 0 0 0
+sq Eel student bare -2 -3 0 2 3 -2 -5 -2 4 1 0 1 2 2 1 0 1 0 1 0 0 0 0 0 0
+sq Eel master full 0 -1 0 1 0 -1 -1 0 1 1 -1 0 -2 -1 -1 0 -1 0 2 0 0 1 0 0 0
+sq Eel master bare -2 -3 1 1 1 -2 0 0 -3 0 -2 -2 -1 -2 -1 -1 -3 -1 6 0 -1 5 0 0 0
+sq Elephant student full 2 2 1 2 2 1 1 0 1 1 1 1 0 1 1 0 0 0 0 0 0 0 0 0 0
+sq Elephant student bare 1 1 1 1 1 1 2 1 2 1 0 3 2 3 0 0 1 1 1 0 0 0 0 0 0
+sq Elephant master full 1 2 -1 2 1 1 0 0 0 1 1 1 -1 1 1 1 1 0 1 1 0 0 0 0 0
+sq Elephant master bare 0 -3 -3 -3 0 2 3 3 3 2 3 1 1 1 3 3 5 0 5 3 0 2 0 2 0
+sq Frog student full -12 -8 -1 5 13 -12 -8 -3 7 13 -5 0 -3 -4 6 -1 1 -2 -1 0 0 0 0 0 0
+sq Frog student bare -5 -4 0 3 5 -8 -8 -1 8 11 -3 -3 0 5 10 -1 0 -1 1 3 0 0 0 0 0
+sq Frog master full -2 -2 -2 1 4 -4 1 -3 1 3 -2 1 -2 0 3 -1 -2 -1 1 1 0 -1 0 0 1
+sq Frog master bare -3 -4 -3 2 3 -9 -3 -3 7 9 -9 -1 -1 3 13 -6 -4 -3 5 5 -2 -1 0 0 4
+sq Goose student full -6 -3 1 4 8 -5 -4 -2 3 6 0 2 -1 -1 1 2 1 -1 -1 0 0 0 0 0 0
+sq Goose student bare -3 -4 -1 0 2 -4 -5 -2 2 2 -1 1 3 3 1 1 1 1 0 0 0 0 0 0 0
+sq Goose master full 0 -1 -1 2 3 0 -1 -1 0 3 -1 0 -2 0 1 -1 -1 0 1 1 0 1 0 0 0
+sq Goose master bare -2 -5 -3 1 2 -4 -6 -1 0 6 -6 -5 -2 -2 4 -3 -4 -2 5 3 0 4 0 2 0
+sq Horse student full -4 0 1 1 2 -4 -2 2 -1 0 -4 0 0 2 1 -2 0 1 0 1 0 0 0 0 0
+sq Horse student bare -3 0 0 2 0 -5 -2 3 0 0 -6 -3 7 4 0 -2 0 2 2 0 0 0 0 0 0
+sq Horse master full 0 1 -1 1 0 -2 -1 3 1 1 0 -1 -2 1 0 -2 -1 1 -1 -1 0 -1 0 1 0
+sq Horse master bare -1 0 4 3 1 -2 -2 3 2 -1 -4 -2 0 3 -2 -5 -3 5 -2 -2 -1 -1 0 3 -1
+sq Mantis student full 1 0 0 0 1 1 2 0 2 1 0 0 0 0 0 -1 -1 0 -1 -1 0 0 0 0 0
+sq Mantis student bare 2 3 1 3 2 0 2 1 2 0 -1 1 2 1 -1 0 0 1 0 0 0 0 0 0 0
+sq Mantis master full 0 0 0 0 0 0 0 1 0 0 0 0 -1 0 0 0 1 0 1 0 0 -1 0 -1 0
+sq Mantis master bare 0 -1 2 -1 0 -3 1 2 1 -3 -2 -3 0 -3 -2 -2 7 -1 7 -2 0 -1 0 -1 0
+sq Monkey student full 1 0 1 0 1 1 2 0 2 1 -1 0 0 0 -1 1 0 0 0 1 0 0 0 0 0
+sq Monkey student bare 2 1 1 1 2 0 0 -1 0 0 0 0 1 0 0 0 1 1 1 0 0 0 0 0 0
+sq Monkey master full 0 2 2 2 0 0 0 -1 0 0 -1 -1 -1 -1 -1 0 1 0 1 0 0 -1 0 -1 0
+sq Monkey master bare 0 1 5 1 0 -3 -4 0 -4 -3 -2 -3 -1 -3 -2 -1 6 -2 6 -1 0 -1 0 -1 0
+sq Ox student full 2 1 1 0 -4 0 -1 2 -2 -4 1 2 0 0 -4 1 0 1 0 -2 0 0 0 0 0
+sq Ox student bare 0 2 0 0 -3 0 0 3 -2 -5 0 4 7 -3 -6 0 2 2 0 -2 0 0 0 0 0
+sq Ox master full 0 1 -1 1 0 1 1 3 -1 -2 0 1 -2 -1 0 -1 -1 1 -1 -2 0 1 0 -1 0
+sq Ox master bare 1 3 4 0 -1 -1 2 3 -2 -2 -2 3 0 -2 -4 -2 -2 5 -3 -5 -1 3 0 -1 -1
+sq Rabbit student full 13 5 -1 -8 -12 13 7 -3 -8 -12 6 -4 -3 0 -5 0 -1 -2 1 -1 0 0 0 0 0
+sq Rabbit student bare 5 3 0 -4 -5 11 8 -1 -8 -8 10 5 0 -3 -3 3 1 -1 0 -1 0 0 0 0 0
+sq Rabbit master full 4 1 -2 -2 -2 3 1 -3 1 -4 3 0 -2 1 -2 1 1 -1 -2 -1 1 0 0 -1 0
+sq Rabbit master bare 3 2 -3 -4 -3 9 7 -3 -3 -9 13 3 -1 -1 -9 5 5 -3 -4 -6 4 0 0 -1 -2
+sq Rooster student full 8 4 1 -3 -6 6 3 -2 -4 -5 1 -1 -1 2 0 0 -1 -1 1 2 0 0 0 0 0
+sq Rooster student bare 2 0 -1 -4 -3 2 2 -2 -5 -4 1 3 3 1 -1 0 0 1 1 1 0 0 0 0 0
+sq Rooster master full 3 2 -1 -1 0 3 0 -1 -1 0 1 0 -2 0 -1 1 1 0 -1 -1 0 0 0 1 0
+sq Rooster master bare 2 1 -3 -5 -2 6 0 -1 -6 -4 4 -2 -2 -5 -6 3 5 -2 -4 -3 0 2 0 4 0
+sq Tiger student full 1 6 0 6 1 -3 6 3 6 -3 -3 4 11 4 -3 -1 4 4 4 -1 0 1 0 1 0
+sq Tiger student bare -2 3 1 3 -2 -3 -1 1 -1 -3 -2 0 1 0 -2 -1 2 3 2 -1 0 1 0 1 0
+sq Tiger master full -6 -5 8 -5 -6 -5 0 3 0 -5 -3 -1 15 -1 -3 -2 -1 0 -1 -2 0 -1 0 -1 0
+sq Tiger master bare -4 -2 4 -2 -4 -2 2 0 2 -2 -4 0 10 0 -4 -3 -1 0 -1 -3 -1 -1 0 -1 -1
+term tempo 19 26
+term atk_master 38 33
+term mobility -1 3
+term escapes 3 11

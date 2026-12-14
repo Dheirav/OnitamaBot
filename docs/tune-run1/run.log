@@ -1,0 +1,40 @@
+round 1: mobility=5 (best 3) scores 56.2% over 300 games
+round 1: escapes=5 (best 10) scores 56.0% over 300 games
+round 1: race=3 (best 6) scores 54.2% over 300 games
+round 1: atk_master=25 (best 40) scores 48.7% over 300 games
+round 1: race=9 (best 6) scores 48.3% over 300 games
+round 1: escapes=15 (best 10) scores 47.0% over 300 games
+round 1: mobility=1 (best 3) scores 46.8% over 300 games
+round 1: atk_master=55 (best 40) scores 46.2% over 300 games
+round 1: nothing kept; steps now {'race': 1, 'atk_master': 7, 'mobility': 1, 'escapes': 2}
+round 2: escapes=8 (best 10) scores 51.7% over 300 games
+round 2: escapes=12 (best 10) scores 51.0% over 300 games
+round 2: mobility=2 (best 3) scores 50.7% over 300 games
+round 2: race=7 (best 6) scores 50.2% over 300 games
+round 2: race=5 (best 6) scores 49.3% over 300 games
+round 2: atk_master=47 (best 40) scores 48.7% over 300 games
+round 2: atk_master=33 (best 40) scores 47.8% over 300 games
+round 2: mobility=4 (best 3) scores 47.0% over 300 games
+round 2: nothing kept; steps now {'race': 1, 'atk_master': 3, 'mobility': 1, 'escapes': 1}
+round 3: escapes=11 (best 10) scores 51.7% over 300 games
+round 3: mobility=2 (best 3) scores 50.7% over 300 games
+round 3: atk_master=37 (best 40) scores 50.5% over 300 games
+round 3: race=5 (best 6) scores 49.8% over 300 games
+round 3: atk_master=43 (best 40) scores 49.7% over 300 games
+round 3: race=7 (best 6) scores 49.5% over 300 games
+round 3: escapes=9 (best 10) scores 48.8% over 300 games
+round 3: mobility=4 (best 3) scores 48.3% over 300 games
+round 3: nothing kept; steps now {'race': 1, 'atk_master': 1, 'mobility': 1, 'escapes': 1}
+round 4: mobility=4 (best 3) scores 54.2% over 300 games
+round 4: race=7 (best 6) scores 53.8% over 300 games
+round 4: mobility=2 (best 3) scores 52.7% over 300 games
+round 4: atk_master=41 (best 40) scores 51.3% over 300 games
+round 4: atk_master=39 (best 40) scores 51.2% over 300 games
+round 4: escapes=9 (best 10) scores 50.2% over 300 games
+round 4: race=5 (best 6) scores 49.7% over 300 games
+round 4: escapes=11 (best 10) scores 49.0% over 300 games
+round 4: nothing kept and the steps cannot shrink: done
+
+final weights: atk_master=40,escapes=10,mobility=3,race=6,qs=2
+starting weights: atk_master=40,escapes=10,mobility=3,race=6,qs=2
+kept: []

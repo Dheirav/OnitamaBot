@@ -1,0 +1,30 @@
+opening 954000: A as red win, A as blue loss   [1/25, 1498s left]
+opening 954001: A as red win, A as blue loss   [2/25, 1282s left]
+opening 954002: A as red loss, A as blue loss   [3/25, 1759s left]
+opening 954003: A as red loss, A as blue loss   [4/25, 2001s left]
+opening 954004: A as red win, A as blue loss   [5/25, 2085s left]
+opening 954006: A as red loss, A as blue loss   [6/25, 2033s left]
+opening 954007: A as red win, A as blue loss   [7/25, 1945s left]
+opening 954008: A as red loss, A as blue win   [8/25, 1736s left]
+opening 954009: A as red loss, A as blue loss   [9/25, 1771s left]
+opening 954010: A as red loss, A as blue loss   [10/25, 1700s left]
+opening 954011: A as red loss, A as blue win   [11/25, 1443s left]
+opening 954013: A as red loss, A as blue win   [12/25, 1351s left]
+opening 954014: A as red win, A as blue loss   [13/25, 1219s left]
+opening 954015: A as red win, A as blue loss   [14/25, 1129s left]
+opening 954016: A as red loss, A as blue win   [15/25, 1020s left]
+opening 954017: A as red win, A as blue win   [16/25, 934s left]
+opening 954018: A as red win, A as blue win   [17/25, 845s left]
+opening 954019: A as red win, A as blue loss   [18/25, 710s left]
+opening 954020: A as red loss, A as blue win   [19/25, 597s left]
+opening 954021: A as red loss, A as blue loss   [20/25, 513s left]
+opening 954022: A as red loss, A as blue win   [21/25, 405s left]
+opening 954023: A as red loss, A as blue loss   [22/25, 301s left]
+opening 954024: A as red win, A as blue win   [23/25, 205s left]
+opening 954025: A as red win, A as blue loss   [24/25, 101s left]
+opening 954027: A as red loss, A as blue win   [25/25, 0s left]
+
+A (race=6,atk_master=40,mobility=3,escapes=10,spare_moves=2,qs=2) vs B (race=6,atk_master=40,mobility=3,escapes=10,qs=2), A 11880000 and B 12000000 positions a move, 25 openings (2 skipped as decided), 50 games:
+  A: 21 wins, 0 draws, 29 losses, 0 at the 400-ply cap
+  pairs where A won both games: 3, where B won both: 7
+  time spent thinking: A 1302.9s, B 1295.2s

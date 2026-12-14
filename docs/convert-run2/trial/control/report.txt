@@ -1,0 +1,42 @@
+72 of 72 positions played out, player: table
+  all positions                                    72  won   72 = 100.0% (95% range 94.9% to 100.0%)  quickest win   72  moves  1349, slower    0
+
+Horse,Ox,Eel,Cobra,Elephant
+  game, all                                        30  won   30 = 100.0% (95% range 88.6% to 100.0%)  quickest win   30  moves   636, slower    0
+  game, win in 13-19 plies                          1  won    1 = 100.0% (95% range 20.7% to 100.0%)  quickest win    1  moves     9, slower    0
+  game, win in 21-29 plies                         10  won   10 = 100.0% (95% range 72.2% to 100.0%)  quickest win   10  moves   142, slower    0
+  game, win in 31-45 plies                         12  won   12 = 100.0% (95% range 75.7% to 100.0%)  quickest win   12  moves   215, slower    0
+  game, win in 47-69 plies                          4  won    4 = 100.0% (95% range 51.0% to 100.0%)  quickest win    4  moves   114, slower    0
+  game, win in 71+ plies                            3  won    3 = 100.0% (95% range 43.8% to 100.0%)  quickest win    3  moves   156, slower    0
+  uniform, all                                     42  won   42 = 100.0% (95% range 91.6% to 100.0%)  quickest win   42  moves   713, slower    0
+  uniform, win in 3-5 plies                         6  won    6 = 100.0% (95% range 61.0% to 100.0%)  quickest win    6  moves    14, slower    0
+  uniform, win in 7-11 plies                        6  won    6 = 100.0% (95% range 61.0% to 100.0%)  quickest win    6  moves    31, slower    0
+  uniform, win in 13-19 plies                       6  won    6 = 100.0% (95% range 61.0% to 100.0%)  quickest win    6  moves    52, slower    0
+  uniform, win in 21-29 plies                       6  won    6 = 100.0% (95% range 61.0% to 100.0%)  quickest win    6  moves    71, slower    0
+  uniform, win in 31-45 plies                       6  won    6 = 100.0% (95% range 61.0% to 100.0%)  quickest win    6  moves   103, slower    0
+  uniform, win in 47-69 plies                       6  won    6 = 100.0% (95% range 61.0% to 100.0%)  quickest win    6  moves   162, slower    0
+  uniform, win in 71+ plies                         6  won    6 = 100.0% (95% range 61.0% to 100.0%)  quickest win    6  moves   280, slower    0
+
+all deals together, by how far the win was at the start
+  win in 3-5 plies                                  6  won    6 = 100.0% (95% range 61.0% to 100.0%)  quickest win    6  moves    14, slower    0
+  win in 7-11 plies                                 6  won    6 = 100.0% (95% range 61.0% to 100.0%)  quickest win    6  moves    31, slower    0
+  win in 13-19 plies                                7  won    7 = 100.0% (95% range 64.6% to 100.0%)  quickest win    7  moves    61, slower    0
+  win in 21-29 plies                               16  won   16 = 100.0% (95% range 80.6% to 100.0%)  quickest win   16  moves   213, slower    0
+  win in 31-45 plies                               18  won   18 = 100.0% (95% range 82.4% to 100.0%)  quickest win   18  moves   318, slower    0
+  win in 47-69 plies                               10  won   10 = 100.0% (95% range 72.2% to 100.0%)  quickest win   10  moves   276, slower    0
+  win in 71+ plies                                  9  won    9 = 100.0% (95% range 70.1% to 100.0%)  quickest win    9  moves   436, slower    0
+
+the player's moves, by how far the win was when it moved
+  distance   moves   gave the win away    made it slower    its search had proved the win
+  1             72       0 =  0.000%       0 =  0.00%       72 = 100.0%
+  3-5          140       0 =  0.000%       0 =  0.00%      140 = 100.0%
+  7-11         193       0 =  0.000%       0 =  0.00%      193 = 100.0%
+  13-19        231       0 =  0.000%       0 =  0.00%      231 = 100.0%
+  21-29        238       0 =  0.000%       0 =  0.00%      238 = 100.0%
+  31-45        200       0 =  0.000%       0 =  0.00%      200 = 100.0%
+  47-69        154       0 =  0.000%       0 =  0.00%      154 = 100.0%
+  71+          121       0 =  0.000%       0 =  0.00%      121 = 100.0%
+
+the computer's moves: 1349, mean 0.00 s, longest 0.14 s, mean depth 1.0
+  of them 0 where its own search did not see a forced result
+moves that gave the win away outright: 0 of 1349 = 0.000%

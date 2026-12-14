@@ -1,0 +1,27 @@
+baseline rust: passes
+baseline engine: passes
+caught     [rust] a Student on the arch no longer blocks the Master (the old bug)  ->  the_win_check_agrees_with_the_move_generator  (45s)
+caught     [rust] the win check forgets the arch  ->  an_answer_that_brings_the_position_back_a_third_time_is_a_draw, the_end_of_the_lookahead_is_what_a_plain_version_of_it_says, a_forced_result_the_fuller_ending_announces_is_one_a_plain_search_confirms, the_win_check_agrees_with_the_move_generator  (52s)
+caught     [rust] a threatened side stands on the evaluation after all  ->  a_forced_result_the_fuller_ending_announces_is_one_a_plain_search_confirms, an_answer_that_brings_the_position_back_a_third_time_is_a_draw, standing_still_under_a_threat_is_what_the_setting_stops, the_end_of_the_lookahead_is_what_a_plain_version_of_it_says  (44s)
+caught     [rust] the threat looked for is the mover's own  ->  a_forced_result_the_fuller_ending_announces_is_one_a_plain_search_confirms, an_answer_that_brings_the_position_back_a_third_time_is_a_draw, standing_still_under_a_threat_is_what_the_setting_stops, the_end_of_the_lookahead_is_what_a_plain_version_of_it_says  (46s)
+caught     [rust] the search never passes the setting on  ->  a_forced_result_the_fuller_ending_announces_is_one_a_plain_search_confirms, the_search_returns_the_value_of_a_minimax_with_no_pruning  (51s)
+caught     [rust] answers are not counted down  ->   error: stack overflow, aborting
+error: test failed, to rerun pass `--lib`
+
+Caused by:
+  process didn't exit successfully: `/tmp/claude-1000/s/560724012794/scratchpad/mut-target/release/build/onitama-core/4c5e910cef3dc853/out/onitama_core-4c5e910cef3dc853` (signal: 6, SIGABRT: process abort signal)
+  (19s)
+caught     [rust] an answer uses up a capture  ->  an_answer_that_brings_the_position_back_a_third_time_is_a_draw, the_end_of_the_lookahead_is_what_a_plain_version_of_it_says  (49s)
+caught     [rust] a repeated position is not a draw in an answer  ->  an_answer_that_brings_the_position_back_a_third_time_is_a_draw  (47s)
+caught     [rust] a position had once before already counts as a draw in an answer  ->  an_answer_that_brings_the_position_back_a_third_time_is_a_draw  (56s)
+caught     [rust] a draw by repetition in an answer is stored as the position's own value  ->  an_answer_that_brings_the_position_back_a_third_time_is_a_draw  (48s)
+caught     [rust] captures at the end are not counted down  ->  an_answer_that_brings_the_position_back_a_third_time_is_a_draw, the_end_of_the_lookahead_is_what_a_plain_version_of_it_says  (52s)
+caught     [rust] the end of a line skips a capture  ->  an_answer_that_brings_the_position_back_a_third_time_is_a_draw, playing_out_a_capture_shows_the_recapture, the_end_of_the_lookahead_is_what_a_plain_version_of_it_says  (52s)
+caught     [rust] the setting is dropped after a capture  ->  the_end_of_the_lookahead_is_what_a_plain_version_of_it_says  (59s)
+caught     [rust] the win at once is looked for after the threat  ->  the_end_of_the_lookahead_is_what_a_plain_version_of_it_says, a_forced_result_the_fuller_ending_announces_is_one_a_plain_search_confirms  (47s)
+caught     [rust] evade may be 6 or more  ->  the_search_settings_are_set_by_name_and_evade_is_capped  (68s)
+caught     [rust] the cap is raised to 6  ->  the_cards_cannot_come_back_to_the_same_hands_in_under_six_plies  (71s)
+caught     [engine] the engine sets another weight when told evade  ->  test_the_computer_can_be_given_a_search_setting_to_try, test_the_settings_reach_the_engine_and_a_run_of_six_answers_is_refused, test_what_the_fuller_ending_announces_a_plain_search_confirms  (38s)
+caught     [py] the computer drops the search setting  ->  test_the_computer_can_be_given_a_search_setting_to_try  (39s)
+caught     [py] the saved game does not say which search setting was tried  ->  test_the_computer_can_be_given_a_search_setting_to_try  (29s)
+19 of 19 caught

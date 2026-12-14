@@ -1,0 +1,68 @@
+# Onitama evaluation table (see src/pst.rs for what the numbers mean).
+# Fitted by `tune fit` from 5708745 positions of self-play games (kept positions come from 200000 games, data/selfplay-1,data/selfplay-2).
+# Loss on the games left out: 0.49997. The hand-made evaluation: 0.58274. Knowing nothing: 0.69295.
+# Options: iters 400 l2 0.01 cards true terms true keep-forced true skip-captures false every 1
+scale 67.2329167719113
+sq base student full 77 86 87 86 77 96 111 116 111 96 103 111 116 111 103 95 57 36 57 95 93 95 153 95 93
+sq base student bare 51 72 78 72 51 78 120 130 120 78 101 138 152 138 101 99 155 161 155 99 85 128 73 128 85
+sq base master full -7 6 16 6 -7 -2 7 9 7 -2 -22 -10 14 -10 -22 -33 20 25 20 -33 -81 102 0 102 -81
+sq base master bare -147 -126 -107 -126 -147 -80 -50 -39 -50 -80 27 41 41 41 27 127 177 165 177 127 156 223 0 223 156
+sq Boar student full 0 0 0 0 0 -1 0 0 0 -1 0 1 0 1 0 0 0 0 0 0 0 0 0 0 0
+sq Boar student bare 0 0 0 0 0 0 1 1 1 0 0 1 1 1 0 0 0 0 0 0 0 0 0 0 0
+sq Boar master bare 0 0 0 0 0 0 1 1 1 0 0 1 0 1 0 0 0 0 0 0 0 0 0 0 0
+sq Cobra student full 1 0 0 -2 -3 1 0 -1 -1 -1 0 -1 -1 0 0 0 0 0 0 0 0 0 0 0 0
+sq Cobra student bare 0 0 0 -1 -1 0 1 -1 -1 -1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+sq Cobra master bare 0 0 0 -1 0 0 -1 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 1 0
+sq Crab student full 0 -1 0 -1 0 0 -1 0 -1 0 1 0 0 0 1 0 0 0 0 0 0 0 0 0 0
+sq Crab student bare 0 0 0 0 0 0 0 1 0 0 1 1 0 1 1 0 0 0 0 0 0 0 0 0 0
+sq Crab master full 0 0 -1 0 0 0 1 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+sq Crab master bare 0 0 -1 0 0 0 1 0 1 0 1 1 0 1 1 0 0 0 0 0 1 0 0 0 1
+sq Crane student full -1 -1 0 -1 -1 -2 -1 1 -1 -2 -1 0 0 0 -1 0 0 0 0 0 0 0 0 0 0
+sq Crane student bare 0 0 0 0 0 -1 0 0 0 -1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+sq Crane master bare 0 0 0 0 0 0 -1 -1 -1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+sq Dragon student full 1 0 0 0 1 3 1 0 1 3 1 0 0 0 1 0 0 0 0 0 0 0 0 0 0
+sq Dragon student bare 0 0 0 0 0 2 0 -1 0 2 1 0 0 0 1 0 0 0 0 0 0 0 0 0 0
+sq Dragon master full 0 1 -1 1 0 1 0 0 0 1 0 0 0 0 0 1 0 0 0 1 0 0 0 0 0
+sq Dragon master bare 0 0 -1 0 0 1 0 -1 0 1 1 0 0 0 1 1 0 0 0 1 0 0 0 0 0
+sq Eel student full -3 -2 0 0 1 -1 -1 -1 0 1 0 0 -1 -1 0 0 0 0 0 0 0 0 0 0 0
+sq Eel student bare -1 -1 0 0 0 -1 -1 -1 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+sq Eel master bare 0 -1 0 0 0 0 0 0 -1 0 0 0 0 0 0 0 0 0 1 0 0 1 0 0 0
+sq Elephant student full 1 1 0 1 1 1 1 0 1 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+sq Elephant student bare 0 0 0 0 0 0 0 0 0 0 0 1 0 1 0 0 0 0 0 0 0 0 0 0 0
+sq Elephant master bare 0 0 0 0 0 0 1 1 1 0 0 0 0 0 0 0 1 0 1 0 0 0 0 0 0
+sq Frog student full -4 -3 0 1 3 -3 -3 -1 1 3 -1 0 -1 -1 1 0 0 0 0 0 0 0 0 0 0
+sq Frog student bare -1 -1 0 0 1 -2 -2 0 2 2 -1 -1 -1 0 1 0 0 0 0 0 0 0 0 0 0
+sq Frog master full 0 0 -1 0 0 -1 0 -1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+sq Frog master bare 0 -1 -1 0 0 -1 0 -1 1 1 -1 0 0 0 2 -1 0 0 0 1 0 0 0 0 0
+sq Goose student full -2 -1 0 1 2 -1 -1 -1 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+sq Goose student bare -1 -1 0 0 0 -1 -1 -1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+sq Goose master bare 0 -1 -1 0 0 -1 -1 0 0 1 -1 -1 0 0 0 0 0 0 1 0 0 0 0 0 0
+sq Horse student full -1 0 0 0 0 -2 -1 0 -1 0 -1 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+sq Horse student bare 0 0 0 0 0 -1 0 1 0 0 -1 -1 1 1 0 0 0 0 0 0 0 0 0 0 0
+sq Horse master full 0 0 -1 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+sq Horse master bare 0 0 1 0 0 0 0 1 0 0 0 0 0 0 0 -1 0 1 0 0 0 0 0 0 0
+sq Mantis student full 1 0 0 0 1 0 1 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+sq Mantis student bare 0 0 0 0 0 0 1 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+sq Mantis master bare 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 1 0 0 0 0 0 0
+sq Monkey student full 1 0 0 0 1 0 1 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+sq Monkey master full 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+sq Monkey master bare 0 0 1 0 0 0 -1 0 -1 0 0 0 0 0 0 0 1 0 1 0 0 0 0 0 0
+sq Ox student full 0 0 0 0 -1 0 -1 0 -1 -2 0 0 0 0 -1 0 0 0 0 0 0 0 0 0 0
+sq Ox student bare 0 0 0 0 0 0 0 1 0 -1 0 1 1 -1 -1 0 0 0 0 0 0 0 0 0 0
+sq Ox master full 0 0 -1 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+sq Ox master bare 0 0 1 0 0 0 0 1 0 0 0 0 0 0 0 0 0 1 0 -1 0 0 0 0 0
+sq Rabbit student full 3 1 0 -3 -4 3 1 -1 -3 -3 1 -1 -1 0 -1 0 0 0 0 0 0 0 0 0 0
+sq Rabbit student bare 1 0 0 -1 -1 2 2 0 -2 -2 1 0 -1 -1 -1 0 0 0 0 0 0 0 0 0 0
+sq Rabbit master full 0 0 -1 0 0 0 0 -1 0 -1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+sq Rabbit master bare 0 0 -1 -1 0 1 1 -1 0 -1 2 0 0 0 -1 1 0 0 0 -1 0 0 0 0 0
+sq Rooster student full 2 1 0 -1 -2 1 0 -1 -1 -1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+sq Rooster student bare 0 0 0 -1 -1 0 0 -1 -1 -1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+sq Rooster master bare 0 0 -1 -1 0 1 0 0 -1 -1 0 0 0 -1 -1 0 1 0 0 0 0 0 0 0 0
+sq Tiger student full 2 4 0 4 2 0 3 1 3 0 0 1 2 1 0 0 0 0 0 0 0 0 0 0 0
+sq Tiger student bare 0 1 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+sq Tiger master full -1 -1 3 -1 -1 -1 0 0 0 -1 0 0 2 0 0 0 0 0 0 0 0 0 0 0 0
+sq Tiger master bare 0 0 1 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0
+term tempo 18 25
+term atk_master 39 33
+term mobility -1 2
+term escapes 2 10

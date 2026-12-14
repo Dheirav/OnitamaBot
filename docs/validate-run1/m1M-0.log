@@ -1,0 +1,30 @@
+opening 900001: A as red loss, A as blue win   [1/25, 360s left]
+opening 900002: A as red loss, A as blue win   [2/25, 198s left]
+opening 900003: A as red win, A as blue win   [3/25, 186s left]
+opening 900004: A as red win, A as blue loss   [4/25, 181s left]
+opening 900005: A as red win, A as blue loss   [5/25, 153s left]
+opening 900006: A as red win, A as blue loss   [6/25, 166s left]
+opening 900008: A as red loss, A as blue loss   [7/25, 182s left]
+opening 900011: A as red win, A as blue loss   [8/25, 176s left]
+opening 900013: A as red loss, A as blue win   [9/25, 161s left]
+opening 900014: A as red win, A as blue win   [10/25, 148s left]
+opening 900015: A as red win, A as blue loss   [11/25, 145s left]
+opening 900016: A as red loss, A as blue loss   [12/25, 130s left]
+opening 900017: A as red win, A as blue loss   [13/25, 121s left]
+opening 900018: A as red win, A as blue win   [14/25, 117s left]
+opening 900019: A as red win, A as blue loss   [15/25, 107s left]
+opening 900020: A as red win, A as blue loss   [16/25, 99s left]
+opening 900021: A as red loss, A as blue win   [17/25, 85s left]
+opening 900022: A as red win, A as blue win   [18/25, 75s left]
+opening 900023: A as red loss, A as blue loss   [19/25, 64s left]
+opening 900024: A as red loss, A as blue win   [20/25, 52s left]
+opening 900025: A as red win, A as blue loss   [21/25, 41s left]
+opening 900026: A as red loss, A as blue win   [22/25, 31s left]
+opening 900027: A as red loss, A as blue win   [23/25, 20s left]
+opening 900029: A as red win, A as blue loss   [24/25, 10s left]
+opening 900030: A as red win, A as blue loss   [25/25, 0s left]
+
+A (race=6,atk_master=40,mobility=3,escapes=10,spare_moves=2,qs=2) vs B (race=6,atk_master=40,mobility=3,escapes=10,qs=2), A 990000 and B 1000000 positions a move, 25 openings (6 skipped as decided), 50 games:
+  A: 26 wins, 0 draws, 24 losses, 0 at the 400-ply cap
+  pairs where A won both games: 4, where B won both: 3
+  time spent thinking: A 123.2s, B 121.6s

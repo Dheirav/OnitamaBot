@@ -1,0 +1,16 @@
+48 replies to a human move where the search was open (of 76 computer moves)
+the human took: median 8.7 s, mean 13.9 s
+arm              moves  mean depth  against cold  deeper  same shallower  other move
+cold                48       11.83         +0.00       0    48         0           0
+keep                48       11.88         +0.04       4    42         2           4
+ponder              48       12.75         +0.92      24    23         1          13
+
+keep, by how long the human took:
+  0 to 8 s      21 moves, depth against cold +0.14
+  8 to 15 s     16 moves, depth against cold +0.00
+  over 15 s     11 moves, depth against cold -0.09
+
+ponder, by how long the human took:
+  0 to 8 s      21 moves, depth against cold +1.00
+  8 to 15 s     16 moves, depth against cold +0.88
+  over 15 s     11 moves, depth against cold +0.82

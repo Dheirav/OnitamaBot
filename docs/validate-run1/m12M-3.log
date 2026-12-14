@@ -1,0 +1,30 @@
+opening 953000: A as red loss, A as blue win   [1/25, 2717s left]
+opening 953001: A as red loss, A as blue draw   [2/25, 3681s left]
+opening 953002: A as red loss, A as blue loss   [3/25, 3302s left]
+opening 953004: A as red win, A as blue win   [4/25, 3141s left]
+opening 953005: A as red loss, A as blue loss   [5/25, 2683s left]
+opening 953006: A as red loss, A as blue win   [6/25, 2509s left]
+opening 953007: A as red loss, A as blue win   [7/25, 2098s left]
+opening 953008: A as red loss, A as blue win   [8/25, 1992s left]
+opening 953009: A as red win, A as blue loss   [9/25, 1838s left]
+opening 953013: A as red loss, A as blue win   [10/25, 1817s left]
+opening 953014: A as red win, A as blue loss   [11/25, 1592s left]
+opening 953015: A as red win, A as blue win   [12/25, 1514s left]
+opening 953016: A as red loss, A as blue win   [13/25, 1363s left]
+opening 953017: A as red win, A as blue win   [14/25, 1352s left]
+opening 953018: A as red win, A as blue loss   [15/25, 1147s left]
+opening 953019: A as red win, A as blue win   [16/25, 1011s left]
+opening 953020: A as red loss, A as blue win   [17/25, 894s left]
+opening 953021: A as red loss, A as blue loss   [18/25, 809s left]
+opening 953022: A as red loss, A as blue win   [19/25, 691s left]
+opening 953023: A as red win, A as blue loss   [20/25, 560s left]
+opening 953024: A as red loss, A as blue loss   [21/25, 454s left]
+opening 953028: A as red loss, A as blue win   [22/25, 340s left]
+opening 953029: A as red win, A as blue win   [23/25, 225s left]
+opening 953030: A as red loss, A as blue win   [24/25, 108s left]
+opening 953031: A as red loss, A as blue win   [25/25, 0s left]
+
+A (race=6,atk_master=40,mobility=3,escapes=10,spare_moves=2,qs=2) vs B (race=6,atk_master=40,mobility=3,escapes=10,qs=2), A 11880000 and B 12000000 positions a move, 25 openings (7 skipped as decided), 50 games:
+  A: 25 wins, 1 draws, 24 losses, 0 at the 400-ply cap
+  pairs where A won both games: 5, where B won both: 4
+  time spent thinking: A 1337.5s, B 1319.6s

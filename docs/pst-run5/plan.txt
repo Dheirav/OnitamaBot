@@ -1,0 +1,8 @@
+full
+base
+rel-plain
+no-opp
+full-loose
+full-tight
+full-looser
+full-free

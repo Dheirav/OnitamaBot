@@ -1,0 +1,26 @@
+[package]
+name = "onitama-core"
+version = "0.1.0"
+edition = "2021"
+description = "Fast Onitama rules and search. Cross-checked against the Python engine in ../onitama/engine.py."
+
+[lib]
+name = "onitama_core"
+path = "src/lib.rs"
+
+[[bin]]
+name = "onitama-engine"
+path = "src/main.rs"
+
+# No dependencies on purpose: nothing to fetch, nothing to audit, and the
+# search stays single-threaded and repeatable.
+
+[profile.release]
+opt-level = 3
+lto = true
+codegen-units = 1
+panic = "abort"
+debug-assertions = false
+
+[profile.test]
+opt-level = 3

@@ -1,0 +1,326 @@
+{
+ "convention": "moves are [forward, right] in squares. Forward points at the enemy for the player using the card and right is that player's own right, so the second player's offsets are applied with both signs flipped. Negative forward is backward, negative right is left. stamp is the colour in the card's bottom right corner: when the card is the spare at setup, the player with that colour moves first. tint is the colour of the name bar and the move squares on the printed card (red leans right, blue leans left, green is symmetrical). It is only for drawing the cards and plays no part in the rules.",
+ "source": "see RULES.md in the project root for how each row was checked",
+ "cards": [
+  {
+   "name": "Tiger",
+   "moves": [
+    [
+     2,
+     0
+    ],
+    [
+     -1,
+     0
+    ]
+   ],
+   "stamp": "blue",
+   "tint": "green"
+  },
+  {
+   "name": "Dragon",
+   "moves": [
+    [
+     1,
+     -2
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     -1,
+     -1
+    ],
+    [
+     -1,
+     1
+    ]
+   ],
+   "stamp": "red",
+   "tint": "green"
+  },
+  {
+   "name": "Frog",
+   "moves": [
+    [
+     1,
+     -1
+    ],
+    [
+     0,
+     -2
+    ],
+    [
+     -1,
+     1
+    ]
+   ],
+   "stamp": "red",
+   "tint": "blue"
+  },
+  {
+   "name": "Rabbit",
+   "moves": [
+    [
+     1,
+     1
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     -1,
+     -1
+    ]
+   ],
+   "stamp": "red",
+   "tint": "red"
+  },
+  {
+   "name": "Crab",
+   "moves": [
+    [
+     1,
+     0
+    ],
+    [
+     0,
+     -2
+    ],
+    [
+     0,
+     2
+    ]
+   ],
+   "stamp": "blue",
+   "tint": "green"
+  },
+  {
+   "name": "Elephant",
+   "moves": [
+    [
+     1,
+     -1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     0,
+     -1
+    ],
+    [
+     0,
+     1
+    ]
+   ],
+   "stamp": "red",
+   "tint": "green"
+  },
+  {
+   "name": "Goose",
+   "moves": [
+    [
+     1,
+     -1
+    ],
+    [
+     0,
+     -1
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     -1,
+     1
+    ]
+   ],
+   "stamp": "blue",
+   "tint": "blue"
+  },
+  {
+   "name": "Rooster",
+   "moves": [
+    [
+     1,
+     1
+    ],
+    [
+     0,
+     -1
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     -1,
+     -1
+    ]
+   ],
+   "stamp": "red",
+   "tint": "red"
+  },
+  {
+   "name": "Monkey",
+   "moves": [
+    [
+     1,
+     -1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     -1,
+     -1
+    ],
+    [
+     -1,
+     1
+    ]
+   ],
+   "stamp": "blue",
+   "tint": "green"
+  },
+  {
+   "name": "Mantis",
+   "moves": [
+    [
+     1,
+     -1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     -1,
+     0
+    ]
+   ],
+   "stamp": "red",
+   "tint": "green"
+  },
+  {
+   "name": "Horse",
+   "moves": [
+    [
+     1,
+     0
+    ],
+    [
+     0,
+     -1
+    ],
+    [
+     -1,
+     0
+    ]
+   ],
+   "stamp": "red",
+   "tint": "blue"
+  },
+  {
+   "name": "Ox",
+   "moves": [
+    [
+     1,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     -1,
+     0
+    ]
+   ],
+   "stamp": "blue",
+   "tint": "red"
+  },
+  {
+   "name": "Crane",
+   "moves": [
+    [
+     1,
+     0
+    ],
+    [
+     -1,
+     -1
+    ],
+    [
+     -1,
+     1
+    ]
+   ],
+   "stamp": "blue",
+   "tint": "green"
+  },
+  {
+   "name": "Boar",
+   "moves": [
+    [
+     1,
+     0
+    ],
+    [
+     0,
+     -1
+    ],
+    [
+     0,
+     1
+    ]
+   ],
+   "stamp": "red",
+   "tint": "green"
+  },
+  {
+   "name": "Eel",
+   "moves": [
+    [
+     1,
+     -1
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     -1,
+     -1
+    ]
+   ],
+   "stamp": "blue",
+   "tint": "blue"
+  },
+  {
+   "name": "Cobra",
+   "moves": [
+    [
+     1,
+     1
+    ],
+    [
+     0,
+     -1
+    ],
+    [
+     -1,
+     1
+    ]
+   ],
+   "stamp": "red",
+   "tint": "red"
+  }
+ ]
+}

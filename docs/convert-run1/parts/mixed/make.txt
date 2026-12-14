@@ -1,0 +1,2 @@
+Elephant,Mantis,Dragon,Monkey,Tiger: 800,000 random positions drawn: draw 0.01%, loss 21.08%, not a position 7.85%, win 1 41.00%, win 13-19 0.86%, win 21-29 0.10%, win 3-5 23.52%, win 31-45 0.02%, win 47-69 0.00%, win 7-11 5.55%
+Elephant,Mantis,Dragon,Monkey,Tiger: 600 games: ended before the table 356, entered with a win in 1 33, same position again 3, win 13-19 46, win 21-29 9, win 3-5 55, win 31-45 2, win 47-69 2, win 7-11 94
