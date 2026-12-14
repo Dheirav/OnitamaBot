@@ -10,6 +10,8 @@ The question behind the project is how close a computer can get to **never losin
 most 1.5 seconds a move and no opening book. It is not solved. The sections below say what has been measured and
 what has not.
 
+![The web board: your cards and the computer's on the left, the board in the middle, the move history on the right](docs/board.png)
+
 ## What is in it
 
 - **A Python rules engine** (`onitama/`) with all 16 cards of the base game, a terminal version and a local web
